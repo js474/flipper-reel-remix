@@ -229,10 +229,6 @@
    ],
    "queue": [
     {
-     "v": "V12",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-11-22a-45062710899/DW_1RsAAayf_V12.mp4"
-    },
-    {
      "v": "V5",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-11-22a-45062710899/DW_1RsAAayf_V5.mp4"
     }
@@ -248,7 +244,8 @@
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ]
   },
   {
@@ -264,10 +261,6 @@
    ],
    "queue": [
     {
-     "v": "V8",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-11-25a-45688807500/DfnMQV7hnQy_V8.mp4"
-    },
-    {
      "v": "V12",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-11-25a-45688807500/DfnMQV7hnQy_V12.mp4"
     }
@@ -281,7 +274,8 @@
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ]
   },
   {
@@ -296,10 +290,6 @@
     "Vollgestellte Wohnung kaufen? Lass dich nicht abschrecken."
    ],
    "queue": [
-    {
-     "v": "V6",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DZVLojbCLR8_V6.mp4"
-    },
     {
      "v": "V3",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DZVLojbCLR8_V3.mp4"
@@ -337,7 +327,8 @@
    "start": "2026-12-02",
    "lane": 1,
    "trial_days": [
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ]
   },
   {
@@ -352,10 +343,6 @@
     "Neuer Hund heißt Umzug, und das übersiehst du."
    ],
    "queue": [
-    {
-     "v": "V6",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWmFb06lUFA_V6.mp4"
-    },
     {
      "v": "V3",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWmFb06lUFA_V3.mp4"
@@ -389,7 +376,8 @@
    "start": "2026-12-02",
    "lane": 4,
    "trial_days": [
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ]
   },
   {
@@ -404,10 +392,6 @@
     "Exposés von Hand einpflegen frisst deine Zeit."
    ],
    "queue": [
-    {
-     "v": "V6",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWy9SaCoK9O_V6.mp4"
-    },
     {
      "v": "V3",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWy9SaCoK9O_V3.mp4"
@@ -441,7 +425,8 @@
    "start": "2026-12-02",
    "lane": 5,
    "trial_days": [
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ]
   }
  ],
@@ -1588,6 +1573,51 @@
    "variant": "V8",
    "metricool_id": "450013833",
    "media": "https://static.metricool.com/planner/202612/2740762-file-10131873526034119179.mp4"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "11:00",
+   "content": "hundetrainer-akquise",
+   "shortcode": "DWmFb06lUFA",
+   "variant": "V6",
+   "metricool_id": "450014407",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-14911183077930213819.mp4"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "15:00",
+   "content": "ki-due-diligence",
+   "shortcode": "DWy9SaCoK9O",
+   "variant": "V6",
+   "metricool_id": "450014511",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-12059549596329426620.mp4"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "19:00",
+   "content": "kernsanierung-messie",
+   "shortcode": "DZVLojbCLR8",
+   "variant": "V6",
+   "metricool_id": "450014710",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-17869176249889213115.mp4"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "20:00",
+   "content": "parkett-weissanteil",
+   "shortcode": "DW_1RsAAayf",
+   "variant": "V12",
+   "metricool_id": "450014793",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-5248026837865972277.mp4"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "21:00",
+   "content": "akquise-makler",
+   "shortcode": "DfnMQV7hnQy",
+   "variant": "V8",
+   "metricool_id": "450014862",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-6134076372397674362.mp4"
   }
  ],
  "results": [
