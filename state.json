@@ -133,7 +133,9 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-26"
-   ]
+   ],
+   "repost": "2026-12-07",
+   "winner": "V10"
   },
   {
    "content": "aluleiste",
@@ -191,7 +193,9 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27"
-   ]
+   ],
+   "repost": "2026-12-08",
+   "winner": "V10"
   },
   {
    "content": "besichtigung-tools",
@@ -218,7 +222,9 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27"
-   ]
+   ],
+   "repost": "2026-12-05",
+   "winner": "V1"
   },
   {
    "content": "reihenhaus-15j",
@@ -273,7 +279,9 @@
     "2026-11-26",
     "2026-11-27",
     "2026-11-28"
-   ]
+   ],
+   "repost": "2026-12-09",
+   "winner": "V10"
   },
   {
    "content": "fliese-ark-ivory",
@@ -1700,10 +1708,307 @@
    "shares": 0,
    "saves": 0,
    "skip": 100.0
+  },
+  {
+   "content": "duschpodest",
+   "variant": "V1",
+   "views": 688,
+   "shares": 0,
+   "saves": 1,
+   "skip": 63.9
+  },
+  {
+   "content": "duschpodest",
+   "variant": "V6",
+   "views": 9,
+   "shares": 0,
+   "saves": 0,
+   "skip": 71.4
+  },
+  {
+   "content": "duschpodest",
+   "variant": "V3",
+   "views": 3,
+   "shares": 0,
+   "saves": 0,
+   "skip": 66.7
+  },
+  {
+   "content": "duschpodest",
+   "variant": "V9",
+   "views": 5,
+   "shares": 0,
+   "saves": 0,
+   "skip": 40.0
+  },
+  {
+   "content": "duschpodest",
+   "variant": "V7",
+   "views": 3,
+   "shares": 0,
+   "saves": 0,
+   "skip": 33.3
+  },
+  {
+   "content": "duschpodest",
+   "variant": "V10",
+   "views": 2381,
+   "shares": 1,
+   "saves": 5,
+   "skip": 55.4
+  },
+  {
+   "content": "duschpodest",
+   "variant": "V4",
+   "views": 0,
+   "shares": 0,
+   "saves": 0,
+   "skip": 0.0
+  },
+  {
+   "content": "duschpodest",
+   "variant": "V8",
+   "views": 0,
+   "shares": 0,
+   "saves": 0,
+   "skip": 0.0
+  },
+  {
+   "content": "duschpodest",
+   "variant": "V12",
+   "views": 3,
+   "shares": 0,
+   "saves": 0,
+   "skip": 66.7
+  },
+  {
+   "content": "led-leisten",
+   "variant": "V1",
+   "views": 294,
+   "shares": 0,
+   "saves": 1,
+   "skip": 63.8
+  },
+  {
+   "content": "led-leisten",
+   "variant": "V6",
+   "views": 6,
+   "shares": 0,
+   "saves": 0,
+   "skip": 60.0
+  },
+  {
+   "content": "led-leisten",
+   "variant": "V3",
+   "views": 4,
+   "shares": 0,
+   "saves": 0,
+   "skip": 75.0
+  },
+  {
+   "content": "led-leisten",
+   "variant": "V9",
+   "views": 4,
+   "shares": 0,
+   "saves": 0,
+   "skip": 100.0
+  },
+  {
+   "content": "led-leisten",
+   "variant": "V7",
+   "views": 1,
+   "shares": 0,
+   "saves": 0,
+   "skip": 100.0
+  },
+  {
+   "content": "led-leisten",
+   "variant": "V10",
+   "views": 503,
+   "shares": 1,
+   "saves": 1,
+   "skip": 68.0
+  },
+  {
+   "content": "led-leisten",
+   "variant": "V4",
+   "views": 3,
+   "shares": 0,
+   "saves": 0,
+   "skip": 66.7
+  },
+  {
+   "content": "led-leisten",
+   "variant": "V8",
+   "views": 0,
+   "shares": 0,
+   "saves": 0,
+   "skip": 0.0
+  },
+  {
+   "content": "led-leisten",
+   "variant": "V12",
+   "views": 3,
+   "shares": 0,
+   "saves": 0,
+   "skip": 100.0
+  },
+  {
+   "content": "led-leisten",
+   "variant": "V5",
+   "views": 3,
+   "shares": 0,
+   "saves": 0,
+   "skip": 33.3
+  },
+  {
+   "content": "besichtigung-tools",
+   "variant": "V1",
+   "views": 7563,
+   "shares": 23,
+   "saves": 96,
+   "skip": 38.2
+  },
+  {
+   "content": "besichtigung-tools",
+   "variant": "V6",
+   "views": 5,
+   "shares": 0,
+   "saves": 0,
+   "skip": 75.0
+  },
+  {
+   "content": "besichtigung-tools",
+   "variant": "V3",
+   "views": 8,
+   "shares": 0,
+   "saves": 0,
+   "skip": 57.1
+  },
+  {
+   "content": "besichtigung-tools",
+   "variant": "V7",
+   "views": 3,
+   "shares": 0,
+   "saves": 0,
+   "skip": 66.7
+  },
+  {
+   "content": "besichtigung-tools",
+   "variant": "V10",
+   "views": 2148,
+   "shares": 1,
+   "saves": 1,
+   "skip": 44.2
+  },
+  {
+   "content": "besichtigung-tools",
+   "variant": "V4",
+   "views": 1,
+   "shares": 0,
+   "saves": 0,
+   "skip": 0.0
+  },
+  {
+   "content": "besichtigung-tools",
+   "variant": "V8",
+   "views": 1,
+   "shares": 0,
+   "saves": 0,
+   "skip": 0.0
+  },
+  {
+   "content": "besichtigung-tools",
+   "variant": "V12",
+   "views": 2,
+   "shares": 0,
+   "saves": 0,
+   "skip": 50.0
+  },
+  {
+   "content": "besichtigung-tools",
+   "variant": "V5",
+   "views": 1,
+   "shares": 0,
+   "saves": 0,
+   "skip": 100.0
+  },
+  {
+   "content": "duschglas-streben",
+   "variant": "V1",
+   "views": 21,
+   "shares": 0,
+   "saves": 0,
+   "skip": 81.0
+  },
+  {
+   "content": "duschglas-streben",
+   "variant": "V6",
+   "views": 9,
+   "shares": 0,
+   "saves": 0,
+   "skip": 55.6
+  },
+  {
+   "content": "duschglas-streben",
+   "variant": "V3",
+   "views": 11,
+   "shares": 0,
+   "saves": 0,
+   "skip": 70.0
+  },
+  {
+   "content": "duschglas-streben",
+   "variant": "V7",
+   "views": 3,
+   "shares": 0,
+   "saves": 0,
+   "skip": 66.7
+  },
+  {
+   "content": "duschglas-streben",
+   "variant": "V10",
+   "views": 171,
+   "shares": 0,
+   "saves": 0,
+   "skip": 73.3
+  },
+  {
+   "content": "duschglas-streben",
+   "variant": "V4",
+   "views": 5,
+   "shares": 0,
+   "saves": 0,
+   "skip": 80.0
+  },
+  {
+   "content": "duschglas-streben",
+   "variant": "V8",
+   "views": 1,
+   "shares": 0,
+   "saves": 0,
+   "skip": 100.0
+  },
+  {
+   "content": "duschglas-streben",
+   "variant": "V12",
+   "views": 4,
+   "shares": 0,
+   "saves": 0,
+   "skip": 100.0
+  },
+  {
+   "content": "duschglas-streben",
+   "variant": "V5",
+   "views": 2,
+   "shares": 0,
+   "saves": 0,
+   "skip": 50.0
   }
  ],
  "variant_wins": {
-  "V1": 4
+  "V1": 5,
+  "V10": 3
  },
  "processed": [
   {
