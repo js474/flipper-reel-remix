@@ -71,7 +71,9 @@
     "2026-11-27",
     "2026-11-28",
     "2026-11-29"
-   ]
+   ],
+   "repost": "2026-12-10",
+   "winner": "V1"
   },
   {
    "content": "duschglas-streben",
@@ -126,7 +128,9 @@
     "2026-11-29",
     "2026-11-30",
     "2026-12-01"
-   ]
+   ],
+   "repost": "2026-12-11",
+   "winner": "V1"
   },
   {
    "content": "parkett-weissanteil",
@@ -2349,10 +2353,154 @@
    "shares": 0,
    "saves": 0,
    "skip": 50.0
+  },
+  {
+   "content": "reihenhaus-15j",
+   "variant": "V1",
+   "views": 2884,
+   "shares": 5,
+   "saves": 11,
+   "skip": 54.0
+  },
+  {
+   "content": "reihenhaus-15j",
+   "variant": "V6",
+   "views": 7,
+   "shares": 0,
+   "saves": 0,
+   "skip": 85.7
+  },
+  {
+   "content": "reihenhaus-15j",
+   "variant": "V3",
+   "views": 1,
+   "shares": 0,
+   "saves": 0,
+   "skip": 100.0
+  },
+  {
+   "content": "reihenhaus-15j",
+   "variant": "V9",
+   "views": 3,
+   "shares": 0,
+   "saves": 0,
+   "skip": 66.7
+  },
+  {
+   "content": "reihenhaus-15j",
+   "variant": "V7",
+   "views": 4,
+   "shares": 0,
+   "saves": 0,
+   "skip": 75.0
+  },
+  {
+   "content": "reihenhaus-15j",
+   "variant": "V10",
+   "views": 720,
+   "shares": 0,
+   "saves": 0,
+   "skip": 57.1
+  },
+  {
+   "content": "reihenhaus-15j",
+   "variant": "V4",
+   "views": 0,
+   "shares": 0,
+   "saves": 0,
+   "skip": 100.0
+  },
+  {
+   "content": "reihenhaus-15j",
+   "variant": "V8",
+   "views": 1,
+   "shares": 0,
+   "saves": 0,
+   "skip": 100.0
+  },
+  {
+   "content": "reihenhaus-15j",
+   "variant": "V12",
+   "views": 0,
+   "shares": 0,
+   "saves": 0,
+   "skip": 100.0
+  },
+  {
+   "content": "reihenhaus-15j",
+   "variant": "V5",
+   "views": 2,
+   "shares": 0,
+   "saves": 0,
+   "skip": 100.0
+  },
+  {
+   "content": "fliese-ark-ivory",
+   "variant": "V1",
+   "views": 465,
+   "shares": 1,
+   "saves": 3,
+   "skip": 54.8
+  },
+  {
+   "content": "fliese-ark-ivory",
+   "variant": "V6",
+   "views": 2,
+   "shares": 0,
+   "saves": 0,
+   "skip": 100.0
+  },
+  {
+   "content": "fliese-ark-ivory",
+   "variant": "V3",
+   "views": 1,
+   "shares": 0,
+   "saves": 0,
+   "skip": 100.0
+  },
+  {
+   "content": "fliese-ark-ivory",
+   "variant": "V7",
+   "views": 4,
+   "shares": 0,
+   "saves": 0,
+   "skip": 100.0
+  },
+  {
+   "content": "fliese-ark-ivory",
+   "variant": "V10",
+   "views": 2088,
+   "shares": 1,
+   "saves": 1,
+   "skip": 42.6
+  },
+  {
+   "content": "fliese-ark-ivory",
+   "variant": "V4",
+   "views": 0,
+   "shares": 0,
+   "saves": 0,
+   "skip": 100.0
+  },
+  {
+   "content": "fliese-ark-ivory",
+   "variant": "V12",
+   "views": 0,
+   "shares": 0,
+   "saves": 0,
+   "skip": 100.0
+  },
+  {
+   "content": "fliese-ark-ivory",
+   "variant": "V5",
+   "views": 2,
+   "shares": 0,
+   "saves": 0,
+   "skip": 100.0
   }
  ],
  "variant_wins": {
-  "V1": 5,
+  "V1": 7,
   "V10": 3
  },
  "processed": [
