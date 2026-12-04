@@ -17,94 +17,6 @@
  },
  "lanes": [
   {
-   "content": "elektrik-2adern",
-   "shortcode": "DcJbY6Fk3fb",
-   "title": "⚠️Dann musst du immer die Elektrik neu machen!🔌",
-   "hook_line": "Zwei Adern im Kabel, was heißt das für dich?",
-   "caption": "⚠️Dann musst du immer die Elektrik neu machen!🔌\n\nKommentiere \"Partner Flippen\" wenn du mit mir an deiner Seite Immos flippen willst🤝\n\n#fixundflip #immobilienhandel #flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
-   "hooks": [
-    "6.000 bis 10.000 € nur für die Elektrik?",
-    "Hättest du das bei der Besichtigung erkannt?",
-    "Zwei Adern im Kabel: Alles muss neu."
-   ],
-   "queue": [],
-   "block": [],
-   "start": "2026-11-13",
-   "lane": 2,
-   "trial_days": [
-    "2026-11-13",
-    "2026-11-14",
-    "2026-11-16",
-    "2026-11-18",
-    "2026-11-19",
-    "2026-11-20",
-    "2026-11-21",
-    "2026-11-22",
-    "2026-11-23"
-   ],
-   "repost": "2026-12-01",
-   "winner": "V1"
-  },
-  {
-   "content": "ikea-kueche",
-   "shortcode": "DYr-syhlLXQ",
-   "title": "Was denkst du hat diese Küche gekostet?🧐",
-   "hook_line": "Ikea oder Designerküche, was tippst du?",
-   "caption": "Was denkst du hat diese Küche gekostet?🧐\n@timalbeck\nDas ganze Video auf YouTube für dich❤️\n\nKommentiere \"Tools\" und ich schicke dir alle meine kostenlosen Tools🫶\n\n#fixundflip #immobilienhandel #flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
-   "hooks": [
-    "Diese Küche ist von Ikea. Was hat sie gekostet?",
-    "Hättest du auf Ikea getippt?",
-    "Die meisten tippen hier falsch."
-   ],
-   "queue": [],
-   "block": [],
-   "start": "2026-11-13",
-   "lane": 3,
-   "trial_days": [
-    "2026-11-13",
-    "2026-11-14",
-    "2026-11-16",
-    "2026-11-18",
-    "2026-11-19",
-    "2026-11-20",
-    "2026-11-21",
-    "2026-11-22",
-    "2026-11-23"
-   ],
-   "repost": "2026-12-03",
-   "winner": "V1"
-  },
-  {
-   "content": "led-leisten",
-   "shortcode": "DTQellPk2Is",
-   "title": "LED Leisten bei Fix & Flip alles was du wissen musst💡🛠️",
-   "hook_line": "Wie montierst du LED-Leisten an Wand und Decke?",
-   "caption": "LED Leisten bei Fix & Flip alles was du wissen musst💡🛠️\n\nJetzt auf YouTube ready für dich❤️\n\n#fixundflip #immobilienhandel #flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
-   "hooks": [
-    "3.000 bis 4.000 Kelvin für deine LED-Leisten.",
-    "Indirektes Licht im Bad: Lohnt sich das?",
-    "Achte bei LED-Leisten zuerst auf die Lichtfarbe."
-   ],
-   "queue": [],
-   "block": [],
-   "start": "2026-11-14",
-   "lane": 6,
-   "trial_days": [
-    "2026-11-14",
-    "2026-11-17",
-    "2026-11-19",
-    "2026-11-21",
-    "2026-11-22",
-    "2026-11-23",
-    "2026-11-24",
-    "2026-11-25",
-    "2026-11-26",
-    "2026-11-27"
-   ],
-   "repost": "2026-12-08",
-   "winner": "V10"
-  },
-  {
    "content": "besichtigung-tools",
    "shortcode": "DUWAOKuCCUG",
    "title": "Besichtigungen das hab ich dabei🛠️",
@@ -283,18 +195,6 @@
    ],
    "queue": [
     {
-     "v": "V9",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DZVLojbCLR8_V9.mp4"
-    },
-    {
-     "v": "V7",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DZVLojbCLR8_V7.mp4"
-    },
-    {
-     "v": "V10",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DZVLojbCLR8_V10.mp4"
-    },
-    {
      "v": "V4",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DZVLojbCLR8_V4.mp4"
     },
@@ -317,7 +217,10 @@
    "trial_days": [
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07"
    ]
   },
   {
@@ -332,18 +235,6 @@
     "Neuer Hund heißt Umzug, und das übersiehst du."
    ],
    "queue": [
-    {
-     "v": "V7",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWmFb06lUFA_V7.mp4"
-    },
-    {
-     "v": "V10",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWmFb06lUFA_V10.mp4"
-    },
-    {
-     "v": "V4",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWmFb06lUFA_V4.mp4"
-    },
     {
      "v": "V8",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWmFb06lUFA_V8.mp4"
@@ -363,7 +254,10 @@
    "trial_days": [
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07"
    ]
   },
   {
@@ -378,18 +272,6 @@
     "Exposés von Hand einpflegen frisst deine Zeit."
    ],
    "queue": [
-    {
-     "v": "V7",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWy9SaCoK9O_V7.mp4"
-    },
-    {
-     "v": "V10",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWy9SaCoK9O_V10.mp4"
-    },
-    {
-     "v": "V4",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWy9SaCoK9O_V4.mp4"
-    },
     {
      "v": "V8",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWy9SaCoK9O_V8.mp4"
@@ -409,7 +291,144 @@
    "trial_days": [
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07"
+   ]
+  },
+  {
+   "content": "renovierungskosten-raum",
+   "shortcode": "DgLBle8KGWu",
+   "title": "💶🔨 Das kostet uns die Renovierung, Raum für Raum.",
+   "hook_line": "Was kostet dich die Sanierung wirklich?",
+   "caption": "💶🔨 Das kostet uns die Renovierung, Raum für Raum.\n\n🛁 Bad 6,5 m²: 14.000 €, Fliese knapp 29 €/m²\n🪟 7 neue Fenster: 8.000 €, rund 850 € pro Fenster\n🧱 Wand: ca. 35 €/m²\n📐 Trick: Wohnfläche × 3,75 = Wand und Decke grob geschätzt\n🪵 Fischgrät-Vinyl: verlegt knapp 60 €/m²\n🚪 Zarge und Tür neu: ca. 550 € mit Einbau\n\nWas hältst du von diesen Kosten? Hättest du es günstiger hinbekommen? 👇\n\nKommentiere \"Tools\" und ich schick dir den Link zu unserer Einkaufsgemeinschaft🫶\n\n#fixundflip #immobilienhandel #flipperimmo #kaufenrenovierenverkaufen #renovierungskosten #sanierung #baustelle\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
+   "hooks": [
+    "Bad 6,5 m²: 14.000 €.",
+    "Hättest du es günstiger hinbekommen?",
+    "Hast du Fenster für 8.000 € eingeplant?"
+   ],
+   "queue": [
+    {
+     "v": "V7",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/DgLBle8KGWu_V7.mp4"
+    },
+    {
+     "v": "V10",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/DgLBle8KGWu_V10.mp4"
+    },
+    {
+     "v": "V4",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/DgLBle8KGWu_V4.mp4"
+    },
+    {
+     "v": "V8",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/DgLBle8KGWu_V8.mp4"
+    },
+    {
+     "v": "V12",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/DgLBle8KGWu_V12.mp4"
+    }
+   ],
+   "block": [],
+   "start": "2026-12-05",
+   "lane": 2,
+   "trial_days": [
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07"
+   ]
+  },
+  {
+   "content": "lichtfloeten",
+   "shortcode": "Ddospp-DMvn",
+   "title": "Richtig schöne Lichtflöten💡",
+   "hook_line": "Wie baust du Hotel-Optik selbst nach?",
+   "caption": "Richtig schöne Lichtflöten💡\nVideo ist jetzt ready für dich auf YouTube🫶\n\nKommentiere VLOG und ich schick dir das Video per DM🫶\n\n#fixundflip #immobilienhandel #flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
+   "hooks": [
+    "Hotel-Optik für 80 bis 150 €.",
+    "Würdest du das selbst nachbauen?",
+    "Hotel-Optik muss nicht teuer sein."
+   ],
+   "queue": [
+    {
+     "v": "V7",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/Ddospp-DMvn_V7.mp4"
+    },
+    {
+     "v": "V10",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/Ddospp-DMvn_V10.mp4"
+    },
+    {
+     "v": "V4",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/Ddospp-DMvn_V4.mp4"
+    },
+    {
+     "v": "V8",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/Ddospp-DMvn_V8.mp4"
+    },
+    {
+     "v": "V12",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/Ddospp-DMvn_V12.mp4"
+    },
+    {
+     "v": "V5",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/Ddospp-DMvn_V5.mp4"
+    }
+   ],
+   "block": [],
+   "start": "2026-12-05",
+   "lane": 3,
+   "trial_days": [
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07"
+   ]
+  },
+  {
+   "content": "schimmel-ursache",
+   "shortcode": "De18kacCSsl",
+   "title": "Schimmel Ursache: Baumangel oder falsch gelüftet?⚠️",
+   "hook_line": "Woran erkennst du die Schimmel-Ursache?",
+   "caption": "Schimmel Ursache: Baumangel oder falsch gelüftet?⚠️\n\nWie du Schimmel schon bei der Besichtigung erkennst und beseitigst findest du hier im\nGanzen Video auf YouTube 👉 #262\n#immobilien #immobilieninvestment #immobilienkauf #sanierung #renovierung #immobilieninvestor\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
+   "hooks": [
+    "Schimmel in der Ecke? Fast sicher Baumangel.",
+    "Bauschaden oder nur falsch gelüftet?",
+    "Möbel zu nah an der Wand? Schimmelgefahr."
+   ],
+   "queue": [
+    {
+     "v": "V7",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/De18kacCSsl_V7.mp4"
+    },
+    {
+     "v": "V10",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/De18kacCSsl_V10.mp4"
+    },
+    {
+     "v": "V4",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/De18kacCSsl_V4.mp4"
+    },
+    {
+     "v": "V8",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/De18kacCSsl_V8.mp4"
+    },
+    {
+     "v": "V12",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/De18kacCSsl_V12.mp4"
+    },
+    {
+     "v": "V5",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/De18kacCSsl_V5.mp4"
+    }
+   ],
+   "block": [],
+   "start": "2026-12-05",
+   "lane": 6,
+   "trial_days": [
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07"
    ]
   }
  ],
@@ -1646,6 +1665,168 @@
    "variant": "V5",
    "metricool_id": "450015765",
    "media": "https://static.metricool.com/planner/202612/2740762-file-15399922856788072290.mp4"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "11:00",
+   "content": "lichtfloeten",
+   "shortcode": "Ddospp-DMvn",
+   "variant": "V1",
+   "metricool_id": "454651260",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-13786211240889386072.mp4"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "15:00",
+   "content": "schimmel-ursache",
+   "shortcode": "De18kacCSsl",
+   "variant": "V1",
+   "metricool_id": "454651310",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-15072066642953411891.mp4"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "17:00",
+   "content": "kernsanierung-messie",
+   "shortcode": "DZVLojbCLR8",
+   "variant": "V9",
+   "metricool_id": "454651400",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-14501272566183822502.mp4"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "18:00",
+   "content": "hundetrainer-akquise",
+   "shortcode": "DWmFb06lUFA",
+   "variant": "V7",
+   "metricool_id": "454651459",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-786474300314662712.mp4"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "19:00",
+   "content": "ki-due-diligence",
+   "shortcode": "DWy9SaCoK9O",
+   "variant": "V7",
+   "metricool_id": "454651541",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-12034956401884668825.mp4"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "21:00",
+   "content": "renovierungskosten-raum",
+   "shortcode": "DgLBle8KGWu",
+   "variant": "V1",
+   "metricool_id": "454651589",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-15756628930635868837.mp4"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "11:00",
+   "content": "kernsanierung-messie",
+   "shortcode": "DZVLojbCLR8",
+   "variant": "V7",
+   "metricool_id": "454652138",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-356565499920091502.mp4"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "15:00",
+   "content": "renovierungskosten-raum",
+   "shortcode": "DgLBle8KGWu",
+   "variant": "V6",
+   "metricool_id": "454652198",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-6900009627376855537.mp4"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "17:00",
+   "content": "lichtfloeten",
+   "shortcode": "Ddospp-DMvn",
+   "variant": "V6",
+   "metricool_id": "454652248",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-4206771739443953532.mp4"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "18:00",
+   "content": "hundetrainer-akquise",
+   "shortcode": "DWmFb06lUFA",
+   "variant": "V10",
+   "metricool_id": "454652283",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-4643594604509997822.mp4"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "19:00",
+   "content": "ki-due-diligence",
+   "shortcode": "DWy9SaCoK9O",
+   "variant": "V10",
+   "metricool_id": "454652325",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-1502167480021854460.mp4"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "20:00",
+   "content": "schimmel-ursache",
+   "shortcode": "De18kacCSsl",
+   "variant": "V6",
+   "metricool_id": "454652376",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-8503015789559880897.mp4"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "15:00",
+   "content": "kernsanierung-messie",
+   "shortcode": "DZVLojbCLR8",
+   "variant": "V10",
+   "metricool_id": "454652825",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-3245489520091426775.mp4"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "17:00",
+   "content": "renovierungskosten-raum",
+   "shortcode": "DgLBle8KGWu",
+   "variant": "V3",
+   "metricool_id": "454652894",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-4548688443299035329.mp4"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "18:00",
+   "content": "lichtfloeten",
+   "shortcode": "Ddospp-DMvn",
+   "variant": "V3",
+   "metricool_id": "454652929",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-13932961922286081981.mp4"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "19:00",
+   "content": "hundetrainer-akquise",
+   "shortcode": "DWmFb06lUFA",
+   "variant": "V4",
+   "metricool_id": "454652983",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-2122250941069208814.mp4"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "20:00",
+   "content": "ki-due-diligence",
+   "shortcode": "DWy9SaCoK9O",
+   "variant": "V4",
+   "metricool_id": "454653066",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-9427199142768468294.mp4"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "21:00",
+   "content": "schimmel-ursache",
+   "shortcode": "De18kacCSsl",
+   "variant": "V3",
+   "metricool_id": "454653109",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-15321115298060861400.mp4"
   }
  ],
  "results": [
@@ -2366,6 +2547,21 @@
    "shortcode": "DWy9SaCoK9O",
    "title": "Kill diese Zeitfresser⌛",
    "run": "2026-12-01a"
+  },
+  {
+   "shortcode": "DgLBle8KGWu",
+   "title": "💶🔨 Das kostet uns die Renovierung, Raum für Raum.",
+   "run": "2026-12-04a"
+  },
+  {
+   "shortcode": "Ddospp-DMvn",
+   "title": "Richtig schöne Lichtflöten💡",
+   "run": "2026-12-04a"
+  },
+  {
+   "shortcode": "De18kacCSsl",
+   "title": "Schimmel Ursache: Baumangel oder falsch gelüftet?⚠️",
+   "run": "2026-12-04a"
   }
  ],
  "skipped": [
