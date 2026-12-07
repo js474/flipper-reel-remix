@@ -1,2956 +1,2956 @@
 {
- "version": 2,
- "slots": {
-  "feed_trial": "12:00 (Aufgabe Feed-Reel als Trial Reel, weitere Quellen 14:00 und 16:00)",
-  "remix": [
-   "11:00",
-   "15:00",
-   "17:00",
-   "18:00",
-   "19:00",
-   "20:00",
-   "21:00"
+  "version": 2,
+  "slots": {
+    "feed_trial": "12:00 (Aufgabe Feed-Reel als Trial Reel, weitere Quellen 14:00 und 16:00)",
+    "remix": [
+      "11:00",
+      "15:00",
+      "17:00",
+      "18:00",
+      "19:00",
+      "20:00",
+      "21:00"
+    ],
+    "max_trials": 8,
+    "max_lanes": 7,
+    "quelle": "Metricool Best Time Instagram, Abruf 13.11.2026: stärkste Stunden 11-12 und 14-21 Uhr. Ab 14.11.2026 8 Trials pro Tag (7 Remix + Feed-Trial), 13 und 22 Uhr entfallen."
+  },
+  "lanes": [
+    {
+      "content": "besichtigung-tools",
+      "shortcode": "DUWAOKuCCUG",
+      "title": "Besichtigungen das hab ich dabei🛠️",
+      "hook_line": "Welche Tools brauchst du bei einer Besichtigung?",
+      "caption": "Besichtigungen das hab ich dabei🛠️\n\nWas hast du dabei?\n\n#fixundflip #immobilienhandel #flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
+      "hooks": [
+        "3 Tools reichen dir für jede Besichtigung.",
+        "Was hast du bei Besichtigungen dabei?",
+        "Fehler: Zu viel Equipment zur Besichtigung mitnehmen."
+      ],
+      "queue": [],
+      "block": [],
+      "start": "2026-11-14",
+      "lane": 7,
+      "trial_days": [
+        "2026-11-14",
+        "2026-11-17",
+        "2026-11-19",
+        "2026-11-21",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27"
+      ],
+      "repost": "2026-12-05",
+      "winner": "V1"
+    },
+    {
+      "content": "reihenhaus-15j",
+      "shortcode": "DXpCrbvgebK",
+      "title": "Unser Reihenhaus ist fertig😍 was sagt ihr zum Ergebnis?🧐",
+      "hook_line": "Was sagst du zu diesem Reihenhaus nach 15 Jahren Leerstand?",
+      "caption": "Unser Reihenhaus ist fertig😍 was sagt ihr zum Ergebnis?🧐\n\nUnser Reihenhaus ist nach 8 Monaten Renovierung endlich fertig und es ist absolut krass geworden😱 jetzt auf YouTube für dich❤️\n\n#fixundflip #immobilienhandel #flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
+      "hooks": [
+        "8 Monate Renovierung nach 15 Jahren Leerstand.",
+        "Würdest du hier sofort einziehen?",
+        "Unterschätz nie ein Haus mit 15 Jahren Leerstand."
+      ],
+      "queue": [],
+      "block": [],
+      "start": "2026-11-14",
+      "lane": 8,
+      "trial_days": [
+        "2026-11-15",
+        "2026-11-18",
+        "2026-11-20",
+        "2026-11-22",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29"
+      ],
+      "repost": "2026-12-10",
+      "winner": "V1"
+    },
+    {
+      "content": "duschglas-streben",
+      "shortcode": "De9c4hNPOOb",
+      "title": "Übertreibs bitte nicht....🛁",
+      "hook_line": "Wie dick muss deine Duschwand aus Glas sein?",
+      "caption": "Übertreibs bitte nicht....🛁\nVideo ist jetzt ready für dich auf YouTube🫶\n\nKommentiere VLOG und ich schick dir das Video per DM🫶\n\n#fixundflip #immobilienhandel flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
+      "hooks": [
+        "10 statt 8 Millimeter: Darauf achtest du bei Duschglas",
+        "Schwarze Streben in der Dusche: Zu viel des Guten?",
+        "Kauf kein 8-mm-Duschglas, nimm 10 mm ESG"
+      ],
+      "queue": [],
+      "block": [],
+      "start": "2026-11-14",
+      "lane": 9,
+      "trial_days": [
+        "2026-11-15",
+        "2026-11-18",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28"
+      ],
+      "repost": "2026-12-09",
+      "winner": "V10"
+    },
+    {
+      "content": "fliese-ark-ivory",
+      "shortcode": "DdCEoaUDROU",
+      "title": "Unsere Lieblingsfliese😍",
+      "hook_line": "Fliese 120x60 für 23 Euro, was sagst du?",
+      "caption": "Unsere Lieblingsfliese😍\nGanzes Video jetzt auf Youtube ready für dich🫶\n\nKommentiere \"VLOG\" für den Link zum ganzen YouTube Video🫶\n\n#fixundflip #immobilienhandel #flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
+      "hooks": [
+        "Diese 120x60 Fliese kostet nur 23 Euro.",
+        "Würdest du diese helle Beige Fliese nehmen?",
+        "Fliese 120x60 für 23 Euro, was sagst du?"
+      ],
+      "queue": [],
+      "block": [],
+      "start": "2026-11-23",
+      "lane": 1,
+      "trial_days": [
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01"
+      ],
+      "repost": "2026-12-11",
+      "winner": "V1"
+    },
+    {
+      "content": "parkett-weissanteil",
+      "shortcode": "DW_1RsAAayf",
+      "title": "Meine Bodenfarbe ist Parkett😅",
+      "hook_line": "Welchen Farbton wählst du bei Parkett?",
+      "caption": "Meine Bodenfarbe ist Parkett😅\n\nIch beantworte eure Fragen die ihr mir auf Instagram und YouTube gestellt habt🙏\n\n#fixundflip #immobilienhandel #flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
+      "hooks": [
+        "3 bis 7 % Weißanteil im Öl, ganz wichtig.",
+        "Eichenparkett mit Weißöl, würdest du das nehmen?",
+        "Parkett ohne Weißanteil im Öl wird zu gelb."
+      ],
+      "queue": [],
+      "block": [],
+      "start": "2026-11-23",
+      "lane": 2,
+      "trial_days": [
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ]
+    },
+    {
+      "content": "akquise-makler",
+      "shortcode": "DfnMQV7hnQy",
+      "title": "Dein bester Akquise-Tipp für sanierungsbedürftige Wohnungen und Häuser? 🏚🔍 Das wurde ich in den Kommentaren gefragt.",
+      "hook_line": "Wie kommst du an sanierungsbedürftige Immobilien?",
+      "caption": "Dein bester Akquise-Tipp für sanierungsbedürftige Wohnungen und Häuser? 🏚🔍 Das wurde ich in den Kommentaren gefragt.\n\nDie ehrliche Antwort: Fleißarbeit 💪 Den einen Klick, nach dem die Deals reinflattern, gibt es nicht.\n\nSo gehen wir vor:\n1️⃣ Off Market direkt beim Eigentümer: Zeichen am Haus erkennen, klingeln, Flyer einwerfen, Nachbarn fragen 🔔\n2️⃣ Makler vor Ort: Rund 80 Prozent der Deals kommen wiederkehrend über eine Handvoll Makler. Beziehung pflegen, nicht nur Anfragen schicken 🤝\n3️⃣ Die eigentliche Akquise passiert in der Besichtigung. Alle W-Fragen klären, dann das Angebot gut begründet platzieren 🏠\n4️⃣ Nachfassen. Der Deal kommt meist nach fünf bis sieben Kontakten 📞\n\n👇 Kommentiere TOOLS und ich schicke dir den Link zu meinem Akquise-Bundle.\n\n#fixundflip #immobilienhandel #flipperimmo #akquise #sanierung #immobilieninvestment #kaufenrenovierenverkaufen\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
+      "hooks": [
+        "80 % der Deals kommen über Makler.",
+        "Akquise ist Fleißarbeit, kein Klick.",
+        "Wer nicht nachfasst, verliert den Deal."
+      ],
+      "queue": [],
+      "block": [],
+      "start": "2026-11-26",
+      "lane": 3,
+      "trial_days": [
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ]
+    },
+    {
+      "content": "kernsanierung-messie",
+      "shortcode": "DZVLojbCLR8",
+      "title": "Diese Wohnung war komplett zugestellt, wir haben einmal kernsaniert😱",
+      "hook_line": "Würdest du eine komplett vollgestellte Messie-Wohnung kaufen?",
+      "caption": "Diese Wohnung war komplett zugestellt, wir haben einmal kernsaniert😱\nDas ganze Vorher-Nachher Video jetzt auf YouTube für dich❤️\n\n#fixundflip #immobilienhandel #flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
+      "hooks": [
+        "92 m² komplett kernsaniert, vorher voller Müll.",
+        "Aus winziger Küche wird ein riesiger Wohn-Essbereich.",
+        "Vollgestellte Wohnung kaufen? Lass dich nicht abschrecken."
+      ],
+      "queue": [
+        {
+          "v": "V4",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DZVLojbCLR8_V4.mp4"
+        },
+        {
+          "v": "V8",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DZVLojbCLR8_V8.mp4"
+        },
+        {
+          "v": "V12",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DZVLojbCLR8_V12.mp4"
+        },
+        {
+          "v": "V5",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DZVLojbCLR8_V5.mp4"
+        }
+      ],
+      "block": [],
+      "start": "2026-12-02",
+      "lane": 1,
+      "trial_days": [
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07"
+      ]
+    },
+    {
+      "content": "hundetrainer-akquise",
+      "shortcode": "DWmFb06lUFA",
+      "title": "Hundetrainer musst du kennen...🦮",
+      "hook_line": "Wie kommst du über Hundetrainer an Immobilien?",
+      "caption": "Hundetrainer musst du kennen...🦮\n\nDer liebe Lennart von @immo.off.market beantwortet mir ein paar interessante Fragen🙏\n\n#fixundflip #immobilienhandel #flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
+      "hooks": [
+        "Alle Hundetrainer in Hannover habe ich kontaktiert.",
+        "Wer einen Welpen kauft, zieht oft um.",
+        "Neuer Hund heißt Umzug, und das übersiehst du."
+      ],
+      "queue": [
+        {
+          "v": "V8",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWmFb06lUFA_V8.mp4"
+        },
+        {
+          "v": "V12",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWmFb06lUFA_V12.mp4"
+        },
+        {
+          "v": "V5",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWmFb06lUFA_V5.mp4"
+        }
+      ],
+      "block": [],
+      "start": "2026-12-02",
+      "lane": 4,
+      "trial_days": [
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07"
+      ]
+    },
+    {
+      "content": "ki-due-diligence",
+      "shortcode": "DWy9SaCoK9O",
+      "title": "Kill diese Zeitfresser⌛",
+      "hook_line": "Wie prüfst du 300 Objekte im Monat?",
+      "caption": "Kill diese Zeitfresser⌛\n\nDer liebe Lennart von @immo.off.market beantwortet mir ein paar interessante Fragen🙏\n\n#fixundflip #immobilienhandel #flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
+      "hooks": [
+        "200 bis 300 Objekte im Monat prüfen, wie?",
+        "KI trägt jedes Exposé per Knopfdruck für dich ein.",
+        "Exposés von Hand einpflegen frisst deine Zeit."
+      ],
+      "queue": [
+        {
+          "v": "V8",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWy9SaCoK9O_V8.mp4"
+        },
+        {
+          "v": "V12",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWy9SaCoK9O_V12.mp4"
+        },
+        {
+          "v": "V5",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWy9SaCoK9O_V5.mp4"
+        }
+      ],
+      "block": [],
+      "start": "2026-12-02",
+      "lane": 5,
+      "trial_days": [
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07"
+      ]
+    },
+    {
+      "content": "renovierungskosten-raum",
+      "shortcode": "DgLBle8KGWu",
+      "title": "💶🔨 Das kostet uns die Renovierung, Raum für Raum.",
+      "hook_line": "Was kostet dich die Sanierung wirklich?",
+      "caption": "💶🔨 Das kostet uns die Renovierung, Raum für Raum.\n\n🛁 Bad 6,5 m²: 14.000 €, Fliese knapp 29 €/m²\n🪟 7 neue Fenster: 8.000 €, rund 850 € pro Fenster\n🧱 Wand: ca. 35 €/m²\n📐 Trick: Wohnfläche × 3,75 = Wand und Decke grob geschätzt\n🪵 Fischgrät-Vinyl: verlegt knapp 60 €/m²\n🚪 Zarge und Tür neu: ca. 550 € mit Einbau\n\nWas hältst du von diesen Kosten? Hättest du es günstiger hinbekommen? 👇\n\nKommentiere \"Tools\" und ich schick dir den Link zu unserer Einkaufsgemeinschaft🫶\n\n#fixundflip #immobilienhandel #flipperimmo #kaufenrenovierenverkaufen #renovierungskosten #sanierung #baustelle\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
+      "hooks": [
+        "Bad 6,5 m²: 14.000 €.",
+        "Hättest du es günstiger hinbekommen?",
+        "Hast du Fenster für 8.000 € eingeplant?"
+      ],
+      "queue": [
+        {
+          "v": "V7",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/DgLBle8KGWu_V7.mp4"
+        },
+        {
+          "v": "V10",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/DgLBle8KGWu_V10.mp4"
+        },
+        {
+          "v": "V4",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/DgLBle8KGWu_V4.mp4"
+        },
+        {
+          "v": "V8",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/DgLBle8KGWu_V8.mp4"
+        },
+        {
+          "v": "V12",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/DgLBle8KGWu_V12.mp4"
+        }
+      ],
+      "block": [],
+      "start": "2026-12-05",
+      "lane": 2,
+      "trial_days": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07"
+      ]
+    },
+    {
+      "content": "lichtfloeten",
+      "shortcode": "Ddospp-DMvn",
+      "title": "Richtig schöne Lichtflöten💡",
+      "hook_line": "Wie baust du Hotel-Optik selbst nach?",
+      "caption": "Richtig schöne Lichtflöten💡\nVideo ist jetzt ready für dich auf YouTube🫶\n\nKommentiere VLOG und ich schick dir das Video per DM🫶\n\n#fixundflip #immobilienhandel #flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
+      "hooks": [
+        "Hotel-Optik für 80 bis 150 €.",
+        "Würdest du das selbst nachbauen?",
+        "Hotel-Optik muss nicht teuer sein."
+      ],
+      "queue": [
+        {
+          "v": "V7",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/Ddospp-DMvn_V7.mp4"
+        },
+        {
+          "v": "V10",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/Ddospp-DMvn_V10.mp4"
+        },
+        {
+          "v": "V4",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/Ddospp-DMvn_V4.mp4"
+        },
+        {
+          "v": "V8",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/Ddospp-DMvn_V8.mp4"
+        },
+        {
+          "v": "V12",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/Ddospp-DMvn_V12.mp4"
+        },
+        {
+          "v": "V5",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/Ddospp-DMvn_V5.mp4"
+        }
+      ],
+      "block": [],
+      "start": "2026-12-05",
+      "lane": 3,
+      "trial_days": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07"
+      ]
+    },
+    {
+      "content": "schimmel-ursache",
+      "shortcode": "De18kacCSsl",
+      "title": "Schimmel Ursache: Baumangel oder falsch gelüftet?⚠️",
+      "hook_line": "Woran erkennst du die Schimmel-Ursache?",
+      "caption": "Schimmel Ursache: Baumangel oder falsch gelüftet?⚠️\n\nWie du Schimmel schon bei der Besichtigung erkennst und beseitigst findest du hier im\nGanzen Video auf YouTube 👉 #262\n#immobilien #immobilieninvestment #immobilienkauf #sanierung #renovierung #immobilieninvestor\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
+      "hooks": [
+        "Schimmel in der Ecke? Fast sicher Baumangel.",
+        "Bauschaden oder nur falsch gelüftet?",
+        "Möbel zu nah an der Wand? Schimmelgefahr."
+      ],
+      "queue": [
+        {
+          "v": "V7",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/De18kacCSsl_V7.mp4"
+        },
+        {
+          "v": "V10",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/De18kacCSsl_V10.mp4"
+        },
+        {
+          "v": "V4",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/De18kacCSsl_V4.mp4"
+        },
+        {
+          "v": "V8",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/De18kacCSsl_V8.mp4"
+        },
+        {
+          "v": "V12",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/De18kacCSsl_V12.mp4"
+        },
+        {
+          "v": "V5",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/De18kacCSsl_V5.mp4"
+        }
+      ],
+      "block": [],
+      "start": "2026-12-05",
+      "lane": 6,
+      "trial_days": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07"
+      ]
+    }
   ],
-  "max_trials": 8,
-  "max_lanes": 7,
-  "quelle": "Metricool Best Time Instagram, Abruf 13.11.2026: stärkste Stunden 11-12 und 14-21 Uhr. Ab 14.11.2026 8 Trials pro Tag (7 Remix + Feed-Trial), 13 und 22 Uhr entfallen."
- },
- "lanes": [
-  {
-   "content": "besichtigung-tools",
-   "shortcode": "DUWAOKuCCUG",
-   "title": "Besichtigungen das hab ich dabei🛠️",
-   "hook_line": "Welche Tools brauchst du bei einer Besichtigung?",
-   "caption": "Besichtigungen das hab ich dabei🛠️\n\nWas hast du dabei?\n\n#fixundflip #immobilienhandel #flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
-   "hooks": [
-    "3 Tools reichen dir für jede Besichtigung.",
-    "Was hast du bei Besichtigungen dabei?",
-    "Fehler: Zu viel Equipment zur Besichtigung mitnehmen."
-   ],
-   "queue": [],
-   "block": [],
-   "start": "2026-11-14",
-   "lane": 7,
-   "trial_days": [
-    "2026-11-14",
-    "2026-11-17",
-    "2026-11-19",
-    "2026-11-21",
-    "2026-11-23",
-    "2026-11-24",
-    "2026-11-25",
-    "2026-11-26",
-    "2026-11-27"
-   ],
-   "repost": "2026-12-05",
-   "winner": "V1"
-  },
-  {
-   "content": "reihenhaus-15j",
-   "shortcode": "DXpCrbvgebK",
-   "title": "Unser Reihenhaus ist fertig😍 was sagt ihr zum Ergebnis?🧐",
-   "hook_line": "Was sagst du zu diesem Reihenhaus nach 15 Jahren Leerstand?",
-   "caption": "Unser Reihenhaus ist fertig😍 was sagt ihr zum Ergebnis?🧐\n\nUnser Reihenhaus ist nach 8 Monaten Renovierung endlich fertig und es ist absolut krass geworden😱 jetzt auf YouTube für dich❤️\n\n#fixundflip #immobilienhandel #flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
-   "hooks": [
-    "8 Monate Renovierung nach 15 Jahren Leerstand.",
-    "Würdest du hier sofort einziehen?",
-    "Unterschätz nie ein Haus mit 15 Jahren Leerstand."
-   ],
-   "queue": [],
-   "block": [],
-   "start": "2026-11-14",
-   "lane": 8,
-   "trial_days": [
-    "2026-11-15",
-    "2026-11-18",
-    "2026-11-20",
-    "2026-11-22",
-    "2026-11-24",
-    "2026-11-25",
-    "2026-11-26",
-    "2026-11-27",
-    "2026-11-28",
-    "2026-11-29"
-   ],
-   "repost": "2026-12-10",
-   "winner": "V1"
-  },
-  {
-   "content": "duschglas-streben",
-   "shortcode": "De9c4hNPOOb",
-   "title": "Übertreibs bitte nicht....🛁",
-   "hook_line": "Wie dick muss deine Duschwand aus Glas sein?",
-   "caption": "Übertreibs bitte nicht....🛁\nVideo ist jetzt ready für dich auf YouTube🫶\n\nKommentiere VLOG und ich schick dir das Video per DM🫶\n\n#fixundflip #immobilienhandel flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
-   "hooks": [
-    "10 statt 8 Millimeter: Darauf achtest du bei Duschglas",
-    "Schwarze Streben in der Dusche: Zu viel des Guten?",
-    "Kauf kein 8-mm-Duschglas, nimm 10 mm ESG"
-   ],
-   "queue": [],
-   "block": [],
-   "start": "2026-11-14",
-   "lane": 9,
-   "trial_days": [
-    "2026-11-15",
-    "2026-11-18",
-    "2026-11-20",
-    "2026-11-23",
-    "2026-11-24",
-    "2026-11-25",
-    "2026-11-26",
-    "2026-11-27",
-    "2026-11-28"
-   ],
-   "repost": "2026-12-09",
-   "winner": "V10"
-  },
-  {
-   "content": "fliese-ark-ivory",
-   "shortcode": "DdCEoaUDROU",
-   "title": "Unsere Lieblingsfliese😍",
-   "hook_line": "Fliese 120x60 für 23 Euro, was sagst du?",
-   "caption": "Unsere Lieblingsfliese😍\nGanzes Video jetzt auf Youtube ready für dich🫶\n\nKommentiere \"VLOG\" für den Link zum ganzen YouTube Video🫶\n\n#fixundflip #immobilienhandel #flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
-   "hooks": [
-    "Diese 120x60 Fliese kostet nur 23 Euro.",
-    "Würdest du diese helle Beige Fliese nehmen?",
-    "Fliese 120x60 für 23 Euro, was sagst du?"
-   ],
-   "queue": [],
-   "block": [],
-   "start": "2026-11-23",
-   "lane": 1,
-   "trial_days": [
-    "2026-11-24",
-    "2026-11-25",
-    "2026-11-26",
-    "2026-11-27",
-    "2026-11-28",
-    "2026-11-29",
-    "2026-11-30",
-    "2026-12-01"
-   ],
-   "repost": "2026-12-11",
-   "winner": "V1"
-  },
-  {
-   "content": "parkett-weissanteil",
-   "shortcode": "DW_1RsAAayf",
-   "title": "Meine Bodenfarbe ist Parkett😅",
-   "hook_line": "Welchen Farbton wählst du bei Parkett?",
-   "caption": "Meine Bodenfarbe ist Parkett😅\n\nIch beantworte eure Fragen die ihr mir auf Instagram und YouTube gestellt habt🙏\n\n#fixundflip #immobilienhandel #flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
-   "hooks": [
-    "3 bis 7 % Weißanteil im Öl, ganz wichtig.",
-    "Eichenparkett mit Weißöl, würdest du das nehmen?",
-    "Parkett ohne Weißanteil im Öl wird zu gelb."
-   ],
-   "queue": [],
-   "block": [],
-   "start": "2026-11-23",
-   "lane": 2,
-   "trial_days": [
-    "2026-11-25",
-    "2026-11-26",
-    "2026-11-27",
-    "2026-11-28",
-    "2026-11-29",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04"
-   ]
-  },
-  {
-   "content": "akquise-makler",
-   "shortcode": "DfnMQV7hnQy",
-   "title": "Dein bester Akquise-Tipp für sanierungsbedürftige Wohnungen und Häuser? 🏚🔍 Das wurde ich in den Kommentaren gefragt.",
-   "hook_line": "Wie kommst du an sanierungsbedürftige Immobilien?",
-   "caption": "Dein bester Akquise-Tipp für sanierungsbedürftige Wohnungen und Häuser? 🏚🔍 Das wurde ich in den Kommentaren gefragt.\n\nDie ehrliche Antwort: Fleißarbeit 💪 Den einen Klick, nach dem die Deals reinflattern, gibt es nicht.\n\nSo gehen wir vor:\n1️⃣ Off Market direkt beim Eigentümer: Zeichen am Haus erkennen, klingeln, Flyer einwerfen, Nachbarn fragen 🔔\n2️⃣ Makler vor Ort: Rund 80 Prozent der Deals kommen wiederkehrend über eine Handvoll Makler. Beziehung pflegen, nicht nur Anfragen schicken 🤝\n3️⃣ Die eigentliche Akquise passiert in der Besichtigung. Alle W-Fragen klären, dann das Angebot gut begründet platzieren 🏠\n4️⃣ Nachfassen. Der Deal kommt meist nach fünf bis sieben Kontakten 📞\n\n👇 Kommentiere TOOLS und ich schicke dir den Link zu meinem Akquise-Bundle.\n\n#fixundflip #immobilienhandel #flipperimmo #akquise #sanierung #immobilieninvestment #kaufenrenovierenverkaufen\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
-   "hooks": [
-    "80 % der Deals kommen über Makler.",
-    "Akquise ist Fleißarbeit, kein Klick.",
-    "Wer nicht nachfasst, verliert den Deal."
-   ],
-   "queue": [],
-   "block": [],
-   "start": "2026-11-26",
-   "lane": 3,
-   "trial_days": [
-    "2026-11-27",
-    "2026-11-28",
-    "2026-11-29",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04"
-   ]
-  },
-  {
-   "content": "kernsanierung-messie",
-   "shortcode": "DZVLojbCLR8",
-   "title": "Diese Wohnung war komplett zugestellt, wir haben einmal kernsaniert😱",
-   "hook_line": "Würdest du eine komplett vollgestellte Messie-Wohnung kaufen?",
-   "caption": "Diese Wohnung war komplett zugestellt, wir haben einmal kernsaniert😱\nDas ganze Vorher-Nachher Video jetzt auf YouTube für dich❤️\n\n#fixundflip #immobilienhandel #flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
-   "hooks": [
-    "92 m² komplett kernsaniert, vorher voller Müll.",
-    "Aus winziger Küche wird ein riesiger Wohn-Essbereich.",
-    "Vollgestellte Wohnung kaufen? Lass dich nicht abschrecken."
-   ],
-   "queue": [
+  "posted": [
     {
-     "v": "V4",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DZVLojbCLR8_V4.mp4"
+      "date": "2026-11-13",
+      "slot": "13:00",
+      "content": "tuer-1500",
+      "shortcode": "DeZniczFIVk",
+      "variant": "V1",
+      "metricool_id": "426344025",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-11034605684762442132.mp4"
     },
     {
-     "v": "V8",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DZVLojbCLR8_V8.mp4"
+      "date": "2026-11-13",
+      "slot": "20:00",
+      "content": "bad",
+      "shortcode": "DfXh2EZyN-w",
+      "variant": "V1",
+      "metricool_id": "426338601",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-14265342449473439641.mp4"
     },
     {
-     "v": "V12",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DZVLojbCLR8_V12.mp4"
+      "date": "2026-11-13",
+      "slot": "21:00",
+      "content": "kann",
+      "shortcode": "DfKpmBMBfvI",
+      "variant": "V1",
+      "metricool_id": "426338616",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-2376152804825071940.mp4"
     },
     {
-     "v": "V5",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DZVLojbCLR8_V5.mp4"
+      "date": "2026-11-14",
+      "slot": "13:00",
+      "content": "kann",
+      "shortcode": "DfKpmBMBfvI",
+      "variant": "V2",
+      "metricool_id": "426344073",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-7847675739637857039.mp4"
+    },
+    {
+      "date": "2026-11-14",
+      "slot": "15:00",
+      "content": "tuer-1500",
+      "shortcode": "DeZniczFIVk",
+      "variant": "V2",
+      "metricool_id": "426344085",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-5177611973685155544.mp4"
+    },
+    {
+      "date": "2026-11-14",
+      "slot": "21:00",
+      "content": "bad",
+      "shortcode": "DfXh2EZyN-w",
+      "variant": "V2",
+      "metricool_id": "426338930",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-16162752182573525885.mp4"
+    },
+    {
+      "date": "2026-11-15",
+      "slot": "13:00",
+      "content": "bad",
+      "shortcode": "DfXh2EZyN-w",
+      "variant": "V3",
+      "metricool_id": "426344095",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-11800614338086094967.mp4"
+    },
+    {
+      "date": "2026-11-15",
+      "slot": "17:00",
+      "content": "kann",
+      "shortcode": "DfKpmBMBfvI",
+      "variant": "V3",
+      "metricool_id": "426344104",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-8068598218606209880.mp4"
+    },
+    {
+      "date": "2026-11-15",
+      "slot": "15:00",
+      "content": "fliese",
+      "shortcode": "DfaG6E_KyM1",
+      "variant": "V1",
+      "metricool_id": "426339197",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-282602752542029774.mp4"
+    },
+    {
+      "date": "2026-11-15",
+      "slot": "18:00",
+      "content": "tuer-1500",
+      "shortcode": "DeZniczFIVk",
+      "variant": "V3",
+      "metricool_id": "426344357",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-4793209576663997257.mp4"
+    },
+    {
+      "date": "2026-11-16",
+      "slot": "18:00",
+      "content": "bad",
+      "shortcode": "DfXh2EZyN-w",
+      "variant": "V5",
+      "metricool_id": "426344367",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-10435299787481243078.mp4"
+    },
+    {
+      "date": "2026-11-16",
+      "slot": "15:00",
+      "content": "kann",
+      "shortcode": "DfKpmBMBfvI",
+      "variant": "V4",
+      "metricool_id": "426339526",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-13433806080574707254.mp4"
+    },
+    {
+      "date": "2026-11-16",
+      "slot": "19:00",
+      "content": "fliese",
+      "shortcode": "DfaG6E_KyM1",
+      "variant": "V2",
+      "metricool_id": "426344377",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-16585497978043977973.mp4"
+    },
+    {
+      "date": "2026-11-16",
+      "slot": "17:00",
+      "content": "tuer-1500",
+      "shortcode": "DeZniczFIVk",
+      "variant": "V4",
+      "metricool_id": "426339547",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-14147690048417027031.mp4"
+    },
+    {
+      "date": "2026-11-17",
+      "slot": "15:00",
+      "content": "kann",
+      "shortcode": "DfKpmBMBfvI",
+      "variant": "V5",
+      "metricool_id": "426339742",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-743211749915805804.mp4"
+    },
+    {
+      "date": "2026-11-17",
+      "slot": "18:00",
+      "content": "fliese",
+      "shortcode": "DfaG6E_KyM1",
+      "variant": "V3",
+      "metricool_id": "426344386",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-9118226415685434859.mp4"
+    },
+    {
+      "date": "2026-11-17",
+      "slot": "17:00",
+      "content": "tuer-1500",
+      "shortcode": "DeZniczFIVk",
+      "variant": "V5",
+      "metricool_id": "426339761",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-16134771374004062774.mp4"
+    },
+    {
+      "date": "2026-11-18",
+      "slot": "17:00",
+      "content": "fliese",
+      "shortcode": "DfaG6E_KyM1",
+      "variant": "V5",
+      "metricool_id": "426344401",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-7516486621570618408.mp4"
+    },
+    {
+      "date": "2026-11-13",
+      "slot": "11:00",
+      "content": "elektrik-2adern",
+      "shortcode": "DcJbY6Fk3fb",
+      "variant": "V1",
+      "metricool_id": "426709158",
+      "media": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-11-13a-43324986532/DcJbY6Fk3fb_V1.mp4"
+    },
+    {
+      "date": "2026-11-13",
+      "slot": "15:00",
+      "content": "ikea-kueche",
+      "shortcode": "DYr-syhlLXQ",
+      "variant": "V1",
+      "metricool_id": "426709191",
+      "media": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-11-13a-43324986532/DYr-syhlLXQ_V1.mp4"
+    },
+    {
+      "date": "2026-11-13",
+      "slot": "17:00",
+      "content": "aluleiste",
+      "shortcode": "DaYIF5AD-MJ",
+      "variant": "V1",
+      "metricool_id": "426709221",
+      "media": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-11-13a-43324986532/DaYIF5AD-MJ_V1.mp4"
+    },
+    {
+      "date": "2026-11-13",
+      "slot": "22:00",
+      "content": "loft-tuer",
+      "shortcode": "Dax4XbSgIeF",
+      "variant": "V1",
+      "metricool_id": "426709261",
+      "media": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-11-13a-43324986532/Dax4XbSgIeF_V1.mp4"
+    },
+    {
+      "date": "2026-11-14",
+      "slot": "11:00",
+      "content": "elektrik-2adern",
+      "shortcode": "DcJbY6Fk3fb",
+      "variant": "V6",
+      "metricool_id": "426729661",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-17381088656385343802.mp4"
+    },
+    {
+      "date": "2026-11-14",
+      "slot": "17:00",
+      "content": "ikea-kueche",
+      "shortcode": "DYr-syhlLXQ",
+      "variant": "V6",
+      "metricool_id": "426729927",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-13325282698988136336.mp4"
+    },
+    {
+      "date": "2026-11-14",
+      "slot": "18:00",
+      "content": "aluleiste",
+      "shortcode": "DaYIF5AD-MJ",
+      "variant": "V6",
+      "metricool_id": "426730065",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-3959978601866332535.mp4"
+    },
+    {
+      "date": "2026-11-14",
+      "slot": "19:00",
+      "content": "led-leisten",
+      "shortcode": "DTQellPk2Is",
+      "variant": "V1",
+      "metricool_id": "426730214",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-17711601250529932537.mp4"
+    },
+    {
+      "date": "2026-11-14",
+      "slot": "20:00",
+      "content": "besichtigung-tools",
+      "shortcode": "DUWAOKuCCUG",
+      "variant": "V1",
+      "metricool_id": "426730362",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-13669085791134156119.mp4"
+    },
+    {
+      "date": "2026-11-14",
+      "slot": "22:00",
+      "content": "loft-tuer",
+      "shortcode": "Dax4XbSgIeF",
+      "variant": "V6",
+      "metricool_id": "426730571",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-14833230396745678386.mp4"
+    },
+    {
+      "date": "2026-11-15",
+      "slot": "11:00",
+      "content": "reihenhaus-15j",
+      "shortcode": "DXpCrbvgebK",
+      "variant": "V1",
+      "metricool_id": "427415896",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-12113263531826502712.mp4"
+    },
+    {
+      "date": "2026-11-15",
+      "slot": "19:00",
+      "content": "duschglas-streben",
+      "shortcode": "De9c4hNPOOb",
+      "variant": "V1",
+      "metricool_id": "427415957",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-1166507052104238651.mp4"
+    },
+    {
+      "date": "2026-11-15",
+      "slot": "20:00",
+      "content": "loft-tuer",
+      "shortcode": "Dax4XbSgIeF",
+      "variant": "V3",
+      "metricool_id": "427416001",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-2399630189499451683.mp4"
+    },
+    {
+      "date": "2026-11-16",
+      "slot": "11:00",
+      "content": "aluleiste",
+      "shortcode": "DaYIF5AD-MJ",
+      "variant": "V3",
+      "metricool_id": "427416358",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-13809272886082241702.mp4"
+    },
+    {
+      "date": "2026-11-16",
+      "slot": "20:00",
+      "content": "elektrik-2adern",
+      "shortcode": "DcJbY6Fk3fb",
+      "variant": "V3",
+      "metricool_id": "427416406",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-6070748878288705885.mp4"
+    },
+    {
+      "date": "2026-11-16",
+      "slot": "21:00",
+      "content": "ikea-kueche",
+      "shortcode": "DYr-syhlLXQ",
+      "variant": "V3",
+      "metricool_id": "427416445",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-8307338004107132524.mp4"
+    },
+    {
+      "date": "2026-11-17",
+      "slot": "11:00",
+      "content": "loft-tuer",
+      "shortcode": "Dax4XbSgIeF",
+      "variant": "V9",
+      "metricool_id": "430569624",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-15646163582271788687.mp4"
+    },
+    {
+      "date": "2026-11-17",
+      "slot": "19:00",
+      "content": "duschpodest",
+      "shortcode": "DaqJj5LClaJ",
+      "variant": "V1",
+      "metricool_id": "430569669",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-15795552906769727462.mp4"
+    },
+    {
+      "date": "2026-11-17",
+      "slot": "20:00",
+      "content": "led-leisten",
+      "shortcode": "DTQellPk2Is",
+      "variant": "V6",
+      "metricool_id": "430569705",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-5934142373063512137.mp4"
+    },
+    {
+      "date": "2026-11-17",
+      "slot": "21:00",
+      "content": "besichtigung-tools",
+      "shortcode": "DUWAOKuCCUG",
+      "variant": "V6",
+      "metricool_id": "430569766",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-18037582184441208857.mp4"
+    },
+    {
+      "date": "2026-11-18",
+      "slot": "11:00",
+      "content": "aluleiste",
+      "shortcode": "DaYIF5AD-MJ",
+      "variant": "V9",
+      "metricool_id": "430570205",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-11002602842181684518.mp4"
+    },
+    {
+      "date": "2026-11-18",
+      "slot": "15:00",
+      "content": "loft-tuer",
+      "shortcode": "Dax4XbSgIeF",
+      "variant": "V7",
+      "metricool_id": "430570240",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-12900570618138774884.mp4"
+    },
+    {
+      "date": "2026-11-18",
+      "slot": "18:00",
+      "content": "reihenhaus-15j",
+      "shortcode": "DXpCrbvgebK",
+      "variant": "V6",
+      "metricool_id": "430570312",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-13737386548683326097.mp4"
+    },
+    {
+      "date": "2026-11-18",
+      "slot": "19:00",
+      "content": "duschglas-streben",
+      "shortcode": "De9c4hNPOOb",
+      "variant": "V6",
+      "metricool_id": "430570385",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-5619564999248990303.mp4"
+    },
+    {
+      "date": "2026-11-18",
+      "slot": "20:00",
+      "content": "elektrik-2adern",
+      "shortcode": "DcJbY6Fk3fb",
+      "variant": "V7",
+      "metricool_id": "430570538",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-15317827342919532884.mp4"
+    },
+    {
+      "date": "2026-11-18",
+      "slot": "21:00",
+      "content": "ikea-kueche",
+      "shortcode": "DYr-syhlLXQ",
+      "variant": "V9",
+      "metricool_id": "430570611",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-5263617836248135563.mp4"
+    },
+    {
+      "date": "2026-11-19",
+      "slot": "11:00",
+      "content": "loft-tuer",
+      "shortcode": "Dax4XbSgIeF",
+      "variant": "V10",
+      "metricool_id": "430571031",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-16252131462258794107.mp4"
+    },
+    {
+      "date": "2026-11-19",
+      "slot": "15:00",
+      "content": "elektrik-2adern",
+      "shortcode": "DcJbY6Fk3fb",
+      "variant": "V10",
+      "metricool_id": "430571070",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-951626539923266209.mp4"
+    },
+    {
+      "date": "2026-11-19",
+      "slot": "17:00",
+      "content": "ikea-kueche",
+      "shortcode": "DYr-syhlLXQ",
+      "variant": "V7",
+      "metricool_id": "430571133",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-10096567213539959259.mp4"
+    },
+    {
+      "date": "2026-11-19",
+      "slot": "18:00",
+      "content": "aluleiste",
+      "shortcode": "DaYIF5AD-MJ",
+      "variant": "V7",
+      "metricool_id": "430571174",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-9402761274958538769.mp4"
+    },
+    {
+      "date": "2026-11-19",
+      "slot": "19:00",
+      "content": "duschpodest",
+      "shortcode": "DaqJj5LClaJ",
+      "variant": "V6",
+      "metricool_id": "430571249",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-578522896370975076.mp4"
+    },
+    {
+      "date": "2026-11-19",
+      "slot": "20:00",
+      "content": "led-leisten",
+      "shortcode": "DTQellPk2Is",
+      "variant": "V3",
+      "metricool_id": "430571271",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-9792406146786221311.mp4"
+    },
+    {
+      "date": "2026-11-19",
+      "slot": "21:00",
+      "content": "besichtigung-tools",
+      "shortcode": "DUWAOKuCCUG",
+      "variant": "V3",
+      "metricool_id": "430571319",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-9823885117861351309.mp4"
+    },
+    {
+      "date": "2026-11-20",
+      "slot": "11:00",
+      "content": "loft-tuer",
+      "shortcode": "Dax4XbSgIeF",
+      "variant": "V4",
+      "metricool_id": "434678239",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-10526750524856654030.mp4"
+    },
+    {
+      "date": "2026-11-20",
+      "slot": "15:00",
+      "content": "elektrik-2adern",
+      "shortcode": "DcJbY6Fk3fb",
+      "variant": "V4",
+      "metricool_id": "434678340",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-15607243287490654152.mp4"
+    },
+    {
+      "date": "2026-11-20",
+      "slot": "17:00",
+      "content": "ikea-kueche",
+      "shortcode": "DYr-syhlLXQ",
+      "variant": "V10",
+      "metricool_id": "434678374",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-9598797970814993855.mp4"
+    },
+    {
+      "date": "2026-11-20",
+      "slot": "18:00",
+      "content": "duschpodest",
+      "shortcode": "DaqJj5LClaJ",
+      "variant": "V3",
+      "metricool_id": "434678431",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-15747111126624758418.mp4"
+    },
+    {
+      "date": "2026-11-20",
+      "slot": "19:00",
+      "content": "aluleiste",
+      "shortcode": "DaYIF5AD-MJ",
+      "variant": "V10",
+      "metricool_id": "434678469",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-2395713946991252853.mp4"
+    },
+    {
+      "date": "2026-11-20",
+      "slot": "20:00",
+      "content": "reihenhaus-15j",
+      "shortcode": "DXpCrbvgebK",
+      "variant": "V3",
+      "metricool_id": "434678535",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-6104597648360729783.mp4"
+    },
+    {
+      "date": "2026-11-20",
+      "slot": "21:00",
+      "content": "duschglas-streben",
+      "shortcode": "De9c4hNPOOb",
+      "variant": "V3",
+      "metricool_id": "434678606",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-8250947015824533850.mp4"
+    },
+    {
+      "date": "2026-11-21",
+      "slot": "11:00",
+      "content": "besichtigung-tools",
+      "shortcode": "DUWAOKuCCUG",
+      "variant": "V7",
+      "metricool_id": "434679062",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-13847476365444857356.mp4"
+    },
+    {
+      "date": "2026-11-21",
+      "slot": "15:00",
+      "content": "loft-tuer",
+      "shortcode": "Dax4XbSgIeF",
+      "variant": "V8",
+      "metricool_id": "434679118",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-1636139462266655688.mp4"
+    },
+    {
+      "date": "2026-11-21",
+      "slot": "17:00",
+      "content": "elektrik-2adern",
+      "shortcode": "DcJbY6Fk3fb",
+      "variant": "V8",
+      "metricool_id": "434679172",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-9876086168499446471.mp4"
+    },
+    {
+      "date": "2026-11-21",
+      "slot": "18:00",
+      "content": "ikea-kueche",
+      "shortcode": "DYr-syhlLXQ",
+      "variant": "V4",
+      "metricool_id": "434679229",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-16484924109050602407.mp4"
+    },
+    {
+      "date": "2026-11-21",
+      "slot": "19:00",
+      "content": "duschpodest",
+      "shortcode": "DaqJj5LClaJ",
+      "variant": "V9",
+      "metricool_id": "434679286",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-6501031564008738138.mp4"
+    },
+    {
+      "date": "2026-11-21",
+      "slot": "20:00",
+      "content": "aluleiste",
+      "shortcode": "DaYIF5AD-MJ",
+      "variant": "V4",
+      "metricool_id": "434679340",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-9814575631328789526.mp4"
+    },
+    {
+      "date": "2026-11-21",
+      "slot": "21:00",
+      "content": "led-leisten",
+      "shortcode": "DTQellPk2Is",
+      "variant": "V9",
+      "metricool_id": "434679387",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-12645435909545957206.mp4"
+    },
+    {
+      "date": "2026-11-22",
+      "slot": "11:00",
+      "content": "reihenhaus-15j",
+      "shortcode": "DXpCrbvgebK",
+      "variant": "V9",
+      "metricool_id": "434679842",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-12252322368502483541.mp4"
+    },
+    {
+      "date": "2026-11-22",
+      "slot": "15:00",
+      "content": "loft-tuer",
+      "shortcode": "Dax4XbSgIeF",
+      "variant": "V12",
+      "metricool_id": "434679891",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-6727193906473641133.mp4"
+    },
+    {
+      "date": "2026-11-22",
+      "slot": "17:00",
+      "content": "elektrik-2adern",
+      "shortcode": "DcJbY6Fk3fb",
+      "variant": "V12",
+      "metricool_id": "434679940",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-2149095643030344927.mp4"
+    },
+    {
+      "date": "2026-11-22",
+      "slot": "18:00",
+      "content": "ikea-kueche",
+      "shortcode": "DYr-syhlLXQ",
+      "variant": "V8",
+      "metricool_id": "434680011",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-14172524707364064523.mp4"
+    },
+    {
+      "date": "2026-11-22",
+      "slot": "19:00",
+      "content": "duschpodest",
+      "shortcode": "DaqJj5LClaJ",
+      "variant": "V7",
+      "metricool_id": "434680063",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-7162233400839176514.mp4"
+    },
+    {
+      "date": "2026-11-22",
+      "slot": "20:00",
+      "content": "aluleiste",
+      "shortcode": "DaYIF5AD-MJ",
+      "variant": "V8",
+      "metricool_id": "434680138",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-9789368088591834534.mp4"
+    },
+    {
+      "date": "2026-11-22",
+      "slot": "21:00",
+      "content": "led-leisten",
+      "shortcode": "DTQellPk2Is",
+      "variant": "V7",
+      "metricool_id": "434680173",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-9650170958590847660.mp4"
+    },
+    {
+      "date": "2026-11-23",
+      "slot": "11:00",
+      "content": "led-leisten",
+      "shortcode": "DTQellPk2Is",
+      "variant": "V10",
+      "metricool_id": "437890340",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-16420626288982542673.mp4"
+    },
+    {
+      "date": "2026-11-23",
+      "slot": "15:00",
+      "content": "duschglas-streben",
+      "shortcode": "De9c4hNPOOb",
+      "variant": "V7",
+      "metricool_id": "437890384",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-14098018667559174648.mp4"
+    },
+    {
+      "date": "2026-11-23",
+      "slot": "17:00",
+      "content": "besichtigung-tools",
+      "shortcode": "DUWAOKuCCUG",
+      "variant": "V10",
+      "metricool_id": "437890412",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-5002153012912128614.mp4"
+    },
+    {
+      "date": "2026-11-23",
+      "slot": "18:00",
+      "content": "elektrik-2adern",
+      "shortcode": "DcJbY6Fk3fb",
+      "variant": "V5",
+      "metricool_id": "437890449",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-1232551390370253006.mp4"
+    },
+    {
+      "date": "2026-11-23",
+      "slot": "19:00",
+      "content": "ikea-kueche",
+      "shortcode": "DYr-syhlLXQ",
+      "variant": "V12",
+      "metricool_id": "437890521",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-3008753277361530660.mp4"
+    },
+    {
+      "date": "2026-11-23",
+      "slot": "20:00",
+      "content": "duschpodest",
+      "shortcode": "DaqJj5LClaJ",
+      "variant": "V10",
+      "metricool_id": "437890544",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-4769990891185028269.mp4"
+    },
+    {
+      "date": "2026-11-23",
+      "slot": "21:00",
+      "content": "aluleiste",
+      "shortcode": "DaYIF5AD-MJ",
+      "variant": "V12",
+      "metricool_id": "437890579",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-13609579658319463984.mp4"
+    },
+    {
+      "date": "2026-11-24",
+      "slot": "11:00",
+      "content": "duschglas-streben",
+      "shortcode": "De9c4hNPOOb",
+      "variant": "V10",
+      "metricool_id": "437890915",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-1147071741483827990.mp4"
+    },
+    {
+      "date": "2026-11-24",
+      "slot": "17:00",
+      "content": "reihenhaus-15j",
+      "shortcode": "DXpCrbvgebK",
+      "variant": "V7",
+      "metricool_id": "437891016",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-15721808845089450191.mp4"
+    },
+    {
+      "date": "2026-11-24",
+      "slot": "18:00",
+      "content": "duschpodest",
+      "shortcode": "DaqJj5LClaJ",
+      "variant": "V4",
+      "metricool_id": "437891069",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-15250710457050914656.mp4"
+    },
+    {
+      "date": "2026-11-24",
+      "slot": "19:00",
+      "content": "aluleiste",
+      "shortcode": "DaYIF5AD-MJ",
+      "variant": "V5",
+      "metricool_id": "437891119",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-1277864462499883648.mp4"
+    },
+    {
+      "date": "2026-11-24",
+      "slot": "20:00",
+      "content": "led-leisten",
+      "shortcode": "DTQellPk2Is",
+      "variant": "V4",
+      "metricool_id": "437891146",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-15991718908328272336.mp4"
+    },
+    {
+      "date": "2026-11-24",
+      "slot": "21:00",
+      "content": "besichtigung-tools",
+      "shortcode": "DUWAOKuCCUG",
+      "variant": "V4",
+      "metricool_id": "437891187",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-7843749251341010802.mp4"
+    },
+    {
+      "date": "2026-11-25",
+      "slot": "11:00",
+      "content": "duschglas-streben",
+      "shortcode": "De9c4hNPOOb",
+      "variant": "V4",
+      "metricool_id": "437891487",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-14299514160696577620.mp4"
+    },
+    {
+      "date": "2026-11-25",
+      "slot": "18:00",
+      "content": "duschpodest",
+      "shortcode": "DaqJj5LClaJ",
+      "variant": "V8",
+      "metricool_id": "437891521",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-6198813224274117954.mp4"
+    },
+    {
+      "date": "2026-11-25",
+      "slot": "19:00",
+      "content": "led-leisten",
+      "shortcode": "DTQellPk2Is",
+      "variant": "V8",
+      "metricool_id": "437891549",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-14145872963269965095.mp4"
+    },
+    {
+      "date": "2026-11-25",
+      "slot": "20:00",
+      "content": "besichtigung-tools",
+      "shortcode": "DUWAOKuCCUG",
+      "variant": "V8",
+      "metricool_id": "437891584",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-4070832944816110342.mp4"
+    },
+    {
+      "date": "2026-11-25",
+      "slot": "21:00",
+      "content": "reihenhaus-15j",
+      "shortcode": "DXpCrbvgebK",
+      "variant": "V10",
+      "metricool_id": "437891610",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-4020581118377518432.mp4"
+    },
+    {
+      "date": "2026-11-24",
+      "slot": "15:00",
+      "content": "fliese-ark-ivory",
+      "shortcode": "DdCEoaUDROU",
+      "variant": "V1",
+      "metricool_id": "437902737",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-11257200566471686960.mp4"
+    },
+    {
+      "date": "2026-11-25",
+      "slot": "15:00",
+      "content": "parkett-weissanteil",
+      "shortcode": "DW_1RsAAayf",
+      "variant": "V1",
+      "metricool_id": "437902911",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-12217135092658191877.mp4"
+    },
+    {
+      "date": "2026-11-25",
+      "slot": "17:00",
+      "content": "fliese-ark-ivory",
+      "shortcode": "DdCEoaUDROU",
+      "variant": "V6",
+      "metricool_id": "437902954",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-14623466293648538095.mp4"
+    },
+    {
+      "date": "2026-11-26",
+      "slot": "11:00",
+      "content": "led-leisten",
+      "shortcode": "DTQellPk2Is",
+      "variant": "V12",
+      "metricool_id": "442233226",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-11824549518529959039.mp4"
+    },
+    {
+      "date": "2026-11-26",
+      "slot": "15:00",
+      "content": "besichtigung-tools",
+      "shortcode": "DUWAOKuCCUG",
+      "variant": "V12",
+      "metricool_id": "442233277",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-6373514941406863.mp4"
+    },
+    {
+      "date": "2026-11-26",
+      "slot": "17:00",
+      "content": "reihenhaus-15j",
+      "shortcode": "DXpCrbvgebK",
+      "variant": "V4",
+      "metricool_id": "442233350",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-4354821759129480054.mp4"
+    },
+    {
+      "date": "2026-11-26",
+      "slot": "18:00",
+      "content": "duschglas-streben",
+      "shortcode": "De9c4hNPOOb",
+      "variant": "V8",
+      "metricool_id": "442233431",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-11141840164201968543.mp4"
+    },
+    {
+      "date": "2026-11-26",
+      "slot": "19:00",
+      "content": "fliese-ark-ivory",
+      "shortcode": "DdCEoaUDROU",
+      "variant": "V3",
+      "metricool_id": "442233501",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-4614547022431949549.mp4"
+    },
+    {
+      "date": "2026-11-26",
+      "slot": "20:00",
+      "content": "parkett-weissanteil",
+      "shortcode": "DW_1RsAAayf",
+      "variant": "V6",
+      "metricool_id": "442233555",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-7460453129317151362.mp4"
+    },
+    {
+      "date": "2026-11-26",
+      "slot": "21:00",
+      "content": "duschpodest",
+      "shortcode": "DaqJj5LClaJ",
+      "variant": "V12",
+      "metricool_id": "442233626",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-13894289621004117668.mp4"
+    },
+    {
+      "date": "2026-11-27",
+      "slot": "11:00",
+      "content": "led-leisten",
+      "shortcode": "DTQellPk2Is",
+      "variant": "V5",
+      "metricool_id": "442234098",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-3050193705167388353.mp4"
+    },
+    {
+      "date": "2026-11-27",
+      "slot": "15:00",
+      "content": "besichtigung-tools",
+      "shortcode": "DUWAOKuCCUG",
+      "variant": "V5",
+      "metricool_id": "442234160",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-5506728354171764899.mp4"
+    },
+    {
+      "date": "2026-11-27",
+      "slot": "17:00",
+      "content": "reihenhaus-15j",
+      "shortcode": "DXpCrbvgebK",
+      "variant": "V8",
+      "metricool_id": "442234257",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-15313105045410929559.mp4"
+    },
+    {
+      "date": "2026-11-27",
+      "slot": "18:00",
+      "content": "duschglas-streben",
+      "shortcode": "De9c4hNPOOb",
+      "variant": "V12",
+      "metricool_id": "442234324",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-13226539100723006063.mp4"
+    },
+    {
+      "date": "2026-11-27",
+      "slot": "20:00",
+      "content": "fliese-ark-ivory",
+      "shortcode": "DdCEoaUDROU",
+      "variant": "V7",
+      "metricool_id": "442234393",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-13916213508052589379.mp4"
+    },
+    {
+      "date": "2026-11-27",
+      "slot": "21:00",
+      "content": "parkett-weissanteil",
+      "shortcode": "DW_1RsAAayf",
+      "variant": "V3",
+      "metricool_id": "442234448",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-4788172537074080359.mp4"
+    },
+    {
+      "date": "2026-11-28",
+      "slot": "11:00",
+      "content": "parkett-weissanteil",
+      "shortcode": "DW_1RsAAayf",
+      "variant": "V9",
+      "metricool_id": "442234814",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-4313716413847857671.mp4"
+    },
+    {
+      "date": "2026-11-28",
+      "slot": "15:00",
+      "content": "reihenhaus-15j",
+      "shortcode": "DXpCrbvgebK",
+      "variant": "V12",
+      "metricool_id": "442234885",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-11789335983645008552.mp4"
+    },
+    {
+      "date": "2026-11-28",
+      "slot": "17:00",
+      "content": "duschglas-streben",
+      "shortcode": "De9c4hNPOOb",
+      "variant": "V5",
+      "metricool_id": "442234934",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-10225962224641496933.mp4"
+    },
+    {
+      "date": "2026-11-28",
+      "slot": "21:00",
+      "content": "fliese-ark-ivory",
+      "shortcode": "DdCEoaUDROU",
+      "variant": "V10",
+      "metricool_id": "442234975",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-10107626586017949622.mp4"
+    },
+    {
+      "date": "2026-11-27",
+      "slot": "19:00",
+      "content": "akquise-makler",
+      "shortcode": "DfnMQV7hnQy",
+      "variant": "V1",
+      "metricool_id": "442248874",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-18219150018065824175.mp4"
+    },
+    {
+      "date": "2026-11-28",
+      "slot": "18:00",
+      "content": "akquise-makler",
+      "shortcode": "DfnMQV7hnQy",
+      "variant": "V6",
+      "metricool_id": "442249167",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-10538668561447306516.mp4"
+    },
+    {
+      "date": "2026-11-29",
+      "slot": "11:00",
+      "content": "fliese-ark-ivory",
+      "shortcode": "DdCEoaUDROU",
+      "variant": "V4",
+      "metricool_id": "445755286",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-12759934109786392657.mp4"
+    },
+    {
+      "date": "2026-11-29",
+      "slot": "15:00",
+      "content": "parkett-weissanteil",
+      "shortcode": "DW_1RsAAayf",
+      "variant": "V7",
+      "metricool_id": "445755314",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-9337659687959178183.mp4"
+    },
+    {
+      "date": "2026-11-29",
+      "slot": "17:00",
+      "content": "akquise-makler",
+      "shortcode": "DfnMQV7hnQy",
+      "variant": "V3",
+      "metricool_id": "445755351",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-16492865390227531801.mp4"
+    },
+    {
+      "date": "2026-11-29",
+      "slot": "18:00",
+      "content": "reihenhaus-15j",
+      "shortcode": "DXpCrbvgebK",
+      "variant": "V5",
+      "metricool_id": "445755394",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-1945406442952791917.mp4"
+    },
+    {
+      "date": "2026-11-30",
+      "slot": "15:00",
+      "content": "fliese-ark-ivory",
+      "shortcode": "DdCEoaUDROU",
+      "variant": "V12",
+      "metricool_id": "445755725",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-503846093315419631.mp4"
+    },
+    {
+      "date": "2026-11-30",
+      "slot": "17:00",
+      "content": "parkett-weissanteil",
+      "shortcode": "DW_1RsAAayf",
+      "variant": "V10",
+      "metricool_id": "445755749",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-14376976520358367733.mp4"
+    },
+    {
+      "date": "2026-11-30",
+      "slot": "18:00",
+      "content": "akquise-makler",
+      "shortcode": "DfnMQV7hnQy",
+      "variant": "V7",
+      "metricool_id": "445755796",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-12311291991032255203.mp4"
+    },
+    {
+      "date": "2026-12-01",
+      "slot": "17:00",
+      "content": "fliese-ark-ivory",
+      "shortcode": "DdCEoaUDROU",
+      "variant": "V5",
+      "metricool_id": "445756005",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-2225545187213645037.mp4"
+    },
+    {
+      "date": "2026-12-01",
+      "slot": "18:00",
+      "content": "parkett-weissanteil",
+      "shortcode": "DW_1RsAAayf",
+      "variant": "V4",
+      "metricool_id": "445756035",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-17422551015593303056.mp4"
+    },
+    {
+      "date": "2026-12-01",
+      "slot": "19:00",
+      "content": "akquise-makler",
+      "shortcode": "DfnMQV7hnQy",
+      "variant": "V10",
+      "metricool_id": "445756050",
+      "media": "https://static.metricool.com/planner/202611/2740762-file-10057551203637107685.mp4"
+    },
+    {
+      "date": "2026-12-02",
+      "slot": "11:00",
+      "content": "akquise-makler",
+      "shortcode": "DfnMQV7hnQy",
+      "variant": "V4",
+      "metricool_id": "450013516",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-11716536561462325580.mp4"
+    },
+    {
+      "date": "2026-12-02",
+      "slot": "18:00",
+      "content": "kernsanierung-messie",
+      "shortcode": "DZVLojbCLR8",
+      "variant": "V1",
+      "metricool_id": "450013640",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-4384790494801945994.mp4"
+    },
+    {
+      "date": "2026-12-02",
+      "slot": "19:00",
+      "content": "hundetrainer-akquise",
+      "shortcode": "DWmFb06lUFA",
+      "variant": "V1",
+      "metricool_id": "450013706",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-9698180720857006719.mp4"
+    },
+    {
+      "date": "2026-12-02",
+      "slot": "20:00",
+      "content": "ki-due-diligence",
+      "shortcode": "DWy9SaCoK9O",
+      "variant": "V1",
+      "metricool_id": "450013780",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-3310583555733155732.mp4"
+    },
+    {
+      "date": "2026-12-02",
+      "slot": "21:00",
+      "content": "parkett-weissanteil",
+      "shortcode": "DW_1RsAAayf",
+      "variant": "V8",
+      "metricool_id": "450013833",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-10131873526034119179.mp4"
+    },
+    {
+      "date": "2026-12-03",
+      "slot": "11:00",
+      "content": "hundetrainer-akquise",
+      "shortcode": "DWmFb06lUFA",
+      "variant": "V6",
+      "metricool_id": "450014407",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-14911183077930213819.mp4"
+    },
+    {
+      "date": "2026-12-03",
+      "slot": "15:00",
+      "content": "ki-due-diligence",
+      "shortcode": "DWy9SaCoK9O",
+      "variant": "V6",
+      "metricool_id": "450014511",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-12059549596329426620.mp4"
+    },
+    {
+      "date": "2026-12-03",
+      "slot": "19:00",
+      "content": "kernsanierung-messie",
+      "shortcode": "DZVLojbCLR8",
+      "variant": "V6",
+      "metricool_id": "450014710",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-17869176249889213115.mp4"
+    },
+    {
+      "date": "2026-12-03",
+      "slot": "20:00",
+      "content": "parkett-weissanteil",
+      "shortcode": "DW_1RsAAayf",
+      "variant": "V12",
+      "metricool_id": "450014793",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-5248026837865972277.mp4"
+    },
+    {
+      "date": "2026-12-03",
+      "slot": "21:00",
+      "content": "akquise-makler",
+      "shortcode": "DfnMQV7hnQy",
+      "variant": "V8",
+      "metricool_id": "450014862",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-6134076372397674362.mp4"
+    },
+    {
+      "date": "2026-12-04",
+      "slot": "11:00",
+      "content": "akquise-makler",
+      "shortcode": "DfnMQV7hnQy",
+      "variant": "V12",
+      "metricool_id": "450015381",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-17891902551157076762.mp4"
+    },
+    {
+      "date": "2026-12-04",
+      "slot": "15:00",
+      "content": "hundetrainer-akquise",
+      "shortcode": "DWmFb06lUFA",
+      "variant": "V3",
+      "metricool_id": "450015457",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-7344891622708080448.mp4"
+    },
+    {
+      "date": "2026-12-04",
+      "slot": "17:00",
+      "content": "ki-due-diligence",
+      "shortcode": "DWy9SaCoK9O",
+      "variant": "V3",
+      "metricool_id": "450015591",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-8086559895924778951.mp4"
+    },
+    {
+      "date": "2026-12-04",
+      "slot": "20:00",
+      "content": "kernsanierung-messie",
+      "shortcode": "DZVLojbCLR8",
+      "variant": "V3",
+      "metricool_id": "450015717",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-6499860840965345060.mp4"
+    },
+    {
+      "date": "2026-12-04",
+      "slot": "21:00",
+      "content": "parkett-weissanteil",
+      "shortcode": "DW_1RsAAayf",
+      "variant": "V5",
+      "metricool_id": "450015765",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-15399922856788072290.mp4"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "11:00",
+      "content": "lichtfloeten",
+      "shortcode": "Ddospp-DMvn",
+      "variant": "V1",
+      "metricool_id": "454651260",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-13786211240889386072.mp4"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "15:00",
+      "content": "schimmel-ursache",
+      "shortcode": "De18kacCSsl",
+      "variant": "V1",
+      "metricool_id": "454651310",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-15072066642953411891.mp4"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "17:00",
+      "content": "kernsanierung-messie",
+      "shortcode": "DZVLojbCLR8",
+      "variant": "V9",
+      "metricool_id": "454651400",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-14501272566183822502.mp4"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "18:00",
+      "content": "hundetrainer-akquise",
+      "shortcode": "DWmFb06lUFA",
+      "variant": "V7",
+      "metricool_id": "454651459",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-786474300314662712.mp4"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "19:00",
+      "content": "ki-due-diligence",
+      "shortcode": "DWy9SaCoK9O",
+      "variant": "V7",
+      "metricool_id": "454651541",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-12034956401884668825.mp4"
+    },
+    {
+      "date": "2026-12-05",
+      "slot": "21:00",
+      "content": "renovierungskosten-raum",
+      "shortcode": "DgLBle8KGWu",
+      "variant": "V1",
+      "metricool_id": "454651589",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-15756628930635868837.mp4"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "11:00",
+      "content": "kernsanierung-messie",
+      "shortcode": "DZVLojbCLR8",
+      "variant": "V7",
+      "metricool_id": "454652138",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-356565499920091502.mp4"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "15:00",
+      "content": "renovierungskosten-raum",
+      "shortcode": "DgLBle8KGWu",
+      "variant": "V6",
+      "metricool_id": "454652198",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-6900009627376855537.mp4"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "17:00",
+      "content": "lichtfloeten",
+      "shortcode": "Ddospp-DMvn",
+      "variant": "V6",
+      "metricool_id": "454652248",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-4206771739443953532.mp4"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "18:00",
+      "content": "hundetrainer-akquise",
+      "shortcode": "DWmFb06lUFA",
+      "variant": "V10",
+      "metricool_id": "454652283",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-4643594604509997822.mp4"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "19:00",
+      "content": "ki-due-diligence",
+      "shortcode": "DWy9SaCoK9O",
+      "variant": "V10",
+      "metricool_id": "454652325",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-1502167480021854460.mp4"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "20:00",
+      "content": "schimmel-ursache",
+      "shortcode": "De18kacCSsl",
+      "variant": "V6",
+      "metricool_id": "454652376",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-8503015789559880897.mp4"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "15:00",
+      "content": "kernsanierung-messie",
+      "shortcode": "DZVLojbCLR8",
+      "variant": "V10",
+      "metricool_id": "454652825",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-3245489520091426775.mp4"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "17:00",
+      "content": "renovierungskosten-raum",
+      "shortcode": "DgLBle8KGWu",
+      "variant": "V3",
+      "metricool_id": "454652894",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-4548688443299035329.mp4"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "18:00",
+      "content": "lichtfloeten",
+      "shortcode": "Ddospp-DMvn",
+      "variant": "V3",
+      "metricool_id": "454652929",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-13932961922286081981.mp4"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "19:00",
+      "content": "hundetrainer-akquise",
+      "shortcode": "DWmFb06lUFA",
+      "variant": "V4",
+      "metricool_id": "454652983",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-2122250941069208814.mp4"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "20:00",
+      "content": "ki-due-diligence",
+      "shortcode": "DWy9SaCoK9O",
+      "variant": "V4",
+      "metricool_id": "454653066",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-9427199142768468294.mp4"
+    },
+    {
+      "date": "2026-12-07",
+      "slot": "21:00",
+      "content": "schimmel-ursache",
+      "shortcode": "De18kacCSsl",
+      "variant": "V3",
+      "metricool_id": "454653109",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-15321115298060861400.mp4"
     }
-   ],
-   "block": [],
-   "start": "2026-12-02",
-   "lane": 1,
-   "trial_days": [
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04",
-    "2026-12-05",
-    "2026-12-06",
-    "2026-12-07"
-   ]
-  },
-  {
-   "content": "hundetrainer-akquise",
-   "shortcode": "DWmFb06lUFA",
-   "title": "Hundetrainer musst du kennen...🦮",
-   "hook_line": "Wie kommst du über Hundetrainer an Immobilien?",
-   "caption": "Hundetrainer musst du kennen...🦮\n\nDer liebe Lennart von @immo.off.market beantwortet mir ein paar interessante Fragen🙏\n\n#fixundflip #immobilienhandel #flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
-   "hooks": [
-    "Alle Hundetrainer in Hannover habe ich kontaktiert.",
-    "Wer einen Welpen kauft, zieht oft um.",
-    "Neuer Hund heißt Umzug, und das übersiehst du."
-   ],
-   "queue": [
+  ],
+  "results": [
     {
-     "v": "V8",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWmFb06lUFA_V8.mp4"
+      "content": "elektrik-2adern",
+      "variant": "V1",
+      "views": 3429,
+      "shares": 4,
+      "saves": 5,
+      "skip": 46.7
     },
     {
-     "v": "V12",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWmFb06lUFA_V12.mp4"
+      "content": "elektrik-2adern",
+      "variant": "V6",
+      "views": 7,
+      "shares": 0,
+      "saves": 0,
+      "skip": 57.1
     },
     {
-     "v": "V5",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWmFb06lUFA_V5.mp4"
+      "content": "elektrik-2adern",
+      "variant": "V3",
+      "views": 4,
+      "shares": 0,
+      "saves": 0,
+      "skip": 66.7
+    },
+    {
+      "content": "elektrik-2adern",
+      "variant": "V7",
+      "views": 3,
+      "shares": 0,
+      "saves": 0,
+      "skip": 50.0
+    },
+    {
+      "content": "elektrik-2adern",
+      "variant": "V10",
+      "views": 2151,
+      "shares": 1,
+      "saves": 1,
+      "skip": 56.8
+    },
+    {
+      "content": "elektrik-2adern",
+      "variant": "V4",
+      "views": 172,
+      "shares": 0,
+      "saves": 0,
+      "skip": 82.9
+    },
+    {
+      "content": "elektrik-2adern",
+      "variant": "V8",
+      "views": 4,
+      "shares": 0,
+      "saves": 0,
+      "skip": 0.0
+    },
+    {
+      "content": "elektrik-2adern",
+      "variant": "V12",
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "skip": 0.0
+    },
+    {
+      "content": "elektrik-2adern",
+      "variant": "V5",
+      "views": 1,
+      "shares": 0,
+      "saves": 0,
+      "skip": 0.0
+    },
+    {
+      "content": "ikea-kueche",
+      "variant": "V1",
+      "views": 5777,
+      "shares": 29,
+      "saves": 40,
+      "skip": 50.9
+    },
+    {
+      "content": "ikea-kueche",
+      "variant": "V6",
+      "views": 15,
+      "shares": 0,
+      "saves": 0,
+      "skip": 64.3
+    },
+    {
+      "content": "ikea-kueche",
+      "variant": "V3",
+      "views": 10,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
+    },
+    {
+      "content": "ikea-kueche",
+      "variant": "V9",
+      "views": 9,
+      "shares": 0,
+      "saves": 0,
+      "skip": 71.4
+    },
+    {
+      "content": "ikea-kueche",
+      "variant": "V7",
+      "views": 4,
+      "shares": 0,
+      "saves": 0,
+      "skip": 75.0
+    },
+    {
+      "content": "ikea-kueche",
+      "variant": "V10",
+      "views": 437,
+      "shares": 1,
+      "saves": 0,
+      "skip": 76.8
+    },
+    {
+      "content": "ikea-kueche",
+      "variant": "V4",
+      "views": 19687,
+      "shares": 30,
+      "saves": 21,
+      "skip": 46.6
+    },
+    {
+      "content": "ikea-kueche",
+      "variant": "V8",
+      "views": 7556,
+      "shares": 5,
+      "saves": 11,
+      "skip": 50.8
+    },
+    {
+      "content": "ikea-kueche",
+      "variant": "V12",
+      "views": 5,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
+    },
+    {
+      "content": "aluleiste",
+      "variant": "V1",
+      "views": 68018,
+      "shares": 62,
+      "saves": 95,
+      "skip": 30.0
+    },
+    {
+      "content": "aluleiste",
+      "variant": "V6",
+      "views": 59356,
+      "shares": 9,
+      "saves": 12,
+      "skip": 33.7
+    },
+    {
+      "content": "aluleiste",
+      "variant": "V3",
+      "views": 4,
+      "shares": 0,
+      "saves": 0,
+      "skip": 33.3
+    },
+    {
+      "content": "aluleiste",
+      "variant": "V9",
+      "views": 5,
+      "shares": 0,
+      "saves": 0,
+      "skip": 33.3
+    },
+    {
+      "content": "aluleiste",
+      "variant": "V7",
+      "views": 9467,
+      "shares": 9,
+      "saves": 13,
+      "skip": 51.0
+    },
+    {
+      "content": "aluleiste",
+      "variant": "V10",
+      "views": 7205,
+      "shares": 0,
+      "saves": 2,
+      "skip": 29.9
+    },
+    {
+      "content": "aluleiste",
+      "variant": "V4",
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "skip": 0.0
+    },
+    {
+      "content": "aluleiste",
+      "variant": "V8",
+      "views": 1,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
+    },
+    {
+      "content": "aluleiste",
+      "variant": "V12",
+      "views": 3,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
+    },
+    {
+      "content": "aluleiste",
+      "variant": "V5",
+      "views": 1,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
+    },
+    {
+      "content": "duschpodest",
+      "variant": "V1",
+      "views": 688,
+      "shares": 0,
+      "saves": 1,
+      "skip": 63.9
+    },
+    {
+      "content": "duschpodest",
+      "variant": "V6",
+      "views": 9,
+      "shares": 0,
+      "saves": 0,
+      "skip": 71.4
+    },
+    {
+      "content": "duschpodest",
+      "variant": "V3",
+      "views": 3,
+      "shares": 0,
+      "saves": 0,
+      "skip": 66.7
+    },
+    {
+      "content": "duschpodest",
+      "variant": "V9",
+      "views": 5,
+      "shares": 0,
+      "saves": 0,
+      "skip": 40.0
+    },
+    {
+      "content": "duschpodest",
+      "variant": "V7",
+      "views": 3,
+      "shares": 0,
+      "saves": 0,
+      "skip": 33.3
+    },
+    {
+      "content": "duschpodest",
+      "variant": "V10",
+      "views": 2381,
+      "shares": 1,
+      "saves": 5,
+      "skip": 55.4
+    },
+    {
+      "content": "duschpodest",
+      "variant": "V4",
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "skip": 0.0
+    },
+    {
+      "content": "duschpodest",
+      "variant": "V8",
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "skip": 0.0
+    },
+    {
+      "content": "duschpodest",
+      "variant": "V12",
+      "views": 3,
+      "shares": 0,
+      "saves": 0,
+      "skip": 66.7
+    },
+    {
+      "content": "led-leisten",
+      "variant": "V1",
+      "views": 294,
+      "shares": 0,
+      "saves": 1,
+      "skip": 63.8
+    },
+    {
+      "content": "led-leisten",
+      "variant": "V6",
+      "views": 6,
+      "shares": 0,
+      "saves": 0,
+      "skip": 60.0
+    },
+    {
+      "content": "led-leisten",
+      "variant": "V3",
+      "views": 4,
+      "shares": 0,
+      "saves": 0,
+      "skip": 75.0
+    },
+    {
+      "content": "led-leisten",
+      "variant": "V9",
+      "views": 4,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
+    },
+    {
+      "content": "led-leisten",
+      "variant": "V7",
+      "views": 1,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
+    },
+    {
+      "content": "led-leisten",
+      "variant": "V10",
+      "views": 503,
+      "shares": 1,
+      "saves": 1,
+      "skip": 68.0
+    },
+    {
+      "content": "led-leisten",
+      "variant": "V4",
+      "views": 3,
+      "shares": 0,
+      "saves": 0,
+      "skip": 66.7
+    },
+    {
+      "content": "led-leisten",
+      "variant": "V8",
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "skip": 0.0
+    },
+    {
+      "content": "led-leisten",
+      "variant": "V12",
+      "views": 3,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
+    },
+    {
+      "content": "led-leisten",
+      "variant": "V5",
+      "views": 3,
+      "shares": 0,
+      "saves": 0,
+      "skip": 33.3
+    },
+    {
+      "content": "besichtigung-tools",
+      "variant": "V1",
+      "views": 7563,
+      "shares": 23,
+      "saves": 96,
+      "skip": 38.2
+    },
+    {
+      "content": "besichtigung-tools",
+      "variant": "V6",
+      "views": 5,
+      "shares": 0,
+      "saves": 0,
+      "skip": 75.0
+    },
+    {
+      "content": "besichtigung-tools",
+      "variant": "V3",
+      "views": 8,
+      "shares": 0,
+      "saves": 0,
+      "skip": 57.1
+    },
+    {
+      "content": "besichtigung-tools",
+      "variant": "V7",
+      "views": 3,
+      "shares": 0,
+      "saves": 0,
+      "skip": 66.7
+    },
+    {
+      "content": "besichtigung-tools",
+      "variant": "V10",
+      "views": 2148,
+      "shares": 1,
+      "saves": 1,
+      "skip": 44.2
+    },
+    {
+      "content": "besichtigung-tools",
+      "variant": "V4",
+      "views": 1,
+      "shares": 0,
+      "saves": 0,
+      "skip": 0.0
+    },
+    {
+      "content": "besichtigung-tools",
+      "variant": "V8",
+      "views": 1,
+      "shares": 0,
+      "saves": 0,
+      "skip": 0.0
+    },
+    {
+      "content": "besichtigung-tools",
+      "variant": "V12",
+      "views": 2,
+      "shares": 0,
+      "saves": 0,
+      "skip": 50.0
+    },
+    {
+      "content": "besichtigung-tools",
+      "variant": "V5",
+      "views": 1,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
+    },
+    {
+      "content": "duschglas-streben",
+      "variant": "V1",
+      "views": 21,
+      "shares": 0,
+      "saves": 0,
+      "skip": 81.0
+    },
+    {
+      "content": "duschglas-streben",
+      "variant": "V6",
+      "views": 9,
+      "shares": 0,
+      "saves": 0,
+      "skip": 55.6
+    },
+    {
+      "content": "duschglas-streben",
+      "variant": "V3",
+      "views": 11,
+      "shares": 0,
+      "saves": 0,
+      "skip": 70.0
+    },
+    {
+      "content": "duschglas-streben",
+      "variant": "V7",
+      "views": 3,
+      "shares": 0,
+      "saves": 0,
+      "skip": 66.7
+    },
+    {
+      "content": "duschglas-streben",
+      "variant": "V10",
+      "views": 171,
+      "shares": 0,
+      "saves": 0,
+      "skip": 73.3
+    },
+    {
+      "content": "duschglas-streben",
+      "variant": "V4",
+      "views": 5,
+      "shares": 0,
+      "saves": 0,
+      "skip": 80.0
+    },
+    {
+      "content": "duschglas-streben",
+      "variant": "V8",
+      "views": 1,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
+    },
+    {
+      "content": "duschglas-streben",
+      "variant": "V12",
+      "views": 4,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
+    },
+    {
+      "content": "duschglas-streben",
+      "variant": "V5",
+      "views": 2,
+      "shares": 0,
+      "saves": 0,
+      "skip": 50.0
+    },
+    {
+      "content": "reihenhaus-15j",
+      "variant": "V1",
+      "views": 2884,
+      "shares": 5,
+      "saves": 11,
+      "skip": 54.0
+    },
+    {
+      "content": "reihenhaus-15j",
+      "variant": "V6",
+      "views": 7,
+      "shares": 0,
+      "saves": 0,
+      "skip": 85.7
+    },
+    {
+      "content": "reihenhaus-15j",
+      "variant": "V3",
+      "views": 1,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
+    },
+    {
+      "content": "reihenhaus-15j",
+      "variant": "V9",
+      "views": 3,
+      "shares": 0,
+      "saves": 0,
+      "skip": 66.7
+    },
+    {
+      "content": "reihenhaus-15j",
+      "variant": "V7",
+      "views": 4,
+      "shares": 0,
+      "saves": 0,
+      "skip": 75.0
+    },
+    {
+      "content": "reihenhaus-15j",
+      "variant": "V10",
+      "views": 720,
+      "shares": 0,
+      "saves": 0,
+      "skip": 57.1
+    },
+    {
+      "content": "reihenhaus-15j",
+      "variant": "V4",
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
+    },
+    {
+      "content": "reihenhaus-15j",
+      "variant": "V8",
+      "views": 1,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
+    },
+    {
+      "content": "reihenhaus-15j",
+      "variant": "V12",
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
+    },
+    {
+      "content": "reihenhaus-15j",
+      "variant": "V5",
+      "views": 2,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
+    },
+    {
+      "content": "fliese-ark-ivory",
+      "variant": "V1",
+      "views": 465,
+      "shares": 1,
+      "saves": 3,
+      "skip": 54.8
+    },
+    {
+      "content": "fliese-ark-ivory",
+      "variant": "V6",
+      "views": 2,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
+    },
+    {
+      "content": "fliese-ark-ivory",
+      "variant": "V3",
+      "views": 1,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
+    },
+    {
+      "content": "fliese-ark-ivory",
+      "variant": "V7",
+      "views": 4,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
+    },
+    {
+      "content": "fliese-ark-ivory",
+      "variant": "V10",
+      "views": 2088,
+      "shares": 1,
+      "saves": 1,
+      "skip": 42.6
+    },
+    {
+      "content": "fliese-ark-ivory",
+      "variant": "V4",
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
+    },
+    {
+      "content": "fliese-ark-ivory",
+      "variant": "V12",
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
+    },
+    {
+      "content": "fliese-ark-ivory",
+      "variant": "V5",
+      "views": 2,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
     }
-   ],
-   "block": [],
-   "start": "2026-12-02",
-   "lane": 4,
-   "trial_days": [
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04",
-    "2026-12-05",
-    "2026-12-06",
-    "2026-12-07"
-   ]
+  ],
+  "variant_wins": {
+    "V1": 7,
+    "V10": 3
   },
-  {
-   "content": "ki-due-diligence",
-   "shortcode": "DWy9SaCoK9O",
-   "title": "Kill diese Zeitfresser⌛",
-   "hook_line": "Wie prüfst du 300 Objekte im Monat?",
-   "caption": "Kill diese Zeitfresser⌛\n\nDer liebe Lennart von @immo.off.market beantwortet mir ein paar interessante Fragen🙏\n\n#fixundflip #immobilienhandel #flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
-   "hooks": [
-    "200 bis 300 Objekte im Monat prüfen, wie?",
-    "KI trägt jedes Exposé per Knopfdruck für dich ein.",
-    "Exposés von Hand einpflegen frisst deine Zeit."
-   ],
-   "queue": [
+  "processed": [
     {
-     "v": "V8",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWy9SaCoK9O_V8.mp4"
+      "shortcode": "Ddo6J1QDAJN",
+      "title": "Günstige Loft-Türen von der Stange",
+      "versions": {
+        "V1": "https://static.metricool.com/planner/202610/2740762-file-13163361442993014842.mp4"
+      },
+      "trial_day": "2026-10-10",
+      "repost": "2026-10-17",
+      "run": "2026-10"
     },
     {
-     "v": "V12",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWy9SaCoK9O_V12.mp4"
+      "shortcode": "DdwogfbjX7D",
+      "title": "Das wird es bei mir nie geben",
+      "versions": {
+        "V1": "https://static.metricool.com/planner/202610/2740762-file-6585103776009268790.mp4"
+      },
+      "trial_day": "2026-10-11",
+      "repost": "2026-10-21",
+      "run": "2026-10"
     },
     {
-     "v": "V5",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWy9SaCoK9O_V5.mp4"
+      "shortcode": "Dd4JXUDkYQ6",
+      "title": "Übertreibs bitte nicht",
+      "versions": {
+        "V1": "https://static.metricool.com/planner/202610/2740762-file-16117388925060976086.mp4"
+      },
+      "trial_day": "2026-10-12",
+      "repost": "2026-10-26",
+      "run": "2026-10"
+    },
+    {
+      "shortcode": "Dd4W8zJG1Ka",
+      "title": "Elektrik: du brauchst 3 Adern",
+      "versions": {
+        "V1": "https://static.metricool.com/planner/202610/2740762-file-15177694233154236371.mp4"
+      },
+      "trial_day": "2026-10-13",
+      "repost": "2026-10-30",
+      "run": "2026-10"
+    },
+    {
+      "shortcode": "DduDwJSAuBK",
+      "title": "Sockelleisten mit Acryl abfugen",
+      "versions": {
+        "V1": "https://static.metricool.com/planner/202610/2740762-file-6415687954438789762.mp4"
+      },
+      "trial_day": "2026-10-14",
+      "repost": "2026-11-03",
+      "run": "2026-10"
+    },
+    {
+      "shortcode": "DeZniczFIVk",
+      "title": "1500€ für so eine Tür?😱",
+      "versions": {
+        "V1": "https://static.metricool.com/planner/202611/2740762-file-11034605684762442132.mp4",
+        "V2": "https://static.metricool.com/planner/202611/2740762-file-5177611973685155544.mp4",
+        "V3": "https://static.metricool.com/planner/202611/2740762-file-4793209576663997257.mp4",
+        "V4": "https://static.metricool.com/planner/202611/2740762-file-14147690048417027031.mp4",
+        "V5": "https://static.metricool.com/planner/202611/2740762-file-16134771374004062774.mp4"
+      },
+      "trial_day": "2026-11-20",
+      "repost": "2026-11-28",
+      "run": "2026-11"
+    },
+    {
+      "shortcode": "DezXtEIABlp",
+      "title": "Messi-Wohnung für 173.000 € gekauft 🏚️➡️✨",
+      "versions": {
+        "V1": "https://static.metricool.com/planner/202611/2740762-file-12268466628448567980.mp4",
+        "V2": "https://static.metricool.com/planner/202611/2740762-file-6639343577319849386.mp4",
+        "V3": "https://static.metricool.com/planner/202611/2740762-file-15536590321360922510.mp4",
+        "V5": "https://static.metricool.com/planner/202611/2740762-file-11440322440868873766.mp4"
+      },
+      "trial_day": "2026-11-12",
+      "repost": "2026-11-19",
+      "run": "2026-11"
+    },
+    {
+      "shortcode": "DfXh2EZyN-w",
+      "title": "Was war das dreisteste Angebot, das du je für eine Bad Renovierung bekommen hast?🛁",
+      "versions": {
+        "V1": "https://static.metricool.com/planner/202611/2740762-file-14265342449473439641.mp4",
+        "V2": "https://static.metricool.com/planner/202611/2740762-file-16162752182573525885.mp4",
+        "V3": "https://static.metricool.com/planner/202611/2740762-file-11800614338086094967.mp4",
+        "V5": "https://static.metricool.com/planner/202611/2740762-file-10435299787481243078.mp4"
+      },
+      "trial_day": "2026-11-13",
+      "repost": "2026-11-23",
+      "run": "2026-11"
+    },
+    {
+      "shortcode": "DfKpmBMBfvI",
+      "title": "Kann so laufen, muss es aber nicht...😉",
+      "versions": {
+        "V1": "https://static.metricool.com/planner/202611/2740762-file-2376152804825071940.mp4",
+        "V2": "https://static.metricool.com/planner/202611/2740762-file-7847675739637857039.mp4",
+        "V3": "https://static.metricool.com/planner/202611/2740762-file-8068598218606209880.mp4",
+        "V4": "https://static.metricool.com/planner/202611/2740762-file-13433806080574707254.mp4",
+        "V5": "https://static.metricool.com/planner/202611/2740762-file-743211749915805804.mp4"
+      },
+      "trial_day": "2026-11-14",
+      "repost": "2026-12-02",
+      "run": "2026-11"
+    },
+    {
+      "shortcode": "DfaG6E_KyM1",
+      "title": "Was sagst du zu dieser Fliese und wie findest du das Fugenbild bie 120x60cm?🧐",
+      "versions": {
+        "V1": "https://static.metricool.com/planner/202611/2740762-file-282602752542029774.mp4",
+        "V2": "https://static.metricool.com/planner/202611/2740762-file-16585497978043977973.mp4",
+        "V3": "https://static.metricool.com/planner/202611/2740762-file-9118226415685434859.mp4",
+        "V5": "https://static.metricool.com/planner/202611/2740762-file-7516486621570618408.mp4"
+      },
+      "trial_day": "2026-11-15",
+      "repost": "2026-12-06",
+      "run": "2026-11"
+    },
+    {
+      "shortcode": "Dax4XbSgIeF",
+      "title": "Günstige Loft-Türen von der Stange",
+      "run": "2026-11-13 Lanes v2"
+    },
+    {
+      "shortcode": "DcJbY6Fk3fb",
+      "title": "Dann musst du immer die Elektrik neu machen",
+      "run": "2026-11-13 Lanes v2"
+    },
+    {
+      "shortcode": "DYr-syhlLXQ",
+      "title": "Was denkst du hat diese Küche gekostet?",
+      "run": "2026-11-13 Lanes v2"
+    },
+    {
+      "shortcode": "DaqJj5LClaJ",
+      "title": "Wenns nicht anders geht gibts ein Duschpodest",
+      "run": "2026-11-13 Lanes v2"
+    },
+    {
+      "shortcode": "DaYIF5AD-MJ",
+      "title": "Das wird es bei mir nie geben",
+      "run": "2026-11-13 Lanes v2"
+    },
+    {
+      "shortcode": "DXpCrbvgebK",
+      "title": "Unser Reihenhaus ist fertig",
+      "run": "2026-11-13-c"
+    },
+    {
+      "shortcode": "DUWAOKuCCUG",
+      "title": "Besichtigungen das hab ich dabei",
+      "run": "2026-11-13-c"
+    },
+    {
+      "shortcode": "DTQellPk2Is",
+      "title": "LED Leisten bei Fix & Flip",
+      "run": "2026-11-13-c"
+    },
+    {
+      "shortcode": "De9c4hNPOOb",
+      "title": "Übertreibs bitte nicht (Duschglas, schwarze Streben)",
+      "run": "2026-11-13d"
+    },
+    {
+      "shortcode": "DdCEoaUDROU",
+      "title": "Unsere Lieblingsfliese",
+      "run": "2026-11-22a"
+    },
+    {
+      "shortcode": "DW_1RsAAayf",
+      "title": "Meine Bodenfarbe ist Parkett",
+      "run": "2026-11-22a"
+    },
+    {
+      "shortcode": "DfnMQV7hnQy",
+      "title": "Dein bester Akquise-Tipp für sanierungsbedürftige Wohnungen und Häuser? 🏚🔍 Das wurde ich in den Kommentaren gefragt.",
+      "run": "2026-11-25a"
+    },
+    {
+      "shortcode": "DZVLojbCLR8",
+      "title": "Diese Wohnung war komplett zugestellt, wir haben einmal kernsaniert😱",
+      "run": "2026-12-01a"
+    },
+    {
+      "shortcode": "DWmFb06lUFA",
+      "title": "Hundetrainer musst du kennen...🦮",
+      "run": "2026-12-01a"
+    },
+    {
+      "shortcode": "DWy9SaCoK9O",
+      "title": "Kill diese Zeitfresser⌛",
+      "run": "2026-12-01a"
+    },
+    {
+      "shortcode": "DgLBle8KGWu",
+      "title": "💶🔨 Das kostet uns die Renovierung, Raum für Raum.",
+      "run": "2026-12-04a"
+    },
+    {
+      "shortcode": "Ddospp-DMvn",
+      "title": "Richtig schöne Lichtflöten💡",
+      "run": "2026-12-04a"
+    },
+    {
+      "shortcode": "De18kacCSsl",
+      "title": "Schimmel Ursache: Baumangel oder falsch gelüftet?⚠️",
+      "run": "2026-12-04a"
     }
-   ],
-   "block": [],
-   "start": "2026-12-02",
-   "lane": 5,
-   "trial_days": [
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04",
-    "2026-12-05",
-    "2026-12-06",
-    "2026-12-07"
-   ]
-  },
-  {
-   "content": "renovierungskosten-raum",
-   "shortcode": "DgLBle8KGWu",
-   "title": "💶🔨 Das kostet uns die Renovierung, Raum für Raum.",
-   "hook_line": "Was kostet dich die Sanierung wirklich?",
-   "caption": "💶🔨 Das kostet uns die Renovierung, Raum für Raum.\n\n🛁 Bad 6,5 m²: 14.000 €, Fliese knapp 29 €/m²\n🪟 7 neue Fenster: 8.000 €, rund 850 € pro Fenster\n🧱 Wand: ca. 35 €/m²\n📐 Trick: Wohnfläche × 3,75 = Wand und Decke grob geschätzt\n🪵 Fischgrät-Vinyl: verlegt knapp 60 €/m²\n🚪 Zarge und Tür neu: ca. 550 € mit Einbau\n\nWas hältst du von diesen Kosten? Hättest du es günstiger hinbekommen? 👇\n\nKommentiere \"Tools\" und ich schick dir den Link zu unserer Einkaufsgemeinschaft🫶\n\n#fixundflip #immobilienhandel #flipperimmo #kaufenrenovierenverkaufen #renovierungskosten #sanierung #baustelle\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
-   "hooks": [
-    "Bad 6,5 m²: 14.000 €.",
-    "Hättest du es günstiger hinbekommen?",
-    "Hast du Fenster für 8.000 € eingeplant?"
-   ],
-   "queue": [
+  ],
+  "skipped": [
     {
-     "v": "V7",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/DgLBle8KGWu_V7.mp4"
+      "shortcode": "DeO-RrksIA2",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-10"
     },
     {
-     "v": "V10",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/DgLBle8KGWu_V10.mp4"
+      "shortcode": "DeaFrj0sIrq",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11"
     },
     {
-     "v": "V4",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/DgLBle8KGWu_V4.mp4"
+      "shortcode": "DXAh1p_DJuu",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-13-c"
     },
     {
-     "v": "V8",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/DgLBle8KGWu_V8.mp4"
+      "shortcode": "DWtYhprjAB0",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-13-c"
     },
     {
-     "v": "V12",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/DgLBle8KGWu_V12.mp4"
+      "shortcode": "DaIVo_vMNuw",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-13-c"
+    },
+    {
+      "shortcode": "DdUUtomMGwg",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-13-c"
+    },
+    {
+      "shortcode": "DYSS6OJMNXe",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-13-c"
+    },
+    {
+      "shortcode": "DT3osk3DPDg",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-13-c"
+    },
+    {
+      "shortcode": "DWQ-6IBDFLz",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-13-c"
+    },
+    {
+      "shortcode": "Dc24Wg2MxYi",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-13-c"
+    },
+    {
+      "shortcode": "DdWrGzZD7go",
+      "grund": "Musik-Reel",
+      "run": "2026-11-13-c"
+    },
+    {
+      "shortcode": "DeUrsviCsZ6",
+      "grund": "Trial Reel, Thema Loft-Tür läuft als Lane",
+      "run": "2026-11-13-c"
+    },
+    {
+      "shortcode": "DW4HIQliUfr",
+      "grund": "Thema Sockelleisten Acryl lief in den letzten 60 Tagen",
+      "run": "2026-11-13-c"
+    },
+    {
+      "shortcode": "DeHmgFKFSA1",
+      "grund": "Thema Diamond-Door-Tür läuft (tuer-1500)",
+      "run": "2026-11-13-c"
+    },
+    {
+      "shortcode": "DemKyv6kxOE",
+      "grund": "Thema Loft-Tür läuft als Lane",
+      "run": "2026-11-13d"
+    },
+    {
+      "shortcode": "DeweEVzDS5i",
+      "grund": "Thema Aluleiste läuft als Lane",
+      "run": "2026-11-13d"
+    },
+    {
+      "shortcode": "DerpEunDZ1Z",
+      "grund": "Thema Diamond-Door-Tür läuft (tuer-1500)",
+      "run": "2026-11-13d"
+    },
+    {
+      "shortcode": "DeXC_ssmNHk",
+      "grund": "Musik-Reel",
+      "run": "2026-11-25a"
+    },
+    {
+      "shortcode": "Ddji_63AAqq",
+      "grund": "Thema Boden/Parkett weiß geölt läuft als Lane parkett-weissanteil",
+      "run": "2026-11-25a"
+    },
+    {
+      "shortcode": "DfC7EnfyEJJ",
+      "grund": "Thema Diamond-Door-Tür",
+      "run": "2026-11-25a"
+    },
+    {
+      "shortcode": "DfPzBb_ploc",
+      "grund": "Thema Diamond-Door-Tür",
+      "run": "2026-11-25a"
+    },
+    {
+      "shortcode": "DfhLr8tRW5Y",
+      "grund": "Thema Diamond-Door-Tür",
+      "run": "2026-11-25a"
+    },
+    {
+      "shortcode": "DdmH6CvD_O1",
+      "grund": "Thema LED-Leisten läuft als Lane",
+      "run": "2026-11-25a"
+    },
+    {
+      "shortcode": "DfSDNGoMbsO",
+      "grund": "Thema Sockelleiste Acryl lief in den letzten 60 Tagen",
+      "run": "2026-11-25a"
+    },
+    {
+      "shortcode": "Dbs-suvMmAE",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-25a"
+    },
+    {
+      "shortcode": "DfzPp9-si2h",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-25a"
+    },
+    {
+      "shortcode": "Dfmdo93s0J8",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-25a"
+    },
+    {
+      "shortcode": "DdqxMP2sKxs",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-25a"
+    },
+    {
+      "shortcode": "DdBzIVkssiE",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-25a"
+    },
+    {
+      "shortcode": "DcyzeeTMPze",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-25a"
+    },
+    {
+      "shortcode": "Dd9TRv8komO",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-25a"
+    },
+    {
+      "shortcode": "DfkaRCjF39p",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-25a"
+    },
+    {
+      "shortcode": "DdOX7ubs8jG",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-25a"
+    },
+    {
+      "shortcode": "DezXtEIABlp",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-28a"
+    },
+    {
+      "shortcode": "Dd9gaR7D9vp",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-28a"
+    },
+    {
+      "shortcode": "DfKpmBMBfvI",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-28a"
+    },
+    {
+      "shortcode": "DfaG6E_KyM1",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-28a"
+    },
+    {
+      "shortcode": "DeobNYsAhmX",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-28a"
+    },
+    {
+      "shortcode": "DdzXYBoDIjj",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-28a"
+    },
+    {
+      "shortcode": "DduDwJSAuBK",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-28a"
+    },
+    {
+      "shortcode": "DfHwFglush-",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-28a"
+    },
+    {
+      "shortcode": "De7MuRLvwHJ",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-28a"
+    },
+    {
+      "shortcode": "DcERTrHjmIT",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-28a"
+    },
+    {
+      "shortcode": "DdJy4B0j1gn",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-28a"
+    },
+    {
+      "shortcode": "DeuN_ulFd89",
+      "grund": "kein MP4 in Metricool",
+      "run": "2026-11-28a"
+    },
+    {
+      "shortcode": "Ddt2MJ4iO_A",
+      "grund": "Score zu niedrig (8)",
+      "run": "2026-11-28a"
+    },
+    {
+      "shortcode": "DbV7bm6jFE5",
+      "grund": "Thema Elektrik 3 Adern läuft/lief als Lane (elektrik-2adern)",
+      "run": "2026-12-01"
     }
-   ],
-   "block": [],
-   "start": "2026-12-05",
-   "lane": 2,
-   "trial_days": [
-    "2026-12-05",
-    "2026-12-06",
-    "2026-12-07"
-   ]
-  },
-  {
-   "content": "lichtfloeten",
-   "shortcode": "Ddospp-DMvn",
-   "title": "Richtig schöne Lichtflöten💡",
-   "hook_line": "Wie baust du Hotel-Optik selbst nach?",
-   "caption": "Richtig schöne Lichtflöten💡\nVideo ist jetzt ready für dich auf YouTube🫶\n\nKommentiere VLOG und ich schick dir das Video per DM🫶\n\n#fixundflip #immobilienhandel #flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
-   "hooks": [
-    "Hotel-Optik für 80 bis 150 €.",
-    "Würdest du das selbst nachbauen?",
-    "Hotel-Optik muss nicht teuer sein."
-   ],
-   "queue": [
-    {
-     "v": "V7",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/Ddospp-DMvn_V7.mp4"
-    },
-    {
-     "v": "V10",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/Ddospp-DMvn_V10.mp4"
-    },
-    {
-     "v": "V4",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/Ddospp-DMvn_V4.mp4"
-    },
-    {
-     "v": "V8",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/Ddospp-DMvn_V8.mp4"
-    },
-    {
-     "v": "V12",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/Ddospp-DMvn_V12.mp4"
-    },
-    {
-     "v": "V5",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/Ddospp-DMvn_V5.mp4"
-    }
-   ],
-   "block": [],
-   "start": "2026-12-05",
-   "lane": 3,
-   "trial_days": [
-    "2026-12-05",
-    "2026-12-06",
-    "2026-12-07"
-   ]
-  },
-  {
-   "content": "schimmel-ursache",
-   "shortcode": "De18kacCSsl",
-   "title": "Schimmel Ursache: Baumangel oder falsch gelüftet?⚠️",
-   "hook_line": "Woran erkennst du die Schimmel-Ursache?",
-   "caption": "Schimmel Ursache: Baumangel oder falsch gelüftet?⚠️\n\nWie du Schimmel schon bei der Besichtigung erkennst und beseitigst findest du hier im\nGanzen Video auf YouTube 👉 #262\n#immobilien #immobilieninvestment #immobilienkauf #sanierung #renovierung #immobilieninvestor\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
-   "hooks": [
-    "Schimmel in der Ecke? Fast sicher Baumangel.",
-    "Bauschaden oder nur falsch gelüftet?",
-    "Möbel zu nah an der Wand? Schimmelgefahr."
-   ],
-   "queue": [
-    {
-     "v": "V7",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/De18kacCSsl_V7.mp4"
-    },
-    {
-     "v": "V10",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/De18kacCSsl_V10.mp4"
-    },
-    {
-     "v": "V4",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/De18kacCSsl_V4.mp4"
-    },
-    {
-     "v": "V8",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/De18kacCSsl_V8.mp4"
-    },
-    {
-     "v": "V12",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/De18kacCSsl_V12.mp4"
-    },
-    {
-     "v": "V5",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/De18kacCSsl_V5.mp4"
-    }
-   ],
-   "block": [],
-   "start": "2026-12-05",
-   "lane": 6,
-   "trial_days": [
-    "2026-12-05",
-    "2026-12-06",
-    "2026-12-07"
-   ]
-  }
- ],
- "posted": [
-  {
-   "date": "2026-11-13",
-   "slot": "13:00",
-   "content": "tuer-1500",
-   "shortcode": "DeZniczFIVk",
-   "variant": "V1",
-   "metricool_id": "426344025",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-11034605684762442132.mp4"
-  },
-  {
-   "date": "2026-11-13",
-   "slot": "20:00",
-   "content": "bad",
-   "shortcode": "DfXh2EZyN-w",
-   "variant": "V1",
-   "metricool_id": "426338601",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-14265342449473439641.mp4"
-  },
-  {
-   "date": "2026-11-13",
-   "slot": "21:00",
-   "content": "kann",
-   "shortcode": "DfKpmBMBfvI",
-   "variant": "V1",
-   "metricool_id": "426338616",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-2376152804825071940.mp4"
-  },
-  {
-   "date": "2026-11-14",
-   "slot": "13:00",
-   "content": "kann",
-   "shortcode": "DfKpmBMBfvI",
-   "variant": "V2",
-   "metricool_id": "426344073",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-7847675739637857039.mp4"
-  },
-  {
-   "date": "2026-11-14",
-   "slot": "15:00",
-   "content": "tuer-1500",
-   "shortcode": "DeZniczFIVk",
-   "variant": "V2",
-   "metricool_id": "426344085",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-5177611973685155544.mp4"
-  },
-  {
-   "date": "2026-11-14",
-   "slot": "21:00",
-   "content": "bad",
-   "shortcode": "DfXh2EZyN-w",
-   "variant": "V2",
-   "metricool_id": "426338930",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-16162752182573525885.mp4"
-  },
-  {
-   "date": "2026-11-15",
-   "slot": "13:00",
-   "content": "bad",
-   "shortcode": "DfXh2EZyN-w",
-   "variant": "V3",
-   "metricool_id": "426344095",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-11800614338086094967.mp4"
-  },
-  {
-   "date": "2026-11-15",
-   "slot": "17:00",
-   "content": "kann",
-   "shortcode": "DfKpmBMBfvI",
-   "variant": "V3",
-   "metricool_id": "426344104",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-8068598218606209880.mp4"
-  },
-  {
-   "date": "2026-11-15",
-   "slot": "15:00",
-   "content": "fliese",
-   "shortcode": "DfaG6E_KyM1",
-   "variant": "V1",
-   "metricool_id": "426339197",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-282602752542029774.mp4"
-  },
-  {
-   "date": "2026-11-15",
-   "slot": "18:00",
-   "content": "tuer-1500",
-   "shortcode": "DeZniczFIVk",
-   "variant": "V3",
-   "metricool_id": "426344357",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-4793209576663997257.mp4"
-  },
-  {
-   "date": "2026-11-16",
-   "slot": "18:00",
-   "content": "bad",
-   "shortcode": "DfXh2EZyN-w",
-   "variant": "V5",
-   "metricool_id": "426344367",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-10435299787481243078.mp4"
-  },
-  {
-   "date": "2026-11-16",
-   "slot": "15:00",
-   "content": "kann",
-   "shortcode": "DfKpmBMBfvI",
-   "variant": "V4",
-   "metricool_id": "426339526",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-13433806080574707254.mp4"
-  },
-  {
-   "date": "2026-11-16",
-   "slot": "19:00",
-   "content": "fliese",
-   "shortcode": "DfaG6E_KyM1",
-   "variant": "V2",
-   "metricool_id": "426344377",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-16585497978043977973.mp4"
-  },
-  {
-   "date": "2026-11-16",
-   "slot": "17:00",
-   "content": "tuer-1500",
-   "shortcode": "DeZniczFIVk",
-   "variant": "V4",
-   "metricool_id": "426339547",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-14147690048417027031.mp4"
-  },
-  {
-   "date": "2026-11-17",
-   "slot": "15:00",
-   "content": "kann",
-   "shortcode": "DfKpmBMBfvI",
-   "variant": "V5",
-   "metricool_id": "426339742",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-743211749915805804.mp4"
-  },
-  {
-   "date": "2026-11-17",
-   "slot": "18:00",
-   "content": "fliese",
-   "shortcode": "DfaG6E_KyM1",
-   "variant": "V3",
-   "metricool_id": "426344386",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-9118226415685434859.mp4"
-  },
-  {
-   "date": "2026-11-17",
-   "slot": "17:00",
-   "content": "tuer-1500",
-   "shortcode": "DeZniczFIVk",
-   "variant": "V5",
-   "metricool_id": "426339761",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-16134771374004062774.mp4"
-  },
-  {
-   "date": "2026-11-18",
-   "slot": "17:00",
-   "content": "fliese",
-   "shortcode": "DfaG6E_KyM1",
-   "variant": "V5",
-   "metricool_id": "426344401",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-7516486621570618408.mp4"
-  },
-  {
-   "date": "2026-11-13",
-   "slot": "11:00",
-   "content": "elektrik-2adern",
-   "shortcode": "DcJbY6Fk3fb",
-   "variant": "V1",
-   "metricool_id": "426709158",
-   "media": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-11-13a-43324986532/DcJbY6Fk3fb_V1.mp4"
-  },
-  {
-   "date": "2026-11-13",
-   "slot": "15:00",
-   "content": "ikea-kueche",
-   "shortcode": "DYr-syhlLXQ",
-   "variant": "V1",
-   "metricool_id": "426709191",
-   "media": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-11-13a-43324986532/DYr-syhlLXQ_V1.mp4"
-  },
-  {
-   "date": "2026-11-13",
-   "slot": "17:00",
-   "content": "aluleiste",
-   "shortcode": "DaYIF5AD-MJ",
-   "variant": "V1",
-   "metricool_id": "426709221",
-   "media": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-11-13a-43324986532/DaYIF5AD-MJ_V1.mp4"
-  },
-  {
-   "date": "2026-11-13",
-   "slot": "22:00",
-   "content": "loft-tuer",
-   "shortcode": "Dax4XbSgIeF",
-   "variant": "V1",
-   "metricool_id": "426709261",
-   "media": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-11-13a-43324986532/Dax4XbSgIeF_V1.mp4"
-  },
-  {
-   "date": "2026-11-14",
-   "slot": "11:00",
-   "content": "elektrik-2adern",
-   "shortcode": "DcJbY6Fk3fb",
-   "variant": "V6",
-   "metricool_id": "426729661",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-17381088656385343802.mp4"
-  },
-  {
-   "date": "2026-11-14",
-   "slot": "17:00",
-   "content": "ikea-kueche",
-   "shortcode": "DYr-syhlLXQ",
-   "variant": "V6",
-   "metricool_id": "426729927",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-13325282698988136336.mp4"
-  },
-  {
-   "date": "2026-11-14",
-   "slot": "18:00",
-   "content": "aluleiste",
-   "shortcode": "DaYIF5AD-MJ",
-   "variant": "V6",
-   "metricool_id": "426730065",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-3959978601866332535.mp4"
-  },
-  {
-   "date": "2026-11-14",
-   "slot": "19:00",
-   "content": "led-leisten",
-   "shortcode": "DTQellPk2Is",
-   "variant": "V1",
-   "metricool_id": "426730214",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-17711601250529932537.mp4"
-  },
-  {
-   "date": "2026-11-14",
-   "slot": "20:00",
-   "content": "besichtigung-tools",
-   "shortcode": "DUWAOKuCCUG",
-   "variant": "V1",
-   "metricool_id": "426730362",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-13669085791134156119.mp4"
-  },
-  {
-   "date": "2026-11-14",
-   "slot": "22:00",
-   "content": "loft-tuer",
-   "shortcode": "Dax4XbSgIeF",
-   "variant": "V6",
-   "metricool_id": "426730571",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-14833230396745678386.mp4"
-  },
-  {
-   "date": "2026-11-15",
-   "slot": "11:00",
-   "content": "reihenhaus-15j",
-   "shortcode": "DXpCrbvgebK",
-   "variant": "V1",
-   "metricool_id": "427415896",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-12113263531826502712.mp4"
-  },
-  {
-   "date": "2026-11-15",
-   "slot": "19:00",
-   "content": "duschglas-streben",
-   "shortcode": "De9c4hNPOOb",
-   "variant": "V1",
-   "metricool_id": "427415957",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-1166507052104238651.mp4"
-  },
-  {
-   "date": "2026-11-15",
-   "slot": "20:00",
-   "content": "loft-tuer",
-   "shortcode": "Dax4XbSgIeF",
-   "variant": "V3",
-   "metricool_id": "427416001",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-2399630189499451683.mp4"
-  },
-  {
-   "date": "2026-11-16",
-   "slot": "11:00",
-   "content": "aluleiste",
-   "shortcode": "DaYIF5AD-MJ",
-   "variant": "V3",
-   "metricool_id": "427416358",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-13809272886082241702.mp4"
-  },
-  {
-   "date": "2026-11-16",
-   "slot": "20:00",
-   "content": "elektrik-2adern",
-   "shortcode": "DcJbY6Fk3fb",
-   "variant": "V3",
-   "metricool_id": "427416406",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-6070748878288705885.mp4"
-  },
-  {
-   "date": "2026-11-16",
-   "slot": "21:00",
-   "content": "ikea-kueche",
-   "shortcode": "DYr-syhlLXQ",
-   "variant": "V3",
-   "metricool_id": "427416445",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-8307338004107132524.mp4"
-  },
-  {
-   "date": "2026-11-17",
-   "slot": "11:00",
-   "content": "loft-tuer",
-   "shortcode": "Dax4XbSgIeF",
-   "variant": "V9",
-   "metricool_id": "430569624",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-15646163582271788687.mp4"
-  },
-  {
-   "date": "2026-11-17",
-   "slot": "19:00",
-   "content": "duschpodest",
-   "shortcode": "DaqJj5LClaJ",
-   "variant": "V1",
-   "metricool_id": "430569669",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-15795552906769727462.mp4"
-  },
-  {
-   "date": "2026-11-17",
-   "slot": "20:00",
-   "content": "led-leisten",
-   "shortcode": "DTQellPk2Is",
-   "variant": "V6",
-   "metricool_id": "430569705",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-5934142373063512137.mp4"
-  },
-  {
-   "date": "2026-11-17",
-   "slot": "21:00",
-   "content": "besichtigung-tools",
-   "shortcode": "DUWAOKuCCUG",
-   "variant": "V6",
-   "metricool_id": "430569766",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-18037582184441208857.mp4"
-  },
-  {
-   "date": "2026-11-18",
-   "slot": "11:00",
-   "content": "aluleiste",
-   "shortcode": "DaYIF5AD-MJ",
-   "variant": "V9",
-   "metricool_id": "430570205",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-11002602842181684518.mp4"
-  },
-  {
-   "date": "2026-11-18",
-   "slot": "15:00",
-   "content": "loft-tuer",
-   "shortcode": "Dax4XbSgIeF",
-   "variant": "V7",
-   "metricool_id": "430570240",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-12900570618138774884.mp4"
-  },
-  {
-   "date": "2026-11-18",
-   "slot": "18:00",
-   "content": "reihenhaus-15j",
-   "shortcode": "DXpCrbvgebK",
-   "variant": "V6",
-   "metricool_id": "430570312",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-13737386548683326097.mp4"
-  },
-  {
-   "date": "2026-11-18",
-   "slot": "19:00",
-   "content": "duschglas-streben",
-   "shortcode": "De9c4hNPOOb",
-   "variant": "V6",
-   "metricool_id": "430570385",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-5619564999248990303.mp4"
-  },
-  {
-   "date": "2026-11-18",
-   "slot": "20:00",
-   "content": "elektrik-2adern",
-   "shortcode": "DcJbY6Fk3fb",
-   "variant": "V7",
-   "metricool_id": "430570538",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-15317827342919532884.mp4"
-  },
-  {
-   "date": "2026-11-18",
-   "slot": "21:00",
-   "content": "ikea-kueche",
-   "shortcode": "DYr-syhlLXQ",
-   "variant": "V9",
-   "metricool_id": "430570611",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-5263617836248135563.mp4"
-  },
-  {
-   "date": "2026-11-19",
-   "slot": "11:00",
-   "content": "loft-tuer",
-   "shortcode": "Dax4XbSgIeF",
-   "variant": "V10",
-   "metricool_id": "430571031",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-16252131462258794107.mp4"
-  },
-  {
-   "date": "2026-11-19",
-   "slot": "15:00",
-   "content": "elektrik-2adern",
-   "shortcode": "DcJbY6Fk3fb",
-   "variant": "V10",
-   "metricool_id": "430571070",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-951626539923266209.mp4"
-  },
-  {
-   "date": "2026-11-19",
-   "slot": "17:00",
-   "content": "ikea-kueche",
-   "shortcode": "DYr-syhlLXQ",
-   "variant": "V7",
-   "metricool_id": "430571133",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-10096567213539959259.mp4"
-  },
-  {
-   "date": "2026-11-19",
-   "slot": "18:00",
-   "content": "aluleiste",
-   "shortcode": "DaYIF5AD-MJ",
-   "variant": "V7",
-   "metricool_id": "430571174",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-9402761274958538769.mp4"
-  },
-  {
-   "date": "2026-11-19",
-   "slot": "19:00",
-   "content": "duschpodest",
-   "shortcode": "DaqJj5LClaJ",
-   "variant": "V6",
-   "metricool_id": "430571249",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-578522896370975076.mp4"
-  },
-  {
-   "date": "2026-11-19",
-   "slot": "20:00",
-   "content": "led-leisten",
-   "shortcode": "DTQellPk2Is",
-   "variant": "V3",
-   "metricool_id": "430571271",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-9792406146786221311.mp4"
-  },
-  {
-   "date": "2026-11-19",
-   "slot": "21:00",
-   "content": "besichtigung-tools",
-   "shortcode": "DUWAOKuCCUG",
-   "variant": "V3",
-   "metricool_id": "430571319",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-9823885117861351309.mp4"
-  },
-  {
-   "date": "2026-11-20",
-   "slot": "11:00",
-   "content": "loft-tuer",
-   "shortcode": "Dax4XbSgIeF",
-   "variant": "V4",
-   "metricool_id": "434678239",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-10526750524856654030.mp4"
-  },
-  {
-   "date": "2026-11-20",
-   "slot": "15:00",
-   "content": "elektrik-2adern",
-   "shortcode": "DcJbY6Fk3fb",
-   "variant": "V4",
-   "metricool_id": "434678340",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-15607243287490654152.mp4"
-  },
-  {
-   "date": "2026-11-20",
-   "slot": "17:00",
-   "content": "ikea-kueche",
-   "shortcode": "DYr-syhlLXQ",
-   "variant": "V10",
-   "metricool_id": "434678374",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-9598797970814993855.mp4"
-  },
-  {
-   "date": "2026-11-20",
-   "slot": "18:00",
-   "content": "duschpodest",
-   "shortcode": "DaqJj5LClaJ",
-   "variant": "V3",
-   "metricool_id": "434678431",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-15747111126624758418.mp4"
-  },
-  {
-   "date": "2026-11-20",
-   "slot": "19:00",
-   "content": "aluleiste",
-   "shortcode": "DaYIF5AD-MJ",
-   "variant": "V10",
-   "metricool_id": "434678469",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-2395713946991252853.mp4"
-  },
-  {
-   "date": "2026-11-20",
-   "slot": "20:00",
-   "content": "reihenhaus-15j",
-   "shortcode": "DXpCrbvgebK",
-   "variant": "V3",
-   "metricool_id": "434678535",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-6104597648360729783.mp4"
-  },
-  {
-   "date": "2026-11-20",
-   "slot": "21:00",
-   "content": "duschglas-streben",
-   "shortcode": "De9c4hNPOOb",
-   "variant": "V3",
-   "metricool_id": "434678606",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-8250947015824533850.mp4"
-  },
-  {
-   "date": "2026-11-21",
-   "slot": "11:00",
-   "content": "besichtigung-tools",
-   "shortcode": "DUWAOKuCCUG",
-   "variant": "V7",
-   "metricool_id": "434679062",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-13847476365444857356.mp4"
-  },
-  {
-   "date": "2026-11-21",
-   "slot": "15:00",
-   "content": "loft-tuer",
-   "shortcode": "Dax4XbSgIeF",
-   "variant": "V8",
-   "metricool_id": "434679118",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-1636139462266655688.mp4"
-  },
-  {
-   "date": "2026-11-21",
-   "slot": "17:00",
-   "content": "elektrik-2adern",
-   "shortcode": "DcJbY6Fk3fb",
-   "variant": "V8",
-   "metricool_id": "434679172",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-9876086168499446471.mp4"
-  },
-  {
-   "date": "2026-11-21",
-   "slot": "18:00",
-   "content": "ikea-kueche",
-   "shortcode": "DYr-syhlLXQ",
-   "variant": "V4",
-   "metricool_id": "434679229",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-16484924109050602407.mp4"
-  },
-  {
-   "date": "2026-11-21",
-   "slot": "19:00",
-   "content": "duschpodest",
-   "shortcode": "DaqJj5LClaJ",
-   "variant": "V9",
-   "metricool_id": "434679286",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-6501031564008738138.mp4"
-  },
-  {
-   "date": "2026-11-21",
-   "slot": "20:00",
-   "content": "aluleiste",
-   "shortcode": "DaYIF5AD-MJ",
-   "variant": "V4",
-   "metricool_id": "434679340",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-9814575631328789526.mp4"
-  },
-  {
-   "date": "2026-11-21",
-   "slot": "21:00",
-   "content": "led-leisten",
-   "shortcode": "DTQellPk2Is",
-   "variant": "V9",
-   "metricool_id": "434679387",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-12645435909545957206.mp4"
-  },
-  {
-   "date": "2026-11-22",
-   "slot": "11:00",
-   "content": "reihenhaus-15j",
-   "shortcode": "DXpCrbvgebK",
-   "variant": "V9",
-   "metricool_id": "434679842",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-12252322368502483541.mp4"
-  },
-  {
-   "date": "2026-11-22",
-   "slot": "15:00",
-   "content": "loft-tuer",
-   "shortcode": "Dax4XbSgIeF",
-   "variant": "V12",
-   "metricool_id": "434679891",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-6727193906473641133.mp4"
-  },
-  {
-   "date": "2026-11-22",
-   "slot": "17:00",
-   "content": "elektrik-2adern",
-   "shortcode": "DcJbY6Fk3fb",
-   "variant": "V12",
-   "metricool_id": "434679940",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-2149095643030344927.mp4"
-  },
-  {
-   "date": "2026-11-22",
-   "slot": "18:00",
-   "content": "ikea-kueche",
-   "shortcode": "DYr-syhlLXQ",
-   "variant": "V8",
-   "metricool_id": "434680011",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-14172524707364064523.mp4"
-  },
-  {
-   "date": "2026-11-22",
-   "slot": "19:00",
-   "content": "duschpodest",
-   "shortcode": "DaqJj5LClaJ",
-   "variant": "V7",
-   "metricool_id": "434680063",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-7162233400839176514.mp4"
-  },
-  {
-   "date": "2026-11-22",
-   "slot": "20:00",
-   "content": "aluleiste",
-   "shortcode": "DaYIF5AD-MJ",
-   "variant": "V8",
-   "metricool_id": "434680138",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-9789368088591834534.mp4"
-  },
-  {
-   "date": "2026-11-22",
-   "slot": "21:00",
-   "content": "led-leisten",
-   "shortcode": "DTQellPk2Is",
-   "variant": "V7",
-   "metricool_id": "434680173",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-9650170958590847660.mp4"
-  },
-  {
-   "date": "2026-11-23",
-   "slot": "11:00",
-   "content": "led-leisten",
-   "shortcode": "DTQellPk2Is",
-   "variant": "V10",
-   "metricool_id": "437890340",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-16420626288982542673.mp4"
-  },
-  {
-   "date": "2026-11-23",
-   "slot": "15:00",
-   "content": "duschglas-streben",
-   "shortcode": "De9c4hNPOOb",
-   "variant": "V7",
-   "metricool_id": "437890384",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-14098018667559174648.mp4"
-  },
-  {
-   "date": "2026-11-23",
-   "slot": "17:00",
-   "content": "besichtigung-tools",
-   "shortcode": "DUWAOKuCCUG",
-   "variant": "V10",
-   "metricool_id": "437890412",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-5002153012912128614.mp4"
-  },
-  {
-   "date": "2026-11-23",
-   "slot": "18:00",
-   "content": "elektrik-2adern",
-   "shortcode": "DcJbY6Fk3fb",
-   "variant": "V5",
-   "metricool_id": "437890449",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-1232551390370253006.mp4"
-  },
-  {
-   "date": "2026-11-23",
-   "slot": "19:00",
-   "content": "ikea-kueche",
-   "shortcode": "DYr-syhlLXQ",
-   "variant": "V12",
-   "metricool_id": "437890521",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-3008753277361530660.mp4"
-  },
-  {
-   "date": "2026-11-23",
-   "slot": "20:00",
-   "content": "duschpodest",
-   "shortcode": "DaqJj5LClaJ",
-   "variant": "V10",
-   "metricool_id": "437890544",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-4769990891185028269.mp4"
-  },
-  {
-   "date": "2026-11-23",
-   "slot": "21:00",
-   "content": "aluleiste",
-   "shortcode": "DaYIF5AD-MJ",
-   "variant": "V12",
-   "metricool_id": "437890579",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-13609579658319463984.mp4"
-  },
-  {
-   "date": "2026-11-24",
-   "slot": "11:00",
-   "content": "duschglas-streben",
-   "shortcode": "De9c4hNPOOb",
-   "variant": "V10",
-   "metricool_id": "437890915",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-1147071741483827990.mp4"
-  },
-  {
-   "date": "2026-11-24",
-   "slot": "17:00",
-   "content": "reihenhaus-15j",
-   "shortcode": "DXpCrbvgebK",
-   "variant": "V7",
-   "metricool_id": "437891016",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-15721808845089450191.mp4"
-  },
-  {
-   "date": "2026-11-24",
-   "slot": "18:00",
-   "content": "duschpodest",
-   "shortcode": "DaqJj5LClaJ",
-   "variant": "V4",
-   "metricool_id": "437891069",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-15250710457050914656.mp4"
-  },
-  {
-   "date": "2026-11-24",
-   "slot": "19:00",
-   "content": "aluleiste",
-   "shortcode": "DaYIF5AD-MJ",
-   "variant": "V5",
-   "metricool_id": "437891119",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-1277864462499883648.mp4"
-  },
-  {
-   "date": "2026-11-24",
-   "slot": "20:00",
-   "content": "led-leisten",
-   "shortcode": "DTQellPk2Is",
-   "variant": "V4",
-   "metricool_id": "437891146",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-15991718908328272336.mp4"
-  },
-  {
-   "date": "2026-11-24",
-   "slot": "21:00",
-   "content": "besichtigung-tools",
-   "shortcode": "DUWAOKuCCUG",
-   "variant": "V4",
-   "metricool_id": "437891187",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-7843749251341010802.mp4"
-  },
-  {
-   "date": "2026-11-25",
-   "slot": "11:00",
-   "content": "duschglas-streben",
-   "shortcode": "De9c4hNPOOb",
-   "variant": "V4",
-   "metricool_id": "437891487",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-14299514160696577620.mp4"
-  },
-  {
-   "date": "2026-11-25",
-   "slot": "18:00",
-   "content": "duschpodest",
-   "shortcode": "DaqJj5LClaJ",
-   "variant": "V8",
-   "metricool_id": "437891521",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-6198813224274117954.mp4"
-  },
-  {
-   "date": "2026-11-25",
-   "slot": "19:00",
-   "content": "led-leisten",
-   "shortcode": "DTQellPk2Is",
-   "variant": "V8",
-   "metricool_id": "437891549",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-14145872963269965095.mp4"
-  },
-  {
-   "date": "2026-11-25",
-   "slot": "20:00",
-   "content": "besichtigung-tools",
-   "shortcode": "DUWAOKuCCUG",
-   "variant": "V8",
-   "metricool_id": "437891584",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-4070832944816110342.mp4"
-  },
-  {
-   "date": "2026-11-25",
-   "slot": "21:00",
-   "content": "reihenhaus-15j",
-   "shortcode": "DXpCrbvgebK",
-   "variant": "V10",
-   "metricool_id": "437891610",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-4020581118377518432.mp4"
-  },
-  {
-   "date": "2026-11-24",
-   "slot": "15:00",
-   "content": "fliese-ark-ivory",
-   "shortcode": "DdCEoaUDROU",
-   "variant": "V1",
-   "metricool_id": "437902737",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-11257200566471686960.mp4"
-  },
-  {
-   "date": "2026-11-25",
-   "slot": "15:00",
-   "content": "parkett-weissanteil",
-   "shortcode": "DW_1RsAAayf",
-   "variant": "V1",
-   "metricool_id": "437902911",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-12217135092658191877.mp4"
-  },
-  {
-   "date": "2026-11-25",
-   "slot": "17:00",
-   "content": "fliese-ark-ivory",
-   "shortcode": "DdCEoaUDROU",
-   "variant": "V6",
-   "metricool_id": "437902954",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-14623466293648538095.mp4"
-  },
-  {
-   "date": "2026-11-26",
-   "slot": "11:00",
-   "content": "led-leisten",
-   "shortcode": "DTQellPk2Is",
-   "variant": "V12",
-   "metricool_id": "442233226",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-11824549518529959039.mp4"
-  },
-  {
-   "date": "2026-11-26",
-   "slot": "15:00",
-   "content": "besichtigung-tools",
-   "shortcode": "DUWAOKuCCUG",
-   "variant": "V12",
-   "metricool_id": "442233277",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-6373514941406863.mp4"
-  },
-  {
-   "date": "2026-11-26",
-   "slot": "17:00",
-   "content": "reihenhaus-15j",
-   "shortcode": "DXpCrbvgebK",
-   "variant": "V4",
-   "metricool_id": "442233350",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-4354821759129480054.mp4"
-  },
-  {
-   "date": "2026-11-26",
-   "slot": "18:00",
-   "content": "duschglas-streben",
-   "shortcode": "De9c4hNPOOb",
-   "variant": "V8",
-   "metricool_id": "442233431",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-11141840164201968543.mp4"
-  },
-  {
-   "date": "2026-11-26",
-   "slot": "19:00",
-   "content": "fliese-ark-ivory",
-   "shortcode": "DdCEoaUDROU",
-   "variant": "V3",
-   "metricool_id": "442233501",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-4614547022431949549.mp4"
-  },
-  {
-   "date": "2026-11-26",
-   "slot": "20:00",
-   "content": "parkett-weissanteil",
-   "shortcode": "DW_1RsAAayf",
-   "variant": "V6",
-   "metricool_id": "442233555",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-7460453129317151362.mp4"
-  },
-  {
-   "date": "2026-11-26",
-   "slot": "21:00",
-   "content": "duschpodest",
-   "shortcode": "DaqJj5LClaJ",
-   "variant": "V12",
-   "metricool_id": "442233626",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-13894289621004117668.mp4"
-  },
-  {
-   "date": "2026-11-27",
-   "slot": "11:00",
-   "content": "led-leisten",
-   "shortcode": "DTQellPk2Is",
-   "variant": "V5",
-   "metricool_id": "442234098",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-3050193705167388353.mp4"
-  },
-  {
-   "date": "2026-11-27",
-   "slot": "15:00",
-   "content": "besichtigung-tools",
-   "shortcode": "DUWAOKuCCUG",
-   "variant": "V5",
-   "metricool_id": "442234160",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-5506728354171764899.mp4"
-  },
-  {
-   "date": "2026-11-27",
-   "slot": "17:00",
-   "content": "reihenhaus-15j",
-   "shortcode": "DXpCrbvgebK",
-   "variant": "V8",
-   "metricool_id": "442234257",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-15313105045410929559.mp4"
-  },
-  {
-   "date": "2026-11-27",
-   "slot": "18:00",
-   "content": "duschglas-streben",
-   "shortcode": "De9c4hNPOOb",
-   "variant": "V12",
-   "metricool_id": "442234324",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-13226539100723006063.mp4"
-  },
-  {
-   "date": "2026-11-27",
-   "slot": "20:00",
-   "content": "fliese-ark-ivory",
-   "shortcode": "DdCEoaUDROU",
-   "variant": "V7",
-   "metricool_id": "442234393",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-13916213508052589379.mp4"
-  },
-  {
-   "date": "2026-11-27",
-   "slot": "21:00",
-   "content": "parkett-weissanteil",
-   "shortcode": "DW_1RsAAayf",
-   "variant": "V3",
-   "metricool_id": "442234448",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-4788172537074080359.mp4"
-  },
-  {
-   "date": "2026-11-28",
-   "slot": "11:00",
-   "content": "parkett-weissanteil",
-   "shortcode": "DW_1RsAAayf",
-   "variant": "V9",
-   "metricool_id": "442234814",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-4313716413847857671.mp4"
-  },
-  {
-   "date": "2026-11-28",
-   "slot": "15:00",
-   "content": "reihenhaus-15j",
-   "shortcode": "DXpCrbvgebK",
-   "variant": "V12",
-   "metricool_id": "442234885",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-11789335983645008552.mp4"
-  },
-  {
-   "date": "2026-11-28",
-   "slot": "17:00",
-   "content": "duschglas-streben",
-   "shortcode": "De9c4hNPOOb",
-   "variant": "V5",
-   "metricool_id": "442234934",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-10225962224641496933.mp4"
-  },
-  {
-   "date": "2026-11-28",
-   "slot": "21:00",
-   "content": "fliese-ark-ivory",
-   "shortcode": "DdCEoaUDROU",
-   "variant": "V10",
-   "metricool_id": "442234975",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-10107626586017949622.mp4"
-  },
-  {
-   "date": "2026-11-27",
-   "slot": "19:00",
-   "content": "akquise-makler",
-   "shortcode": "DfnMQV7hnQy",
-   "variant": "V1",
-   "metricool_id": "442248874",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-18219150018065824175.mp4"
-  },
-  {
-   "date": "2026-11-28",
-   "slot": "18:00",
-   "content": "akquise-makler",
-   "shortcode": "DfnMQV7hnQy",
-   "variant": "V6",
-   "metricool_id": "442249167",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-10538668561447306516.mp4"
-  },
-  {
-   "date": "2026-11-29",
-   "slot": "11:00",
-   "content": "fliese-ark-ivory",
-   "shortcode": "DdCEoaUDROU",
-   "variant": "V4",
-   "metricool_id": "445755286",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-12759934109786392657.mp4"
-  },
-  {
-   "date": "2026-11-29",
-   "slot": "15:00",
-   "content": "parkett-weissanteil",
-   "shortcode": "DW_1RsAAayf",
-   "variant": "V7",
-   "metricool_id": "445755314",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-9337659687959178183.mp4"
-  },
-  {
-   "date": "2026-11-29",
-   "slot": "17:00",
-   "content": "akquise-makler",
-   "shortcode": "DfnMQV7hnQy",
-   "variant": "V3",
-   "metricool_id": "445755351",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-16492865390227531801.mp4"
-  },
-  {
-   "date": "2026-11-29",
-   "slot": "18:00",
-   "content": "reihenhaus-15j",
-   "shortcode": "DXpCrbvgebK",
-   "variant": "V5",
-   "metricool_id": "445755394",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-1945406442952791917.mp4"
-  },
-  {
-   "date": "2026-11-30",
-   "slot": "15:00",
-   "content": "fliese-ark-ivory",
-   "shortcode": "DdCEoaUDROU",
-   "variant": "V12",
-   "metricool_id": "445755725",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-503846093315419631.mp4"
-  },
-  {
-   "date": "2026-11-30",
-   "slot": "17:00",
-   "content": "parkett-weissanteil",
-   "shortcode": "DW_1RsAAayf",
-   "variant": "V10",
-   "metricool_id": "445755749",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-14376976520358367733.mp4"
-  },
-  {
-   "date": "2026-11-30",
-   "slot": "18:00",
-   "content": "akquise-makler",
-   "shortcode": "DfnMQV7hnQy",
-   "variant": "V7",
-   "metricool_id": "445755796",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-12311291991032255203.mp4"
-  },
-  {
-   "date": "2026-12-01",
-   "slot": "17:00",
-   "content": "fliese-ark-ivory",
-   "shortcode": "DdCEoaUDROU",
-   "variant": "V5",
-   "metricool_id": "445756005",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-2225545187213645037.mp4"
-  },
-  {
-   "date": "2026-12-01",
-   "slot": "18:00",
-   "content": "parkett-weissanteil",
-   "shortcode": "DW_1RsAAayf",
-   "variant": "V4",
-   "metricool_id": "445756035",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-17422551015593303056.mp4"
-  },
-  {
-   "date": "2026-12-01",
-   "slot": "19:00",
-   "content": "akquise-makler",
-   "shortcode": "DfnMQV7hnQy",
-   "variant": "V10",
-   "metricool_id": "445756050",
-   "media": "https://static.metricool.com/planner/202611/2740762-file-10057551203637107685.mp4"
-  },
-  {
-   "date": "2026-12-02",
-   "slot": "11:00",
-   "content": "akquise-makler",
-   "shortcode": "DfnMQV7hnQy",
-   "variant": "V4",
-   "metricool_id": "450013516",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-11716536561462325580.mp4"
-  },
-  {
-   "date": "2026-12-02",
-   "slot": "18:00",
-   "content": "kernsanierung-messie",
-   "shortcode": "DZVLojbCLR8",
-   "variant": "V1",
-   "metricool_id": "450013640",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-4384790494801945994.mp4"
-  },
-  {
-   "date": "2026-12-02",
-   "slot": "19:00",
-   "content": "hundetrainer-akquise",
-   "shortcode": "DWmFb06lUFA",
-   "variant": "V1",
-   "metricool_id": "450013706",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-9698180720857006719.mp4"
-  },
-  {
-   "date": "2026-12-02",
-   "slot": "20:00",
-   "content": "ki-due-diligence",
-   "shortcode": "DWy9SaCoK9O",
-   "variant": "V1",
-   "metricool_id": "450013780",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-3310583555733155732.mp4"
-  },
-  {
-   "date": "2026-12-02",
-   "slot": "21:00",
-   "content": "parkett-weissanteil",
-   "shortcode": "DW_1RsAAayf",
-   "variant": "V8",
-   "metricool_id": "450013833",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-10131873526034119179.mp4"
-  },
-  {
-   "date": "2026-12-03",
-   "slot": "11:00",
-   "content": "hundetrainer-akquise",
-   "shortcode": "DWmFb06lUFA",
-   "variant": "V6",
-   "metricool_id": "450014407",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-14911183077930213819.mp4"
-  },
-  {
-   "date": "2026-12-03",
-   "slot": "15:00",
-   "content": "ki-due-diligence",
-   "shortcode": "DWy9SaCoK9O",
-   "variant": "V6",
-   "metricool_id": "450014511",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-12059549596329426620.mp4"
-  },
-  {
-   "date": "2026-12-03",
-   "slot": "19:00",
-   "content": "kernsanierung-messie",
-   "shortcode": "DZVLojbCLR8",
-   "variant": "V6",
-   "metricool_id": "450014710",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-17869176249889213115.mp4"
-  },
-  {
-   "date": "2026-12-03",
-   "slot": "20:00",
-   "content": "parkett-weissanteil",
-   "shortcode": "DW_1RsAAayf",
-   "variant": "V12",
-   "metricool_id": "450014793",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-5248026837865972277.mp4"
-  },
-  {
-   "date": "2026-12-03",
-   "slot": "21:00",
-   "content": "akquise-makler",
-   "shortcode": "DfnMQV7hnQy",
-   "variant": "V8",
-   "metricool_id": "450014862",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-6134076372397674362.mp4"
-  },
-  {
-   "date": "2026-12-04",
-   "slot": "11:00",
-   "content": "akquise-makler",
-   "shortcode": "DfnMQV7hnQy",
-   "variant": "V12",
-   "metricool_id": "450015381",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-17891902551157076762.mp4"
-  },
-  {
-   "date": "2026-12-04",
-   "slot": "15:00",
-   "content": "hundetrainer-akquise",
-   "shortcode": "DWmFb06lUFA",
-   "variant": "V3",
-   "metricool_id": "450015457",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-7344891622708080448.mp4"
-  },
-  {
-   "date": "2026-12-04",
-   "slot": "17:00",
-   "content": "ki-due-diligence",
-   "shortcode": "DWy9SaCoK9O",
-   "variant": "V3",
-   "metricool_id": "450015591",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-8086559895924778951.mp4"
-  },
-  {
-   "date": "2026-12-04",
-   "slot": "20:00",
-   "content": "kernsanierung-messie",
-   "shortcode": "DZVLojbCLR8",
-   "variant": "V3",
-   "metricool_id": "450015717",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-6499860840965345060.mp4"
-  },
-  {
-   "date": "2026-12-04",
-   "slot": "21:00",
-   "content": "parkett-weissanteil",
-   "shortcode": "DW_1RsAAayf",
-   "variant": "V5",
-   "metricool_id": "450015765",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-15399922856788072290.mp4"
-  },
-  {
-   "date": "2026-12-05",
-   "slot": "11:00",
-   "content": "lichtfloeten",
-   "shortcode": "Ddospp-DMvn",
-   "variant": "V1",
-   "metricool_id": "454651260",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-13786211240889386072.mp4"
-  },
-  {
-   "date": "2026-12-05",
-   "slot": "15:00",
-   "content": "schimmel-ursache",
-   "shortcode": "De18kacCSsl",
-   "variant": "V1",
-   "metricool_id": "454651310",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-15072066642953411891.mp4"
-  },
-  {
-   "date": "2026-12-05",
-   "slot": "17:00",
-   "content": "kernsanierung-messie",
-   "shortcode": "DZVLojbCLR8",
-   "variant": "V9",
-   "metricool_id": "454651400",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-14501272566183822502.mp4"
-  },
-  {
-   "date": "2026-12-05",
-   "slot": "18:00",
-   "content": "hundetrainer-akquise",
-   "shortcode": "DWmFb06lUFA",
-   "variant": "V7",
-   "metricool_id": "454651459",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-786474300314662712.mp4"
-  },
-  {
-   "date": "2026-12-05",
-   "slot": "19:00",
-   "content": "ki-due-diligence",
-   "shortcode": "DWy9SaCoK9O",
-   "variant": "V7",
-   "metricool_id": "454651541",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-12034956401884668825.mp4"
-  },
-  {
-   "date": "2026-12-05",
-   "slot": "21:00",
-   "content": "renovierungskosten-raum",
-   "shortcode": "DgLBle8KGWu",
-   "variant": "V1",
-   "metricool_id": "454651589",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-15756628930635868837.mp4"
-  },
-  {
-   "date": "2026-12-06",
-   "slot": "11:00",
-   "content": "kernsanierung-messie",
-   "shortcode": "DZVLojbCLR8",
-   "variant": "V7",
-   "metricool_id": "454652138",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-356565499920091502.mp4"
-  },
-  {
-   "date": "2026-12-06",
-   "slot": "15:00",
-   "content": "renovierungskosten-raum",
-   "shortcode": "DgLBle8KGWu",
-   "variant": "V6",
-   "metricool_id": "454652198",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-6900009627376855537.mp4"
-  },
-  {
-   "date": "2026-12-06",
-   "slot": "17:00",
-   "content": "lichtfloeten",
-   "shortcode": "Ddospp-DMvn",
-   "variant": "V6",
-   "metricool_id": "454652248",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-4206771739443953532.mp4"
-  },
-  {
-   "date": "2026-12-06",
-   "slot": "18:00",
-   "content": "hundetrainer-akquise",
-   "shortcode": "DWmFb06lUFA",
-   "variant": "V10",
-   "metricool_id": "454652283",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-4643594604509997822.mp4"
-  },
-  {
-   "date": "2026-12-06",
-   "slot": "19:00",
-   "content": "ki-due-diligence",
-   "shortcode": "DWy9SaCoK9O",
-   "variant": "V10",
-   "metricool_id": "454652325",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-1502167480021854460.mp4"
-  },
-  {
-   "date": "2026-12-06",
-   "slot": "20:00",
-   "content": "schimmel-ursache",
-   "shortcode": "De18kacCSsl",
-   "variant": "V6",
-   "metricool_id": "454652376",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-8503015789559880897.mp4"
-  },
-  {
-   "date": "2026-12-07",
-   "slot": "15:00",
-   "content": "kernsanierung-messie",
-   "shortcode": "DZVLojbCLR8",
-   "variant": "V10",
-   "metricool_id": "454652825",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-3245489520091426775.mp4"
-  },
-  {
-   "date": "2026-12-07",
-   "slot": "17:00",
-   "content": "renovierungskosten-raum",
-   "shortcode": "DgLBle8KGWu",
-   "variant": "V3",
-   "metricool_id": "454652894",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-4548688443299035329.mp4"
-  },
-  {
-   "date": "2026-12-07",
-   "slot": "18:00",
-   "content": "lichtfloeten",
-   "shortcode": "Ddospp-DMvn",
-   "variant": "V3",
-   "metricool_id": "454652929",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-13932961922286081981.mp4"
-  },
-  {
-   "date": "2026-12-07",
-   "slot": "19:00",
-   "content": "hundetrainer-akquise",
-   "shortcode": "DWmFb06lUFA",
-   "variant": "V4",
-   "metricool_id": "454652983",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-2122250941069208814.mp4"
-  },
-  {
-   "date": "2026-12-07",
-   "slot": "20:00",
-   "content": "ki-due-diligence",
-   "shortcode": "DWy9SaCoK9O",
-   "variant": "V4",
-   "metricool_id": "454653066",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-9427199142768468294.mp4"
-  },
-  {
-   "date": "2026-12-07",
-   "slot": "21:00",
-   "content": "schimmel-ursache",
-   "shortcode": "De18kacCSsl",
-   "variant": "V3",
-   "metricool_id": "454653109",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-15321115298060861400.mp4"
-  }
- ],
- "results": [
-  {
-   "content": "elektrik-2adern",
-   "variant": "V1",
-   "views": 3429,
-   "shares": 4,
-   "saves": 5,
-   "skip": 46.7
-  },
-  {
-   "content": "elektrik-2adern",
-   "variant": "V6",
-   "views": 7,
-   "shares": 0,
-   "saves": 0,
-   "skip": 57.1
-  },
-  {
-   "content": "elektrik-2adern",
-   "variant": "V3",
-   "views": 4,
-   "shares": 0,
-   "saves": 0,
-   "skip": 66.7
-  },
-  {
-   "content": "elektrik-2adern",
-   "variant": "V7",
-   "views": 3,
-   "shares": 0,
-   "saves": 0,
-   "skip": 50.0
-  },
-  {
-   "content": "elektrik-2adern",
-   "variant": "V10",
-   "views": 2151,
-   "shares": 1,
-   "saves": 1,
-   "skip": 56.8
-  },
-  {
-   "content": "elektrik-2adern",
-   "variant": "V4",
-   "views": 172,
-   "shares": 0,
-   "saves": 0,
-   "skip": 82.9
-  },
-  {
-   "content": "elektrik-2adern",
-   "variant": "V8",
-   "views": 4,
-   "shares": 0,
-   "saves": 0,
-   "skip": 0.0
-  },
-  {
-   "content": "elektrik-2adern",
-   "variant": "V12",
-   "views": 0,
-   "shares": 0,
-   "saves": 0,
-   "skip": 0.0
-  },
-  {
-   "content": "elektrik-2adern",
-   "variant": "V5",
-   "views": 1,
-   "shares": 0,
-   "saves": 0,
-   "skip": 0.0
-  },
-  {
-   "content": "ikea-kueche",
-   "variant": "V1",
-   "views": 5777,
-   "shares": 29,
-   "saves": 40,
-   "skip": 50.9
-  },
-  {
-   "content": "ikea-kueche",
-   "variant": "V6",
-   "views": 15,
-   "shares": 0,
-   "saves": 0,
-   "skip": 64.3
-  },
-  {
-   "content": "ikea-kueche",
-   "variant": "V3",
-   "views": 10,
-   "shares": 0,
-   "saves": 0,
-   "skip": 100.0
-  },
-  {
-   "content": "ikea-kueche",
-   "variant": "V9",
-   "views": 9,
-   "shares": 0,
-   "saves": 0,
-   "skip": 71.4
-  },
-  {
-   "content": "ikea-kueche",
-   "variant": "V7",
-   "views": 4,
-   "shares": 0,
-   "saves": 0,
-   "skip": 75.0
-  },
-  {
-   "content": "ikea-kueche",
-   "variant": "V10",
-   "views": 437,
-   "shares": 1,
-   "saves": 0,
-   "skip": 76.8
-  },
-  {
-   "content": "ikea-kueche",
-   "variant": "V4",
-   "views": 19687,
-   "shares": 30,
-   "saves": 21,
-   "skip": 46.6
-  },
-  {
-   "content": "ikea-kueche",
-   "variant": "V8",
-   "views": 7556,
-   "shares": 5,
-   "saves": 11,
-   "skip": 50.8
-  },
-  {
-   "content": "ikea-kueche",
-   "variant": "V12",
-   "views": 5,
-   "shares": 0,
-   "saves": 0,
-   "skip": 100.0
-  },
-  {
-   "content": "aluleiste",
-   "variant": "V1",
-   "views": 68018,
-   "shares": 62,
-   "saves": 95,
-   "skip": 30.0
-  },
-  {
-   "content": "aluleiste",
-   "variant": "V6",
-   "views": 59356,
-   "shares": 9,
-   "saves": 12,
-   "skip": 33.7
-  },
-  {
-   "content": "aluleiste",
-   "variant": "V3",
-   "views": 4,
-   "shares": 0,
-   "saves": 0,
-   "skip": 33.3
-  },
-  {
-   "content": "aluleiste",
-   "variant": "V9",
-   "views": 5,
-   "shares": 0,
-   "saves": 0,
-   "skip": 33.3
-  },
-  {
-   "content": "aluleiste",
-   "variant": "V7",
-   "views": 9467,
-   "shares": 9,
-   "saves": 13,
-   "skip": 51.0
-  },
-  {
-   "content": "aluleiste",
-   "variant": "V10",
-   "views": 7205,
-   "shares": 0,
-   "saves": 2,
-   "skip": 29.9
-  },
-  {
-   "content": "aluleiste",
-   "variant": "V4",
-   "views": 0,
-   "shares": 0,
-   "saves": 0,
-   "skip": 0.0
-  },
-  {
-   "content": "aluleiste",
-   "variant": "V8",
-   "views": 1,
-   "shares": 0,
-   "saves": 0,
-   "skip": 100.0
-  },
-  {
-   "content": "aluleiste",
-   "variant": "V12",
-   "views": 3,
-   "shares": 0,
-   "saves": 0,
-   "skip": 100.0
-  },
-  {
-   "content": "aluleiste",
-   "variant": "V5",
-   "views": 1,
-   "shares": 0,
-   "saves": 0,
-   "skip": 100.0
-  },
-  {
-   "content": "duschpodest",
-   "variant": "V1",
-   "views": 688,
-   "shares": 0,
-   "saves": 1,
-   "skip": 63.9
-  },
-  {
-   "content": "duschpodest",
-   "variant": "V6",
-   "views": 9,
-   "shares": 0,
-   "saves": 0,
-   "skip": 71.4
-  },
-  {
-   "content": "duschpodest",
-   "variant": "V3",
-   "views": 3,
-   "shares": 0,
-   "saves": 0,
-   "skip": 66.7
-  },
-  {
-   "content": "duschpodest",
-   "variant": "V9",
-   "views": 5,
-   "shares": 0,
-   "saves": 0,
-   "skip": 40.0
-  },
-  {
-   "content": "duschpodest",
-   "variant": "V7",
-   "views": 3,
-   "shares": 0,
-   "saves": 0,
-   "skip": 33.3
-  },
-  {
-   "content": "duschpodest",
-   "variant": "V10",
-   "views": 2381,
-   "shares": 1,
-   "saves": 5,
-   "skip": 55.4
-  },
-  {
-   "content": "duschpodest",
-   "variant": "V4",
-   "views": 0,
-   "shares": 0,
-   "saves": 0,
-   "skip": 0.0
-  },
-  {
-   "content": "duschpodest",
-   "variant": "V8",
-   "views": 0,
-   "shares": 0,
-   "saves": 0,
-   "skip": 0.0
-  },
-  {
-   "content": "duschpodest",
-   "variant": "V12",
-   "views": 3,
-   "shares": 0,
-   "saves": 0,
-   "skip": 66.7
-  },
-  {
-   "content": "led-leisten",
-   "variant": "V1",
-   "views": 294,
-   "shares": 0,
-   "saves": 1,
-   "skip": 63.8
-  },
-  {
-   "content": "led-leisten",
-   "variant": "V6",
-   "views": 6,
-   "shares": 0,
-   "saves": 0,
-   "skip": 60.0
-  },
-  {
-   "content": "led-leisten",
-   "variant": "V3",
-   "views": 4,
-   "shares": 0,
-   "saves": 0,
-   "skip": 75.0
-  },
-  {
-   "content": "led-leisten",
-   "variant": "V9",
-   "views": 4,
-   "shares": 0,
-   "saves": 0,
-   "skip": 100.0
-  },
-  {
-   "content": "led-leisten",
-   "variant": "V7",
-   "views": 1,
-   "shares": 0,
-   "saves": 0,
-   "skip": 100.0
-  },
-  {
-   "content": "led-leisten",
-   "variant": "V10",
-   "views": 503,
-   "shares": 1,
-   "saves": 1,
-   "skip": 68.0
-  },
-  {
-   "content": "led-leisten",
-   "variant": "V4",
-   "views": 3,
-   "shares": 0,
-   "saves": 0,
-   "skip": 66.7
-  },
-  {
-   "content": "led-leisten",
-   "variant": "V8",
-   "views": 0,
-   "shares": 0,
-   "saves": 0,
-   "skip": 0.0
-  },
-  {
-   "content": "led-leisten",
-   "variant": "V12",
-   "views": 3,
-   "shares": 0,
-   "saves": 0,
-   "skip": 100.0
-  },
-  {
-   "content": "led-leisten",
-   "variant": "V5",
-   "views": 3,
-   "shares": 0,
-   "saves": 0,
-   "skip": 33.3
-  },
-  {
-   "content": "besichtigung-tools",
-   "variant": "V1",
-   "views": 7563,
-   "shares": 23,
-   "saves": 96,
-   "skip": 38.2
-  },
-  {
-   "content": "besichtigung-tools",
-   "variant": "V6",
-   "views": 5,
-   "shares": 0,
-   "saves": 0,
-   "skip": 75.0
-  },
-  {
-   "content": "besichtigung-tools",
-   "variant": "V3",
-   "views": 8,
-   "shares": 0,
-   "saves": 0,
-   "skip": 57.1
-  },
-  {
-   "content": "besichtigung-tools",
-   "variant": "V7",
-   "views": 3,
-   "shares": 0,
-   "saves": 0,
-   "skip": 66.7
-  },
-  {
-   "content": "besichtigung-tools",
-   "variant": "V10",
-   "views": 2148,
-   "shares": 1,
-   "saves": 1,
-   "skip": 44.2
-  },
-  {
-   "content": "besichtigung-tools",
-   "variant": "V4",
-   "views": 1,
-   "shares": 0,
-   "saves": 0,
-   "skip": 0.0
-  },
-  {
-   "content": "besichtigung-tools",
-   "variant": "V8",
-   "views": 1,
-   "shares": 0,
-   "saves": 0,
-   "skip": 0.0
-  },
-  {
-   "content": "besichtigung-tools",
-   "variant": "V12",
-   "views": 2,
-   "shares": 0,
-   "saves": 0,
-   "skip": 50.0
-  },
-  {
-   "content": "besichtigung-tools",
-   "variant": "V5",
-   "views": 1,
-   "shares": 0,
-   "saves": 0,
-   "skip": 100.0
-  },
-  {
-   "content": "duschglas-streben",
-   "variant": "V1",
-   "views": 21,
-   "shares": 0,
-   "saves": 0,
-   "skip": 81.0
-  },
-  {
-   "content": "duschglas-streben",
-   "variant": "V6",
-   "views": 9,
-   "shares": 0,
-   "saves": 0,
-   "skip": 55.6
-  },
-  {
-   "content": "duschglas-streben",
-   "variant": "V3",
-   "views": 11,
-   "shares": 0,
-   "saves": 0,
-   "skip": 70.0
-  },
-  {
-   "content": "duschglas-streben",
-   "variant": "V7",
-   "views": 3,
-   "shares": 0,
-   "saves": 0,
-   "skip": 66.7
-  },
-  {
-   "content": "duschglas-streben",
-   "variant": "V10",
-   "views": 171,
-   "shares": 0,
-   "saves": 0,
-   "skip": 73.3
-  },
-  {
-   "content": "duschglas-streben",
-   "variant": "V4",
-   "views": 5,
-   "shares": 0,
-   "saves": 0,
-   "skip": 80.0
-  },
-  {
-   "content": "duschglas-streben",
-   "variant": "V8",
-   "views": 1,
-   "shares": 0,
-   "saves": 0,
-   "skip": 100.0
-  },
-  {
-   "content": "duschglas-streben",
-   "variant": "V12",
-   "views": 4,
-   "shares": 0,
-   "saves": 0,
-   "skip": 100.0
-  },
-  {
-   "content": "duschglas-streben",
-   "variant": "V5",
-   "views": 2,
-   "shares": 0,
-   "saves": 0,
-   "skip": 50.0
-  },
-  {
-   "content": "reihenhaus-15j",
-   "variant": "V1",
-   "views": 2884,
-   "shares": 5,
-   "saves": 11,
-   "skip": 54.0
-  },
-  {
-   "content": "reihenhaus-15j",
-   "variant": "V6",
-   "views": 7,
-   "shares": 0,
-   "saves": 0,
-   "skip": 85.7
-  },
-  {
-   "content": "reihenhaus-15j",
-   "variant": "V3",
-   "views": 1,
-   "shares": 0,
-   "saves": 0,
-   "skip": 100.0
-  },
-  {
-   "content": "reihenhaus-15j",
-   "variant": "V9",
-   "views": 3,
-   "shares": 0,
-   "saves": 0,
-   "skip": 66.7
-  },
-  {
-   "content": "reihenhaus-15j",
-   "variant": "V7",
-   "views": 4,
-   "shares": 0,
-   "saves": 0,
-   "skip": 75.0
-  },
-  {
-   "content": "reihenhaus-15j",
-   "variant": "V10",
-   "views": 720,
-   "shares": 0,
-   "saves": 0,
-   "skip": 57.1
-  },
-  {
-   "content": "reihenhaus-15j",
-   "variant": "V4",
-   "views": 0,
-   "shares": 0,
-   "saves": 0,
-   "skip": 100.0
-  },
-  {
-   "content": "reihenhaus-15j",
-   "variant": "V8",
-   "views": 1,
-   "shares": 0,
-   "saves": 0,
-   "skip": 100.0
-  },
-  {
-   "content": "reihenhaus-15j",
-   "variant": "V12",
-   "views": 0,
-   "shares": 0,
-   "saves": 0,
-   "skip": 100.0
-  },
-  {
-   "content": "reihenhaus-15j",
-   "variant": "V5",
-   "views": 2,
-   "shares": 0,
-   "saves": 0,
-   "skip": 100.0
-  },
-  {
-   "content": "fliese-ark-ivory",
-   "variant": "V1",
-   "views": 465,
-   "shares": 1,
-   "saves": 3,
-   "skip": 54.8
-  },
-  {
-   "content": "fliese-ark-ivory",
-   "variant": "V6",
-   "views": 2,
-   "shares": 0,
-   "saves": 0,
-   "skip": 100.0
-  },
-  {
-   "content": "fliese-ark-ivory",
-   "variant": "V3",
-   "views": 1,
-   "shares": 0,
-   "saves": 0,
-   "skip": 100.0
-  },
-  {
-   "content": "fliese-ark-ivory",
-   "variant": "V7",
-   "views": 4,
-   "shares": 0,
-   "saves": 0,
-   "skip": 100.0
-  },
-  {
-   "content": "fliese-ark-ivory",
-   "variant": "V10",
-   "views": 2088,
-   "shares": 1,
-   "saves": 1,
-   "skip": 42.6
-  },
-  {
-   "content": "fliese-ark-ivory",
-   "variant": "V4",
-   "views": 0,
-   "shares": 0,
-   "saves": 0,
-   "skip": 100.0
-  },
-  {
-   "content": "fliese-ark-ivory",
-   "variant": "V12",
-   "views": 0,
-   "shares": 0,
-   "saves": 0,
-   "skip": 100.0
-  },
-  {
-   "content": "fliese-ark-ivory",
-   "variant": "V5",
-   "views": 2,
-   "shares": 0,
-   "saves": 0,
-   "skip": 100.0
-  }
- ],
- "variant_wins": {
-  "V1": 7,
-  "V10": 3
- },
- "processed": [
-  {
-   "shortcode": "Ddo6J1QDAJN",
-   "title": "Günstige Loft-Türen von der Stange",
-   "versions": {
-    "V1": "https://static.metricool.com/planner/202610/2740762-file-13163361442993014842.mp4"
-   },
-   "trial_day": "2026-10-10",
-   "repost": "2026-10-17",
-   "run": "2026-10"
-  },
-  {
-   "shortcode": "DdwogfbjX7D",
-   "title": "Das wird es bei mir nie geben",
-   "versions": {
-    "V1": "https://static.metricool.com/planner/202610/2740762-file-6585103776009268790.mp4"
-   },
-   "trial_day": "2026-10-11",
-   "repost": "2026-10-21",
-   "run": "2026-10"
-  },
-  {
-   "shortcode": "Dd4JXUDkYQ6",
-   "title": "Übertreibs bitte nicht",
-   "versions": {
-    "V1": "https://static.metricool.com/planner/202610/2740762-file-16117388925060976086.mp4"
-   },
-   "trial_day": "2026-10-12",
-   "repost": "2026-10-26",
-   "run": "2026-10"
-  },
-  {
-   "shortcode": "Dd4W8zJG1Ka",
-   "title": "Elektrik: du brauchst 3 Adern",
-   "versions": {
-    "V1": "https://static.metricool.com/planner/202610/2740762-file-15177694233154236371.mp4"
-   },
-   "trial_day": "2026-10-13",
-   "repost": "2026-10-30",
-   "run": "2026-10"
-  },
-  {
-   "shortcode": "DduDwJSAuBK",
-   "title": "Sockelleisten mit Acryl abfugen",
-   "versions": {
-    "V1": "https://static.metricool.com/planner/202610/2740762-file-6415687954438789762.mp4"
-   },
-   "trial_day": "2026-10-14",
-   "repost": "2026-11-03",
-   "run": "2026-10"
-  },
-  {
-   "shortcode": "DeZniczFIVk",
-   "title": "1500€ für so eine Tür?😱",
-   "versions": {
-    "V1": "https://static.metricool.com/planner/202611/2740762-file-11034605684762442132.mp4",
-    "V2": "https://static.metricool.com/planner/202611/2740762-file-5177611973685155544.mp4",
-    "V3": "https://static.metricool.com/planner/202611/2740762-file-4793209576663997257.mp4",
-    "V4": "https://static.metricool.com/planner/202611/2740762-file-14147690048417027031.mp4",
-    "V5": "https://static.metricool.com/planner/202611/2740762-file-16134771374004062774.mp4"
-   },
-   "trial_day": "2026-11-20",
-   "repost": "2026-11-28",
-   "run": "2026-11"
-  },
-  {
-   "shortcode": "DezXtEIABlp",
-   "title": "Messi-Wohnung für 173.000 € gekauft 🏚️➡️✨",
-   "versions": {
-    "V1": "https://static.metricool.com/planner/202611/2740762-file-12268466628448567980.mp4",
-    "V2": "https://static.metricool.com/planner/202611/2740762-file-6639343577319849386.mp4",
-    "V3": "https://static.metricool.com/planner/202611/2740762-file-15536590321360922510.mp4",
-    "V5": "https://static.metricool.com/planner/202611/2740762-file-11440322440868873766.mp4"
-   },
-   "trial_day": "2026-11-12",
-   "repost": "2026-11-19",
-   "run": "2026-11"
-  },
-  {
-   "shortcode": "DfXh2EZyN-w",
-   "title": "Was war das dreisteste Angebot, das du je für eine Bad Renovierung bekommen hast?🛁",
-   "versions": {
-    "V1": "https://static.metricool.com/planner/202611/2740762-file-14265342449473439641.mp4",
-    "V2": "https://static.metricool.com/planner/202611/2740762-file-16162752182573525885.mp4",
-    "V3": "https://static.metricool.com/planner/202611/2740762-file-11800614338086094967.mp4",
-    "V5": "https://static.metricool.com/planner/202611/2740762-file-10435299787481243078.mp4"
-   },
-   "trial_day": "2026-11-13",
-   "repost": "2026-11-23",
-   "run": "2026-11"
-  },
-  {
-   "shortcode": "DfKpmBMBfvI",
-   "title": "Kann so laufen, muss es aber nicht...😉",
-   "versions": {
-    "V1": "https://static.metricool.com/planner/202611/2740762-file-2376152804825071940.mp4",
-    "V2": "https://static.metricool.com/planner/202611/2740762-file-7847675739637857039.mp4",
-    "V3": "https://static.metricool.com/planner/202611/2740762-file-8068598218606209880.mp4",
-    "V4": "https://static.metricool.com/planner/202611/2740762-file-13433806080574707254.mp4",
-    "V5": "https://static.metricool.com/planner/202611/2740762-file-743211749915805804.mp4"
-   },
-   "trial_day": "2026-11-14",
-   "repost": "2026-12-02",
-   "run": "2026-11"
-  },
-  {
-   "shortcode": "DfaG6E_KyM1",
-   "title": "Was sagst du zu dieser Fliese und wie findest du das Fugenbild bie 120x60cm?🧐",
-   "versions": {
-    "V1": "https://static.metricool.com/planner/202611/2740762-file-282602752542029774.mp4",
-    "V2": "https://static.metricool.com/planner/202611/2740762-file-16585497978043977973.mp4",
-    "V3": "https://static.metricool.com/planner/202611/2740762-file-9118226415685434859.mp4",
-    "V5": "https://static.metricool.com/planner/202611/2740762-file-7516486621570618408.mp4"
-   },
-   "trial_day": "2026-11-15",
-   "repost": "2026-12-06",
-   "run": "2026-11"
-  },
-  {
-   "shortcode": "Dax4XbSgIeF",
-   "title": "Günstige Loft-Türen von der Stange",
-   "run": "2026-11-13 Lanes v2"
-  },
-  {
-   "shortcode": "DcJbY6Fk3fb",
-   "title": "Dann musst du immer die Elektrik neu machen",
-   "run": "2026-11-13 Lanes v2"
-  },
-  {
-   "shortcode": "DYr-syhlLXQ",
-   "title": "Was denkst du hat diese Küche gekostet?",
-   "run": "2026-11-13 Lanes v2"
-  },
-  {
-   "shortcode": "DaqJj5LClaJ",
-   "title": "Wenns nicht anders geht gibts ein Duschpodest",
-   "run": "2026-11-13 Lanes v2"
-  },
-  {
-   "shortcode": "DaYIF5AD-MJ",
-   "title": "Das wird es bei mir nie geben",
-   "run": "2026-11-13 Lanes v2"
-  },
-  {
-   "shortcode": "DXpCrbvgebK",
-   "title": "Unser Reihenhaus ist fertig",
-   "run": "2026-11-13-c"
-  },
-  {
-   "shortcode": "DUWAOKuCCUG",
-   "title": "Besichtigungen das hab ich dabei",
-   "run": "2026-11-13-c"
-  },
-  {
-   "shortcode": "DTQellPk2Is",
-   "title": "LED Leisten bei Fix & Flip",
-   "run": "2026-11-13-c"
-  },
-  {
-   "shortcode": "De9c4hNPOOb",
-   "title": "Übertreibs bitte nicht (Duschglas, schwarze Streben)",
-   "run": "2026-11-13d"
-  },
-  {
-   "shortcode": "DdCEoaUDROU",
-   "title": "Unsere Lieblingsfliese",
-   "run": "2026-11-22a"
-  },
-  {
-   "shortcode": "DW_1RsAAayf",
-   "title": "Meine Bodenfarbe ist Parkett",
-   "run": "2026-11-22a"
-  },
-  {
-   "shortcode": "DfnMQV7hnQy",
-   "title": "Dein bester Akquise-Tipp für sanierungsbedürftige Wohnungen und Häuser? 🏚🔍 Das wurde ich in den Kommentaren gefragt.",
-   "run": "2026-11-25a"
-  },
-  {
-   "shortcode": "DZVLojbCLR8",
-   "title": "Diese Wohnung war komplett zugestellt, wir haben einmal kernsaniert😱",
-   "run": "2026-12-01a"
-  },
-  {
-   "shortcode": "DWmFb06lUFA",
-   "title": "Hundetrainer musst du kennen...🦮",
-   "run": "2026-12-01a"
-  },
-  {
-   "shortcode": "DWy9SaCoK9O",
-   "title": "Kill diese Zeitfresser⌛",
-   "run": "2026-12-01a"
-  },
-  {
-   "shortcode": "DgLBle8KGWu",
-   "title": "💶🔨 Das kostet uns die Renovierung, Raum für Raum.",
-   "run": "2026-12-04a"
-  },
-  {
-   "shortcode": "Ddospp-DMvn",
-   "title": "Richtig schöne Lichtflöten💡",
-   "run": "2026-12-04a"
-  },
-  {
-   "shortcode": "De18kacCSsl",
-   "title": "Schimmel Ursache: Baumangel oder falsch gelüftet?⚠️",
-   "run": "2026-12-04a"
-  }
- ],
- "skipped": [
-  {
-   "shortcode": "DeO-RrksIA2",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-10"
-  },
-  {
-   "shortcode": "DeaFrj0sIrq",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11"
-  },
-  {
-   "shortcode": "DXAh1p_DJuu",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-13-c"
-  },
-  {
-   "shortcode": "DWtYhprjAB0",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-13-c"
-  },
-  {
-   "shortcode": "DaIVo_vMNuw",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-13-c"
-  },
-  {
-   "shortcode": "DdUUtomMGwg",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-13-c"
-  },
-  {
-   "shortcode": "DYSS6OJMNXe",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-13-c"
-  },
-  {
-   "shortcode": "DT3osk3DPDg",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-13-c"
-  },
-  {
-   "shortcode": "DWQ-6IBDFLz",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-13-c"
-  },
-  {
-   "shortcode": "Dc24Wg2MxYi",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-13-c"
-  },
-  {
-   "shortcode": "DdWrGzZD7go",
-   "grund": "Musik-Reel",
-   "run": "2026-11-13-c"
-  },
-  {
-   "shortcode": "DeUrsviCsZ6",
-   "grund": "Trial Reel, Thema Loft-Tür läuft als Lane",
-   "run": "2026-11-13-c"
-  },
-  {
-   "shortcode": "DW4HIQliUfr",
-   "grund": "Thema Sockelleisten Acryl lief in den letzten 60 Tagen",
-   "run": "2026-11-13-c"
-  },
-  {
-   "shortcode": "DeHmgFKFSA1",
-   "grund": "Thema Diamond-Door-Tür läuft (tuer-1500)",
-   "run": "2026-11-13-c"
-  },
-  {
-   "shortcode": "DemKyv6kxOE",
-   "grund": "Thema Loft-Tür läuft als Lane",
-   "run": "2026-11-13d"
-  },
-  {
-   "shortcode": "DeweEVzDS5i",
-   "grund": "Thema Aluleiste läuft als Lane",
-   "run": "2026-11-13d"
-  },
-  {
-   "shortcode": "DerpEunDZ1Z",
-   "grund": "Thema Diamond-Door-Tür läuft (tuer-1500)",
-   "run": "2026-11-13d"
-  },
-  {
-   "shortcode": "DeXC_ssmNHk",
-   "grund": "Musik-Reel",
-   "run": "2026-11-25a"
-  },
-  {
-   "shortcode": "Ddji_63AAqq",
-   "grund": "Thema Boden/Parkett weiß geölt läuft als Lane parkett-weissanteil",
-   "run": "2026-11-25a"
-  },
-  {
-   "shortcode": "DfC7EnfyEJJ",
-   "grund": "Thema Diamond-Door-Tür",
-   "run": "2026-11-25a"
-  },
-  {
-   "shortcode": "DfPzBb_ploc",
-   "grund": "Thema Diamond-Door-Tür",
-   "run": "2026-11-25a"
-  },
-  {
-   "shortcode": "DfhLr8tRW5Y",
-   "grund": "Thema Diamond-Door-Tür",
-   "run": "2026-11-25a"
-  },
-  {
-   "shortcode": "DdmH6CvD_O1",
-   "grund": "Thema LED-Leisten läuft als Lane",
-   "run": "2026-11-25a"
-  },
-  {
-   "shortcode": "DfSDNGoMbsO",
-   "grund": "Thema Sockelleiste Acryl lief in den letzten 60 Tagen",
-   "run": "2026-11-25a"
-  },
-  {
-   "shortcode": "Dbs-suvMmAE",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-25a"
-  },
-  {
-   "shortcode": "DfzPp9-si2h",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-25a"
-  },
-  {
-   "shortcode": "Dfmdo93s0J8",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-25a"
-  },
-  {
-   "shortcode": "DdqxMP2sKxs",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-25a"
-  },
-  {
-   "shortcode": "DdBzIVkssiE",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-25a"
-  },
-  {
-   "shortcode": "DcyzeeTMPze",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-25a"
-  },
-  {
-   "shortcode": "Dd9TRv8komO",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-25a"
-  },
-  {
-   "shortcode": "DfkaRCjF39p",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-25a"
-  },
-  {
-   "shortcode": "DdOX7ubs8jG",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-25a"
-  },
-  {
-   "shortcode": "DezXtEIABlp",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-28a"
-  },
-  {
-   "shortcode": "Dd9gaR7D9vp",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-28a"
-  },
-  {
-   "shortcode": "DfKpmBMBfvI",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-28a"
-  },
-  {
-   "shortcode": "DfaG6E_KyM1",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-28a"
-  },
-  {
-   "shortcode": "DeobNYsAhmX",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-28a"
-  },
-  {
-   "shortcode": "DdzXYBoDIjj",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-28a"
-  },
-  {
-   "shortcode": "DduDwJSAuBK",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-28a"
-  },
-  {
-   "shortcode": "DfHwFglush-",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-28a"
-  },
-  {
-   "shortcode": "De7MuRLvwHJ",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-28a"
-  },
-  {
-   "shortcode": "DcERTrHjmIT",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-28a"
-  },
-  {
-   "shortcode": "DdJy4B0j1gn",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-28a"
-  },
-  {
-   "shortcode": "DeuN_ulFd89",
-   "grund": "kein MP4 in Metricool",
-   "run": "2026-11-28a"
-  },
-  {
-   "shortcode": "Ddt2MJ4iO_A",
-   "grund": "Score zu niedrig (8)",
-   "run": "2026-11-28a"
-  },
-  {
-   "shortcode": "DbV7bm6jFE5",
-   "grund": "Thema Elektrik 3 Adern läuft/lief als Lane (elektrik-2adern)",
-   "run": "2026-12-01"
-  }
- ],
- "cooldown_days": 60,
- "last_run": "2026-11-28",
- "last_attempt": "2026-12-04",
- "cadence": "alle 3 Tage (Tage 1,4,7,... des Monats, 20:41), plant MORGEN bis MORGEN+2"
+  ],
+  "cooldown_days": 60,
+  "last_run": "2026-11-28",
+  "last_attempt": "2026-12-07",
+  "cadence": "alle 3 Tage (Tage 1,4,7,... des Monats, 20:41), plant MORGEN bis MORGEN+2"
 }
