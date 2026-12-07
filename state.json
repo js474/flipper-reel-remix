@@ -17,35 +17,6 @@
   },
   "lanes": [
     {
-      "content": "besichtigung-tools",
-      "shortcode": "DUWAOKuCCUG",
-      "title": "Besichtigungen das hab ich dabei🛠️",
-      "hook_line": "Welche Tools brauchst du bei einer Besichtigung?",
-      "caption": "Besichtigungen das hab ich dabei🛠️\n\nWas hast du dabei?\n\n#fixundflip #immobilienhandel #flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
-      "hooks": [
-        "3 Tools reichen dir für jede Besichtigung.",
-        "Was hast du bei Besichtigungen dabei?",
-        "Fehler: Zu viel Equipment zur Besichtigung mitnehmen."
-      ],
-      "queue": [],
-      "block": [],
-      "start": "2026-11-14",
-      "lane": 7,
-      "trial_days": [
-        "2026-11-14",
-        "2026-11-17",
-        "2026-11-19",
-        "2026-11-21",
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-26",
-        "2026-11-27"
-      ],
-      "repost": "2026-12-05",
-      "winner": "V1"
-    },
-    {
       "content": "reihenhaus-15j",
       "shortcode": "DXpCrbvgebK",
       "title": "Unser Reihenhaus ist fertig😍 was sagt ihr zum Ergebnis?🧐",
@@ -158,7 +129,9 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-04"
-      ]
+      ],
+      "repost": "2026-12-12",
+      "winner": "V10"
     },
     {
       "content": "akquise-makler",
@@ -184,7 +157,9 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-04"
-      ]
+      ],
+      "repost": "2026-12-13",
+      "winner": "V10"
     },
     {
       "content": "kernsanierung-messie",
@@ -199,18 +174,6 @@
       ],
       "queue": [
         {
-          "v": "V4",
-          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DZVLojbCLR8_V4.mp4"
-        },
-        {
-          "v": "V8",
-          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DZVLojbCLR8_V8.mp4"
-        },
-        {
-          "v": "V12",
-          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DZVLojbCLR8_V12.mp4"
-        },
-        {
           "v": "V5",
           "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DZVLojbCLR8_V5.mp4"
         }
@@ -224,7 +187,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10"
       ]
     },
     {
@@ -238,20 +204,7 @@
         "Wer einen Welpen kauft, zieht oft um.",
         "Neuer Hund heißt Umzug, und das übersiehst du."
       ],
-      "queue": [
-        {
-          "v": "V8",
-          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWmFb06lUFA_V8.mp4"
-        },
-        {
-          "v": "V12",
-          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWmFb06lUFA_V12.mp4"
-        },
-        {
-          "v": "V5",
-          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWmFb06lUFA_V5.mp4"
-        }
-      ],
+      "queue": [],
       "block": [],
       "start": "2026-12-02",
       "lane": 4,
@@ -261,7 +214,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10"
       ]
     },
     {
@@ -275,20 +231,7 @@
         "KI trägt jedes Exposé per Knopfdruck für dich ein.",
         "Exposés von Hand einpflegen frisst deine Zeit."
       ],
-      "queue": [
-        {
-          "v": "V8",
-          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWy9SaCoK9O_V8.mp4"
-        },
-        {
-          "v": "V12",
-          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWy9SaCoK9O_V12.mp4"
-        },
-        {
-          "v": "V5",
-          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-01a-46729800371/DWy9SaCoK9O_V5.mp4"
-        }
-      ],
+      "queue": [],
       "block": [],
       "start": "2026-12-02",
       "lane": 5,
@@ -298,7 +241,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10"
       ]
     },
     {
@@ -314,18 +260,6 @@
       ],
       "queue": [
         {
-          "v": "V7",
-          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/DgLBle8KGWu_V7.mp4"
-        },
-        {
-          "v": "V10",
-          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/DgLBle8KGWu_V10.mp4"
-        },
-        {
-          "v": "V4",
-          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/DgLBle8KGWu_V4.mp4"
-        },
-        {
           "v": "V8",
           "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/DgLBle8KGWu_V8.mp4"
         },
@@ -340,7 +274,10 @@
       "trial_days": [
         "2026-12-05",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10"
       ]
     },
     {
@@ -355,18 +292,6 @@
         "Hotel-Optik muss nicht teuer sein."
       ],
       "queue": [
-        {
-          "v": "V7",
-          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/Ddospp-DMvn_V7.mp4"
-        },
-        {
-          "v": "V10",
-          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/Ddospp-DMvn_V10.mp4"
-        },
-        {
-          "v": "V4",
-          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/Ddospp-DMvn_V4.mp4"
-        },
         {
           "v": "V8",
           "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/Ddospp-DMvn_V8.mp4"
@@ -386,7 +311,10 @@
       "trial_days": [
         "2026-12-05",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10"
       ]
     },
     {
@@ -401,18 +329,6 @@
         "Möbel zu nah an der Wand? Schimmelgefahr."
       ],
       "queue": [
-        {
-          "v": "V7",
-          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/De18kacCSsl_V7.mp4"
-        },
-        {
-          "v": "V10",
-          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/De18kacCSsl_V10.mp4"
-        },
-        {
-          "v": "V4",
-          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/De18kacCSsl_V4.mp4"
-        },
         {
           "v": "V8",
           "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/De18kacCSsl_V8.mp4"
@@ -432,7 +348,56 @@
       "trial_days": [
         "2026-12-05",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10"
+      ]
+    },
+    {
+      "content": "chevron-parkett",
+      "shortcode": "DV_kd-aEczy",
+      "title": "Der schönste Boden den wir je verbaut haben😍",
+      "hook_line": "Was kostet dich Chevron-Parkett pro Quadratmeter wirklich?",
+      "caption": "Der schönste Boden den wir je verbaut haben😍\n\nIch beantworte eure Fragen die ihr mir auf Instagram und YouTube gestellt habt🙏\n\n#fixundflip #immobilienhandel #flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
+      "hooks": [
+        "Chevron-Parkett: 180 € pro Quadratmeter verlegt.",
+        "Würdest du 180 € pro m² für Parkett zahlen?",
+        "Kalkuliere Parkett nie ohne Untergrund und Verlegung."
+      ],
+      "queue": [
+        {
+          "v": "V9",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-07a-47903264608/DV_kd-aEczy_V9.mp4"
+        },
+        {
+          "v": "V7",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-07a-47903264608/DV_kd-aEczy_V7.mp4"
+        },
+        {
+          "v": "V10",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-07a-47903264608/DV_kd-aEczy_V10.mp4"
+        },
+        {
+          "v": "V8",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-07a-47903264608/DV_kd-aEczy_V8.mp4"
+        },
+        {
+          "v": "V12",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-07a-47903264608/DV_kd-aEczy_V12.mp4"
+        },
+        {
+          "v": "V5",
+          "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-07a-47903264608/DV_kd-aEczy_V5.mp4"
+        }
+      ],
+      "block": [],
+      "start": "2026-12-08",
+      "lane": 7,
+      "trial_days": [
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10"
       ]
     }
   ],
@@ -1831,6 +1796,195 @@
       "variant": "V3",
       "metricool_id": "454653109",
       "media": "https://static.metricool.com/planner/202612/2740762-file-15321115298060861400.mp4"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "11:00",
+      "content": "ki-due-diligence",
+      "shortcode": "DWy9SaCoK9O",
+      "variant": "V8",
+      "metricool_id": "458335896",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-139925928366287431.mp4"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "15:00",
+      "content": "schimmel-ursache",
+      "shortcode": "De18kacCSsl",
+      "variant": "V7",
+      "metricool_id": "458335947",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-9658691210919547822.mp4"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "17:00",
+      "content": "chevron-parkett",
+      "shortcode": "DV_kd-aEczy",
+      "variant": "V1",
+      "metricool_id": "458336011",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-11909501190621324545.mp4"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "18:00",
+      "content": "kernsanierung-messie",
+      "shortcode": "DZVLojbCLR8",
+      "variant": "V4",
+      "metricool_id": "458336149",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-14570765281620914325.mp4"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "19:00",
+      "content": "renovierungskosten-raum",
+      "shortcode": "DgLBle8KGWu",
+      "variant": "V7",
+      "metricool_id": "458336212",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-5653303693185059904.mp4"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "20:00",
+      "content": "lichtfloeten",
+      "shortcode": "Ddospp-DMvn",
+      "variant": "V7",
+      "metricool_id": "458336262",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-11610590103230476402.mp4"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "21:00",
+      "content": "hundetrainer-akquise",
+      "shortcode": "DWmFb06lUFA",
+      "variant": "V8",
+      "metricool_id": "458336350",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-8374464614259944325.mp4"
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "11:00",
+      "content": "ki-due-diligence",
+      "shortcode": "DWy9SaCoK9O",
+      "variant": "V12",
+      "metricool_id": "458336993",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-1658981073125658958.mp4"
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "15:00",
+      "content": "schimmel-ursache",
+      "shortcode": "De18kacCSsl",
+      "variant": "V10",
+      "metricool_id": "458337030",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-17690579370046347989.mp4"
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "17:00",
+      "content": "chevron-parkett",
+      "shortcode": "DV_kd-aEczy",
+      "variant": "V6",
+      "metricool_id": "458337101",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-15651023108631041375.mp4"
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "18:00",
+      "content": "kernsanierung-messie",
+      "shortcode": "DZVLojbCLR8",
+      "variant": "V8",
+      "metricool_id": "458337323",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-532179039860105796.mp4"
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "19:00",
+      "content": "renovierungskosten-raum",
+      "shortcode": "DgLBle8KGWu",
+      "variant": "V10",
+      "metricool_id": "458337361",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-14384057517912996201.mp4"
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "20:00",
+      "content": "lichtfloeten",
+      "shortcode": "Ddospp-DMvn",
+      "variant": "V10",
+      "metricool_id": "458337420",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-2145000113996797053.mp4"
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "21:00",
+      "content": "hundetrainer-akquise",
+      "shortcode": "DWmFb06lUFA",
+      "variant": "V12",
+      "metricool_id": "458337485",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-7302111256527406334.mp4"
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "11:00",
+      "content": "hundetrainer-akquise",
+      "shortcode": "DWmFb06lUFA",
+      "variant": "V5",
+      "metricool_id": "458338165",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-17603956508923455335.mp4"
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "15:00",
+      "content": "ki-due-diligence",
+      "shortcode": "DWy9SaCoK9O",
+      "variant": "V5",
+      "metricool_id": "458338258",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-18137439787949825804.mp4"
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "17:00",
+      "content": "schimmel-ursache",
+      "shortcode": "De18kacCSsl",
+      "variant": "V4",
+      "metricool_id": "458338310",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-8880910178010258573.mp4"
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "18:00",
+      "content": "chevron-parkett",
+      "shortcode": "DV_kd-aEczy",
+      "variant": "V3",
+      "metricool_id": "458338396",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-10697593076791972056.mp4"
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "19:00",
+      "content": "kernsanierung-messie",
+      "shortcode": "DZVLojbCLR8",
+      "variant": "V12",
+      "metricool_id": "458338560",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-9660533342908140770.mp4"
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "20:00",
+      "content": "renovierungskosten-raum",
+      "shortcode": "DgLBle8KGWu",
+      "variant": "V4",
+      "metricool_id": "458338638",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-3133077064443732897.mp4"
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "21:00",
+      "content": "lichtfloeten",
+      "shortcode": "Ddospp-DMvn",
+      "variant": "V4",
+      "metricool_id": "458338714",
+      "media": "https://static.metricool.com/planner/202612/2740762-file-17926991350065715099.mp4"
     }
   ],
   "results": [
@@ -2497,11 +2651,155 @@
       "shares": 0,
       "saves": 0,
       "skip": 100.0
+    },
+    {
+      "content": "parkett-weissanteil",
+      "variant": "V1",
+      "views": 193,
+      "shares": 0,
+      "saves": 0,
+      "skip": 66.9
+    },
+    {
+      "content": "parkett-weissanteil",
+      "variant": "V6",
+      "views": 11,
+      "shares": 0,
+      "saves": 0,
+      "skip": 12.5
+    },
+    {
+      "content": "parkett-weissanteil",
+      "variant": "V3",
+      "views": 5,
+      "shares": 0,
+      "saves": 0,
+      "skip": 60.0
+    },
+    {
+      "content": "parkett-weissanteil",
+      "variant": "V9",
+      "views": 5,
+      "shares": 0,
+      "saves": 0,
+      "skip": 50.0
+    },
+    {
+      "content": "parkett-weissanteil",
+      "variant": "V7",
+      "views": 6,
+      "shares": 0,
+      "saves": 0,
+      "skip": 83.3
+    },
+    {
+      "content": "parkett-weissanteil",
+      "variant": "V10",
+      "views": 1345,
+      "shares": 0,
+      "saves": 2,
+      "skip": 63.4
+    },
+    {
+      "content": "parkett-weissanteil",
+      "variant": "V4",
+      "views": 2,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
+    },
+    {
+      "content": "parkett-weissanteil",
+      "variant": "V8",
+      "views": 4,
+      "shares": 1,
+      "saves": 0,
+      "skip": 33.3
+    },
+    {
+      "content": "parkett-weissanteil",
+      "variant": "V12",
+      "views": 3,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
+    },
+    {
+      "content": "parkett-weissanteil",
+      "variant": "V5",
+      "views": 3,
+      "shares": 0,
+      "saves": 0,
+      "skip": 66.7
+    },
+    {
+      "content": "akquise-makler",
+      "variant": "V1",
+      "views": 3,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
+    },
+    {
+      "content": "akquise-makler",
+      "variant": "V6",
+      "views": 2,
+      "shares": 0,
+      "saves": 0,
+      "skip": 0.0
+    },
+    {
+      "content": "akquise-makler",
+      "variant": "V3",
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "skip": 0.0
+    },
+    {
+      "content": "akquise-makler",
+      "variant": "V7",
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "skip": 0.0
+    },
+    {
+      "content": "akquise-makler",
+      "variant": "V10",
+      "views": 146,
+      "shares": 0,
+      "saves": 0,
+      "skip": 81.9
+    },
+    {
+      "content": "akquise-makler",
+      "variant": "V4",
+      "views": 0,
+      "shares": 0,
+      "saves": 0,
+      "skip": 0.0
+    },
+    {
+      "content": "akquise-makler",
+      "variant": "V8",
+      "views": 2,
+      "shares": 0,
+      "saves": 0,
+      "skip": 50.0
+    },
+    {
+      "content": "akquise-makler",
+      "variant": "V12",
+      "views": 1,
+      "shares": 0,
+      "saves": 0,
+      "skip": 100.0
     }
   ],
   "variant_wins": {
     "V1": 7,
-    "V10": 3
+    "V10": 5
   },
   "processed": [
     {
@@ -2710,6 +3008,11 @@
       "shortcode": "De18kacCSsl",
       "title": "Schimmel Ursache: Baumangel oder falsch gelüftet?⚠️",
       "run": "2026-12-04a"
+    },
+    {
+      "shortcode": "DV_kd-aEczy",
+      "title": "Der schönste Boden den wir je verbaut haben😍",
+      "run": "2026-12-07a"
     }
   ],
   "skipped": [
@@ -2950,7 +3253,7 @@
     }
   ],
   "cooldown_days": 60,
-  "last_run": "2026-11-28",
+  "last_run": "2026-12-07",
   "last_attempt": "2026-12-07",
   "cadence": "alle 3 Tage (Tage 1,4,7,... des Monats, 20:41), plant MORGEN bis MORGEN+2"
 }
