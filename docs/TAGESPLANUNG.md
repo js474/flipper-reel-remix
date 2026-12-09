@@ -27,6 +27,13 @@ Reihenfolge in der Warteschlange: V1, V6, V3, V9, V7, V10, V4, V8, V12, V5, V13,
 - Hooks: Deutsch, Du-Form, max. 10 Wörter, keine Gedankenstriche, keine Floskeln, nie "Coaching", nach Doppelpunkt groß.
   Hook 1 Zahl/Preis, Hook 2 Meinung/Frage, Hook 3 Fehler/Warnung. Nur Aussagen, die im Reel vorkommen.
 
+## Erster Kommentar
+- Jede Lane hat in state.json das Feld "comments": 2 bis 3 Sätze, je 80 bis 220 Zeichen. plan.py day gibt pro Trial "first_comment" aus und rotiert durch die Liste.
+- Beim Anlegen (add-lane) Pflicht, sonst bricht plan.py ab. Quelle: Transkript des Reels (vidIQ) und Original-Caption. Nur Aussagen, die im Reel vorkommen.
+- Inhalt: ein konkretes Detail zum Thema (Zahl, Preis, Praxisregel), möglichst nicht schon in Hook oder Caption. Wir-Form.
+- Verboten: Fragen (auch hypothetische), Links, Domains, Hashtags, Emojis, "Kommentiere ..." (der CTA steht schon in der Caption), Floskeln, Gedankenstriche. Nach Doppelpunkt groß.
+- Beim Einplanen in Metricool: firstCommentText = first_comment. Gilt auch für den Sieger-Repost (dann einen der comments nehmen).
+
 ## Auswertung und Repost
 - 3 Tage nach dem letzten Trial einer Lane: Metricool-Analytics (IGRE) je Trial, Sieger = meiste Shares + Saves, dann niedrigere Skip-Rate, dann Views.
 - Sieger-Variante läuft als normales Reel um 15:00 auf Instagram, Facebook, YouTube, TikTok, Threads und X (kein Pinterest).

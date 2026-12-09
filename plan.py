@@ -54,6 +54,14 @@ def caption_for(lane, v):
     return clean_caption(text)
 
 
+def comment_for(lane):
+    """Erster Kommentar: rotiert durch lane["comments"], damit nicht jede Variante denselben Satz trägt."""
+    cs = lane.get("comments") or []
+    if not cs:
+        return ""
+    return cs[len(lane.get("trial_days") or []) % len(cs)]
+
+
 def day(date, exclude, others=0):
     s = load()
     slots = s["slots"]["remix"]
@@ -75,6 +83,7 @@ def day(date, exclude, others=0):
         item = lane["queue"][0]
         plan.append({"date": date, "slot": slot, "content": lane["content"], "shortcode": lane["shortcode"],
                      "variant": item["v"], "media": item["url"], "caption": caption_for(lane, item["v"]),
+                     "first_comment": comment_for(lane),
                      "existing": item.get("existing")})
     plan.sort(key=lambda p: p["slot"])
     print(json.dumps(plan, ensure_ascii=False, indent=1))
@@ -106,6 +115,8 @@ def status():
 def add_lane(path):
     s = load()
     new = json.load(open(path, encoding="utf-8"))
+    if not new.get("comments"):
+        sys.exit("ABBRUCH: Lane ohne comments (erster Kommentar, siehe docs/TAGESPLANUNG.md)")
     if any(l["content"] == new["content"] for l in s["lanes"] if l["queue"]):
         sys.exit(f"ABBRUCH: Lane {new['content']} läuft noch")
     active = [l for l in s["lanes"] if l["queue"]]
