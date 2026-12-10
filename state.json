@@ -257,12 +257,7 @@
     "Hättest du es günstiger hinbekommen?",
     "Hast du Fenster für 8.000 € eingeplant?"
    ],
-   "queue": [
-    {
-     "v": "V12",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/DgLBle8KGWu_V12.mp4"
-    }
-   ],
+   "queue": [],
    "block": [],
    "start": "2026-12-05",
    "lane": 2,
@@ -273,7 +268,8 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
    ],
    "comments": [
     "Unser Trick für Wand und Decke: Wohnfläche mal 3,75 ergibt grob die Fläche, die gestrichen wird.",
@@ -293,10 +289,6 @@
    ],
    "queue": [
     {
-     "v": "V12",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/Ddospp-DMvn_V12.mp4"
-    },
-    {
      "v": "V5",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/Ddospp-DMvn_V5.mp4"
     }
@@ -311,7 +303,8 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
    ],
    "comments": [
     "Für die Hotel-Optik mit Lichtflöten rechnen wir mit 80 bis 150 €."
@@ -330,10 +323,6 @@
    ],
    "queue": [
     {
-     "v": "V12",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/De18kacCSsl_V12.mp4"
-    },
-    {
      "v": "V5",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-04a-47411574543/De18kacCSsl_V5.mp4"
     }
@@ -348,7 +337,8 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
    ],
    "comments": [
     "Schimmel in der Zimmerecke deutet fast immer auf einen Baumangel hin, nicht auf falsches Lüften.",
@@ -367,10 +357,6 @@
     "Kalkuliere Parkett nie ohne Untergrund und Verlegung."
    ],
    "queue": [
-    {
-     "v": "V7",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-07a-47903264608/DV_kd-aEczy_V7.mp4"
-    },
     {
      "v": "V10",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-07a-47903264608/DV_kd-aEczy_V10.mp4"
@@ -395,7 +381,8 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
    ],
    "comments": [
     "Die 180 € pro Quadratmeter sind der verlegte Preis, Material und Arbeit zusammen.",
@@ -419,10 +406,6 @@
     "Unser Tipp: Zeig im Exposé, was der Käufer wirklich bekommt. Der Seeblick im Sonnenuntergang war im Zimmer nie dabei."
    ],
    "queue": [
-    {
-     "v": "V6",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-10a-48632158034/DgX5gW-zTnp_V6.mp4"
-    },
     {
      "v": "V3",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-10a-48632158034/DgX5gW-zTnp_V3.mp4"
@@ -460,7 +443,8 @@
    "start": "2026-12-11",
    "lane": 4,
    "trial_days": [
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
    ]
   },
   {
@@ -480,10 +464,6 @@
     "Unser Fazit auf der Baustelle: Passt, wackelt und hat Luft. Den Abbruch einer Verkleidung übernehmen wir lieber selbst, statt Profi-Stunden zu zahlen."
    ],
    "queue": [
-    {
-     "v": "V6",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-10a-48632158034/DUoBqhcgQUA_V6.mp4"
-    },
     {
      "v": "V3",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-10a-48632158034/DUoBqhcgQUA_V3.mp4"
@@ -521,7 +501,8 @@
    "start": "2026-12-11",
    "lane": 5,
    "trial_days": [
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
    ]
   }
  ],
@@ -2172,6 +2153,60 @@
    "variant": "V1",
    "metricool_id": "462956937",
    "media": "https://static.metricool.com/planner/202612/2740762-file-4928817251639026808.mp4"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "11:00",
+   "content": "lichtfloeten",
+   "shortcode": "Ddospp-DMvn",
+   "variant": "V12",
+   "metricool_id": "462957559",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-11925157603889230322.mp4"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "15:00",
+   "content": "ki-makler",
+   "shortcode": "DgX5gW-zTnp",
+   "variant": "V6",
+   "metricool_id": "462957600",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-9879339496107758004.mp4"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "17:00",
+   "content": "schacht-selber-abreissen",
+   "shortcode": "DUoBqhcgQUA",
+   "variant": "V6",
+   "metricool_id": "462957645",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-3805310286354089482.mp4"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "18:00",
+   "content": "schimmel-ursache",
+   "shortcode": "De18kacCSsl",
+   "variant": "V12",
+   "metricool_id": "462957685",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-4745150456399477704.mp4"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "19:00",
+   "content": "chevron-parkett",
+   "shortcode": "DV_kd-aEczy",
+   "variant": "V7",
+   "metricool_id": "462957733",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-13848352597907761622.mp4"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "21:00",
+   "content": "renovierungskosten-raum",
+   "shortcode": "DgLBle8KGWu",
+   "variant": "V12",
+   "metricool_id": "462957809",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-12276063073506614828.mp4"
   }
  ],
  "results": [
