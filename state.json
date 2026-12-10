@@ -3272,6 +3272,6 @@
   ],
   "cooldown_days": 60,
   "last_run": "2026-12-07",
-  "last_attempt": "2026-12-07",
+  "last_attempt": "2026-12-10",
   "cadence": "alle 3 Tage (Tage 1,4,7,... des Monats, 20:41), plant MORGEN bis MORGEN+2"
 }
