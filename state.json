@@ -131,7 +131,13 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10"
-   ]
+   ],
+   "comments": [
+    "Ein neuer Hund bedeutet oft einen Umzug. Deshalb sind Hundetrainer für die Akquise interessant, in Hannover haben wir alle kontaktiert.",
+    "Wer einen Welpen kauft, zieht oft um. Genau diesen Moment übersieht man bei der Akquise leicht."
+   ],
+   "repost": "2026-12-17",
+   "winner": "V1"
   },
   {
    "content": "ki-due-diligence",
@@ -158,7 +164,13 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10"
-   ]
+   ],
+   "comments": [
+    "Bei 200 bis 300 Objekten im Monat trägt uns die KI jedes Exposé per Knopfdruck ein, das spart viel Zeit.",
+    "Exposés von Hand einzupflegen frisst Zeit, deshalb lassen wir das bei 200 bis 300 Objekten im Monat die KI erledigen."
+   ],
+   "repost": "2026-12-18",
+   "winner": "V3"
   },
   {
    "content": "renovierungskosten-raum",
@@ -3224,11 +3236,44 @@
    "shares": 0,
    "saves": 0,
    "skip": 100.0
+  },
+  {
+   "content": "hundetrainer-akquise",
+   "variant": "V1",
+   "views": 157,
+   "shares": 0,
+   "saves": 1,
+   "skip": 62.6
+  },
+  {
+   "content": "hundetrainer-akquise",
+   "variant": "V10",
+   "views": 945,
+   "shares": 0,
+   "saves": 0,
+   "skip": 59.1
+  },
+  {
+   "content": "ki-due-diligence",
+   "variant": "V3",
+   "views": 138,
+   "shares": 1,
+   "saves": 0,
+   "skip": 56.0
+  },
+  {
+   "content": "ki-due-diligence",
+   "variant": "V10",
+   "views": 375,
+   "shares": 0,
+   "saves": 0,
+   "skip": 71.3
   }
  ],
  "variant_wins": {
-  "V1": 7,
-  "V10": 5
+  "V1": 8,
+  "V10": 5,
+  "V3": 1
  },
  "processed": [
   {
