@@ -264,10 +264,6 @@
    ],
    "queue": [
     {
-     "v": "V12",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-07a-47903264608/DV_kd-aEczy_V12.mp4"
-    },
-    {
      "v": "V5",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-07a-47903264608/DV_kd-aEczy_V5.mp4"
     }
@@ -282,7 +278,8 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
    ],
    "comments": [
     "Die 180 € pro Quadratmeter sind der verlegte Preis, Material und Arbeit zusammen.",
@@ -362,10 +359,6 @@
    ],
    "queue": [
     {
-     "v": "V7",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-10a-48632158034/DUoBqhcgQUA_V7.mp4"
-    },
-    {
      "v": "V10",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-10a-48632158034/DUoBqhcgQUA_V10.mp4"
     },
@@ -393,7 +386,8 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
    ]
   },
   {
@@ -418,10 +412,6 @@
     "2026-12-18"
    ],
    "queue": [
-    {
-     "v": "V6",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgkcz9jub8l_V6.mp4"
-    },
     {
      "v": "V3",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgkcz9jub8l_V3.mp4"
@@ -454,7 +444,8 @@
    "start": "2026-12-14",
    "lane": 1,
    "trial_days": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
    ]
   },
   {
@@ -474,10 +465,6 @@
    ],
    "block": [],
    "queue": [
-    {
-     "v": "V6",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/DgfTelPubx1_V6.mp4"
-    },
     {
      "v": "V3",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/DgfTelPubx1_V3.mp4"
@@ -510,7 +497,8 @@
    "start": "2026-12-14",
    "lane": 2,
    "trial_days": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
    ]
   },
   {
@@ -532,10 +520,6 @@
     "2026-12-14"
    ],
    "queue": [
-    {
-     "v": "V1",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgh4OtKyLF9_V1.mp4"
-    },
     {
      "v": "V6",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgh4OtKyLF9_V6.mp4"
@@ -574,7 +558,10 @@
     }
    ],
    "start": "2026-12-14",
-   "lane": 3
+   "lane": 3,
+   "trial_days": [
+    "2026-12-15"
+   ]
   }
  ],
  "posted": [
@@ -2359,6 +2346,51 @@
    "variant": "V8",
    "metricool_id": "466644418",
    "media": "https://static.metricool.com/planner/202612/2740762-file-7730215723945590388.mp4"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "17:00",
+   "content": "aluleiste-fliese-parkett",
+   "shortcode": "Dgh4OtKyLF9",
+   "variant": "V1",
+   "metricool_id": "466644892",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-8336111868320477173.mp4"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "18:00",
+   "content": "besichtigung-tools",
+   "shortcode": "Dgkcz9jub8l",
+   "variant": "V6",
+   "metricool_id": "466644946",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-15535362898105339096.mp4"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "19:00",
+   "content": "ikea-kueche",
+   "shortcode": "DgfTelPubx1",
+   "variant": "V6",
+   "metricool_id": "466645006",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-420777491899244623.mp4"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "15:00",
+   "content": "schacht-selber-abreissen",
+   "shortcode": "DUoBqhcgQUA",
+   "variant": "V7",
+   "metricool_id": "466645048",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-3183570496081387728.mp4"
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "21:00",
+   "content": "chevron-parkett",
+   "shortcode": "DV_kd-aEczy",
+   "variant": "V12",
+   "metricool_id": "466645085",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-17765249414267766215.mp4"
   }
  ],
  "results": [
