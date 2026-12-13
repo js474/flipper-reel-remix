@@ -262,12 +262,7 @@
     "Würdest du 180 € pro m² für Parkett zahlen?",
     "Kalkuliere Parkett nie ohne Untergrund und Verlegung."
    ],
-   "queue": [
-    {
-     "v": "V5",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-07a-47903264608/DV_kd-aEczy_V5.mp4"
-    }
-   ],
+   "queue": [],
    "block": [],
    "start": "2026-12-08",
    "lane": 7,
@@ -279,7 +274,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "comments": [
     "Die 180 € pro Quadratmeter sind der verlegte Preis, Material und Arbeit zusammen.",
@@ -359,10 +355,6 @@
    ],
    "queue": [
     {
-     "v": "V10",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-10a-48632158034/DUoBqhcgQUA_V10.mp4"
-    },
-    {
      "v": "V4",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-10a-48632158034/DUoBqhcgQUA_V4.mp4"
     },
@@ -387,7 +379,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   {
@@ -466,10 +459,6 @@
    "block": [],
    "queue": [
     {
-     "v": "V3",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/DgfTelPubx1_V3.mp4"
-    },
-    {
      "v": "V9",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/DgfTelPubx1_V9.mp4"
     },
@@ -498,7 +487,8 @@
    "lane": 2,
    "trial_days": [
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   {
@@ -520,10 +510,6 @@
     "2026-12-14"
    ],
    "queue": [
-    {
-     "v": "V6",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgh4OtKyLF9_V6.mp4"
-    },
     {
      "v": "V3",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgh4OtKyLF9_V3.mp4"
@@ -560,7 +546,8 @@
    "start": "2026-12-14",
    "lane": 3,
    "trial_days": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   }
  ],
@@ -2391,6 +2378,42 @@
    "variant": "V12",
    "metricool_id": "466645085",
    "media": "https://static.metricool.com/planner/202612/2740762-file-17765249414267766215.mp4"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "18:00",
+   "content": "ikea-kueche",
+   "shortcode": "DgfTelPubx1",
+   "variant": "V3",
+   "metricool_id": "466645512",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-7744514764562073993.mp4"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "19:00",
+   "content": "aluleiste-fliese-parkett",
+   "shortcode": "Dgh4OtKyLF9",
+   "variant": "V6",
+   "metricool_id": "466645575",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-14679420588350722533.mp4"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "15:00",
+   "content": "schacht-selber-abreissen",
+   "shortcode": "DUoBqhcgQUA",
+   "variant": "V10",
+   "metricool_id": "466645608",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-15401300832470821142.mp4"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "21:00",
+   "content": "chevron-parkett",
+   "shortcode": "DV_kd-aEczy",
+   "variant": "V5",
+   "metricool_id": "466645654",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-5789692219178347701.mp4"
   }
  ],
  "results": [
