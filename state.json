@@ -264,10 +264,6 @@
    ],
    "queue": [
     {
-     "v": "V8",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-07a-47903264608/DV_kd-aEczy_V8.mp4"
-    },
-    {
      "v": "V12",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-07a-47903264608/DV_kd-aEczy_V12.mp4"
     },
@@ -285,7 +281,8 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14"
    ],
    "comments": [
     "Die 180 € pro Quadratmeter sind der verlegte Preis, Material und Arbeit zusammen.",
@@ -365,10 +362,6 @@
    ],
    "queue": [
     {
-     "v": "V9",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-10a-48632158034/DUoBqhcgQUA_V9.mp4"
-    },
-    {
      "v": "V7",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-10a-48632158034/DUoBqhcgQUA_V7.mp4"
     },
@@ -399,7 +392,8 @@
    "trial_days": [
     "2026-12-11",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14"
    ]
   },
   {
@@ -424,10 +418,6 @@
     "2026-12-18"
    ],
    "queue": [
-    {
-     "v": "V1",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgkcz9jub8l_V1.mp4"
-    },
     {
      "v": "V6",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgkcz9jub8l_V6.mp4"
@@ -462,7 +452,10 @@
     }
    ],
    "start": "2026-12-14",
-   "lane": 1
+   "lane": 1,
+   "trial_days": [
+    "2026-12-14"
+   ]
   },
   {
    "content": "ikea-kueche",
@@ -481,10 +474,6 @@
    ],
    "block": [],
    "queue": [
-    {
-     "v": "V1",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/DgfTelPubx1_V1.mp4"
-    },
     {
      "v": "V6",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/DgfTelPubx1_V6.mp4"
@@ -519,7 +508,10 @@
     }
    ],
    "start": "2026-12-14",
-   "lane": 2
+   "lane": 2,
+   "trial_days": [
+    "2026-12-14"
+   ]
   },
   {
    "content": "aluleiste-fliese-parkett",
@@ -2331,6 +2323,42 @@
    "variant": "V10",
    "metricool_id": "462958587",
    "media": "https://static.metricool.com/planner/202612/2740762-file-5707149595708784557.mp4"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "15:00",
+   "content": "besichtigung-tools",
+   "shortcode": "Dgkcz9jub8l",
+   "variant": "V1",
+   "metricool_id": "466644249",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-5205936784035255969.mp4"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "17:00",
+   "content": "ikea-kueche",
+   "shortcode": "DgfTelPubx1",
+   "variant": "V1",
+   "metricool_id": "466644314",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-3165585474291097940.mp4"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "18:00",
+   "content": "schacht-selber-abreissen",
+   "shortcode": "DUoBqhcgQUA",
+   "variant": "V9",
+   "metricool_id": "466644371",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-6661957644615623517.mp4"
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "19:00",
+   "content": "chevron-parkett",
+   "shortcode": "DV_kd-aEczy",
+   "variant": "V8",
+   "metricool_id": "466644418",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-7730215723945590388.mp4"
   }
  ],
  "results": [
