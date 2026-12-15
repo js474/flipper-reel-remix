@@ -4,13 +4,13 @@ Wird von der geplanten Aufgabe "Trial-Reels Planung" gelesen (alle 3 Tage, am 1.
 
 ## Raster (Metricool Best Time Instagram, Stand 13.11.2026)
 - 12:00 Feed-Trial (Aufgabe "Feed-Reel als Trial Reel", weitere Quellen 14:00 und 16:00)
-- Remix: 11, 15, 17, 18, 19, 20, 21 Uhr (7 Slots), steht in state.json unter slots.remix
-- Zusammen höchstens 8 Trial Reels pro Tag (slots.max_trials) inklusive Feed-Trial, 7 Tage die Woche. Ist der Feed-Trial noch nicht eingeplant, hält plan.py einen Platz frei. Alte Posts in posted zählen mit.
-- Ab 14.11.2026 (Entscheidung Johannes 13.11.): 8 statt 10 Trials, damit der Stoff länger reicht. 13 und 22 Uhr entfallen (außerhalb der Best Times).
+- Remix: 11, 17, 18, 19, 20, 21 Uhr (6 Slots), steht in state.json unter slots.remix
+- Zusammen 7 Trial Reels pro Tag (slots.max_trials) inklusive Feed-Trial, 7 Tage die Woche. Ist der Feed-Trial noch nicht eingeplant, hält plan.py einen Platz frei. Alte Posts in posted zählen mit.
+- Ab 16.12.2026 (Entscheidung Johannes 15.12.): 7 statt 8 Trials, 15 Uhr entfällt. Grund: Instagram meldete mehrfach "Inhalt zu ähnlich".
 
 ## Lanes
-- Höchstens 7 Lanes (slots.max_lanes) = 7 verschiedene Inhalte gleichzeitig. Jede Lane bekommt pro Tag höchstens einen Slot. Reichen die Slots nicht, kommt zuerst die Lane dran, die am längsten nicht lief.
-- Am 13.11. liefen noch 9 Lanes. Neue Lanes kommen erst dazu, wenn weniger als 7 aktiv sind.
+- Höchstens 12 Lanes (slots.max_lanes) gleichzeitig. Jede Lane bekommt pro Tag höchstens einen Slot.
+- Abstand (slots.gap_days = 2): Zuerst kommen Lanes dran, die am Vortag nicht liefen, dann die, die am längsten nicht liefen. Reicht das nicht für 6 Remix-Slots, füllen Lanes vom Vortag auf (Tagesziel geht vor). Mit 12 Lanes läuft jeder Inhalt nur jeden 2. Tag.
 - Ein Inhalt läuft nie zweimal am selben Tag. Gesperrt (block) sind Tage, an denen derselbe Inhalt als Feed-Reel, Feed-Trial oder Repost läuft, plus der Tag davor und danach.
 - Die Uhrzeit rotiert täglich (plan.py), damit jede Variante in verschiedenen Slots läuft.
 
@@ -19,10 +19,19 @@ V1 Peak vorne + Original | V3 +10 % Sättigung | V4 unnötiges Ende weg | V5 zwe
 V6 Text-Hook Zahl | V7 Text-Hook Meinung | V8 Text-Hook Fehler | V9 Ergebnis zuerst + "So sah es vorher aus"
 V10 15-s-Cut | V11 Loop-Ende | V12 Zoom erste Sekunde | V13 eingebrannte Untertitel (nur wenn das Original noch keine hat, Job-Feld "subs": true)
 V2 (1 % schneller) entfällt ab 13.11.2026.
-Reihenfolge in der Warteschlange: V1, V6, V3, V9, V7, V10, V4, V8, V12, V5, V13, V11 (fehlende überspringen).
+Ab 15.12.2026 nur noch 6 klar unterschiedliche Varianten pro Reel, Reihenfolge: V1, V10, V6, V9, V5, V7 (plan.py add-lane filtert den Rest weg; V3, V4, V8, V11, V12, V13 waren zu nah am Original).
+render.py rendert trotzdem alle, Job-Feld "only": ["V1","V10","V6","V9","V5","V7"] spart Zeit.
+
+## Eigenständigkeit und Auflösung (uniq.py, ab 15.12.2026)
+- Jede Variante bekommt einen eigenen Bild- und Tonabdruck, reproduzierbar aus einem Seed (run, Reel, Variante): Zoom 8 bis 16 % mit versetztem Ausschnitt und 0,6 bis 1,4 Grad Drehung oder (etwa jede dritte) Rahmen-Layout über unscharfem Hintergrund, Farbe (Kontrast, Helligkeit, Sättigung, Gamma, Farbton), Filmkorn, Tempo 0,95 bis 1,05, Tonhöhe plus/minus 2 bis 4 %, Klang-EQ, Metadaten entfernt.
+- Auflösung 1920 x 3412 bei 16 Mbit/s. Das ist die maximale Breite, die die Instagram-API annimmt (1920 px, 300 MB, 25 Mbit/s). Echtes 4K (2160 x 3840) lehnt die API ab. Instagram spielt Reels ohnehin in 1080 x 1920 aus.
+- render.py ruft uniq.make für jede Variante auf. Bestehende Dateien: Workflow finish.yml (Job {"run","sizes":["hq"],"items":[{"src","name","seed"}]}), Release "uniq-<run>-<run-id>".
+- Lehnt Metricool eine 1920er Datei ab: finish.yml mit "sizes": ["sd"] laufen lassen und die _sd.mp4 nehmen.
 
 ## Captions
-- Erste Zeile: Hook-Frage (hook_line). Bei V6 bis V8 ersetzt der eingeblendete Text-Hook die erste Zeile.
+- Jeder Trial einer Lane bekommt eine andere erste Zeile (rotiert durch hook_line und hooks), einen anderen Text (Original-Caption und caption_alts im Wechsel) und eine andere Hashtag-Zeile (Reihenfolge rotiert, ein Tag fällt weg). Macht plan.py.
+- caption_alts: 2 eigene Umformulierungen der Original-Caption pro neuer Lane (gleiche Fakten, anderer Einstieg, andere Satzfolge, CTA-Zeilen und Hashtags bleiben). Gleiche Schreibregeln wie Hooks.
+- Bei V6 und V7 steht der Text-Hook im Bild, die erste Zeile ist dann abwechselnd Hook oder Hook-Frage.
 - Darunter die Original-Caption. Keine Links und Domains (plan.py entfernt sie).
 - Hooks: Deutsch, Du-Form, max. 10 Wörter, keine Gedankenstriche, keine Floskeln, nie "Coaching", nach Doppelpunkt groß.
   Hook 1 Zahl/Preis, Hook 2 Meinung/Frage, Hook 3 Fehler/Warnung. Nur Aussagen, die im Reel vorkommen.
