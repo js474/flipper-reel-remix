@@ -4,13 +4,14 @@ Wird von der geplanten Aufgabe "Trial-Reels Planung" gelesen (alle 3 Tage, am 1.
 
 ## Raster (Metricool Best Time Instagram, Stand 13.11.2026)
 - 12:00 Feed-Trial (Aufgabe "Feed-Reel als Trial Reel", weitere Quellen 14:00 und 16:00)
-- Remix: 11, 17, 18, 19, 20, 21 Uhr (6 Slots), steht in state.json unter slots.remix
-- Zusammen 7 Trial Reels pro Tag (slots.max_trials) inklusive Feed-Trial, 7 Tage die Woche. Ist der Feed-Trial noch nicht eingeplant, hält plan.py einen Platz frei. Alte Posts in posted zählen mit.
-- Ab 16.12.2026 (Entscheidung Johannes 15.12.): 7 statt 8 Trials, 15 Uhr entfällt. Grund: Instagram meldete mehrfach "Inhalt zu ähnlich".
+- Remix: 18, 19, 20 Uhr, steht in state.json unter slots.remix. Feste Zeiten, keine Rotation.
+- HARTE GRENZE: Die Instagram-API veröffentlicht höchstens 4 Trial Reels in 24 Stunden (rollierend), jeder weitere endet mit "You reached maximum number of trial reels that is allowed to be published by Content Publishing API" (belegt 13.12. bis 15.12.2026). Daher slots.max_trials = 4 inklusive Feed-Trial und aller fremden TRIAL_REEL des Tages. Gleiche Uhrzeiten jeden Tag halten jedes 24-h-Fenster bei 4.
+- Fremde TRIAL_REEL (Feed-Trial 12:00, die 20-Uhr-Serie vom 11.12. bis 19.12.) zählen über --others und belegen ihren Slot über --busy.
+- Entscheidung Johannes 15.12.2026: 4 pro Tag, dafür nur die stärksten Varianten.
 
 ## Lanes
-- Höchstens 12 Lanes (slots.max_lanes) gleichzeitig. Jede Lane bekommt pro Tag höchstens einen Slot.
-- Abstand (slots.gap_days = 2): Zuerst kommen Lanes dran, die am Vortag nicht liefen, dann die, die am längsten nicht liefen. Reicht das nicht für 6 Remix-Slots, füllen Lanes vom Vortag auf (Tagesziel geht vor). Mit 12 Lanes läuft jeder Inhalt nur jeden 2. Tag.
+- Höchstens 6 Lanes (slots.max_lanes) gleichzeitig. Jede Lane bekommt pro Tag höchstens einen Slot.
+- Abstand (slots.gap_days = 2): Zuerst kommen Lanes dran, die am Vortag nicht liefen, dann die, die am längsten nicht liefen. Reicht das nicht, füllen Lanes vom Vortag auf.
 - Ein Inhalt läuft nie zweimal am selben Tag. Gesperrt (block) sind Tage, an denen derselbe Inhalt als Feed-Reel, Feed-Trial oder Repost läuft, plus der Tag davor und danach.
 - Die Uhrzeit rotiert täglich (plan.py), damit jede Variante in verschiedenen Slots läuft.
 
@@ -19,8 +20,8 @@ V1 Peak vorne + Original | V3 +10 % Sättigung | V4 unnötiges Ende weg | V5 zwe
 V6 Text-Hook Zahl | V7 Text-Hook Meinung | V8 Text-Hook Fehler | V9 Ergebnis zuerst + "So sah es vorher aus"
 V10 15-s-Cut | V11 Loop-Ende | V12 Zoom erste Sekunde | V13 eingebrannte Untertitel (nur wenn das Original noch keine hat, Job-Feld "subs": true)
 V2 (1 % schneller) entfällt ab 13.11.2026.
-Ab 15.12.2026 nur noch 6 klar unterschiedliche Varianten pro Reel, Reihenfolge: V1, V10, V6, V9, V5, V7 (plan.py add-lane filtert den Rest weg; V3, V4, V8, V11, V12, V13 waren zu nah am Original).
-render.py rendert trotzdem alle, Job-Feld "only": ["V1","V10","V6","V9","V5","V7"] spart Zeit.
+Ab 15.12.2026 nur noch die 4 stärksten Varianten pro Reel, Reihenfolge: V1, V10, V6, V9 (V1 und V10 gewinnen laut variant_wins am häufigsten; plan.py add-lane filtert den Rest weg).
+Job-Feld "only": ["V1","V10","V6","V9"].
 
 ## Eigenständigkeit und Auflösung (uniq.py, ab 15.12.2026)
 - Jede Variante bekommt einen eigenen Bild- und Tonabdruck, reproduzierbar aus einem Seed (run, Reel, Variante): Zoom 8 bis 16 % mit versetztem Ausschnitt und 0,6 bis 1,4 Grad Drehung oder (etwa jede dritte) Rahmen-Layout über unscharfem Hintergrund, Farbe (Kontrast, Helligkeit, Sättigung, Gamma, Farbton), Filmkorn, Tempo 0,95 bis 1,05, Tonhöhe plus/minus 2 bis 4 %, Klang-EQ, Metadaten entfernt.

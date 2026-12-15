@@ -6,6 +6,7 @@ Pro Tag bekommt jede Lane höchstens einen Slot. Damit läuft ein Inhalt nie zwe
 Befehle:
   python3 plan.py day 2026-11-14 [--exclude bad,kann] [--others N]   Posts für den Tag als JSON (ändert nichts)
       --others N = TRIAL_REEL an dem Tag in Metricool, die nicht in posted stehen (z. B. Feed-Trial).
+      --busy HH:MM,... = Uhrzeiten, an denen schon ein fremder TRIAL_REEL liegt (Slot wird nicht vergeben).
       Obergrenze: slots.max_trials pro Tag inkl. Feed-Trial (fehlt der Feed-Trial noch, wird 1 Platz freigehalten).
   python3 plan.py commit 2026-11-14 <content> <V> <metricool_id> <slot> <static.metricool.com-URL aus der Antwort>
   python3 plan.py status                                 Lanes, Restvarianten, freie Lanes
@@ -19,7 +20,7 @@ import datetime as dt, json, re, sys
 STATE = "state.json"
 VORHER = ("V6", "V7", "V8")
 # Ab 15.12.2026: nur noch klar unterschiedliche Varianten, max. 6 pro Reel (Instagram meldete "zu ähnlich")
-QUEUE_ORDER = ["V1", "V10", "V6", "V9", "V5", "V7"]
+QUEUE_ORDER = ["V1", "V10", "V6", "V9"]  # ab 15.12. abends: Instagram-API erlaubt nur 4 Trials in 24 h, daher nur die stärksten
 
 
 def load():
@@ -84,7 +85,7 @@ def comment_for(lane):
     return cs[len(lane.get("trial_days") or []) % len(cs)]
 
 
-def day(date, exclude, others=0):
+def day(date, exclude, others=0, busy=()):
     s = load()
     slots = s["slots"]["remix"]
     d = dt.date.fromisoformat(date)
@@ -102,8 +103,9 @@ def day(date, exclude, others=0):
     active.sort(key=lambda l: (bool(near & set(l.get("trial_days") or [])), max(l.get("trial_days") or [""]), l["lane"]))
     active = active[:max(cap, 0)]
     taken = {p["slot"] for p in posted_today}
-    off = d.toordinal() % len(slots)
-    order = [x for x in slots[off:] + slots[:off] if x not in taken]
+    # Feste Uhrzeiten in fester Reihenfolge (keine Rotation): Instagram zählt 4 Trials rollierend in 24 h,
+    # gleiche Zeiten jeden Tag halten jedes 24-h-Fenster bei höchstens 4.
+    order = [x for x in slots if x not in taken and x not in busy]
     plan = []
     for lane, slot in zip(active, order):
         item = lane["queue"][0]
@@ -193,7 +195,8 @@ if __name__ == "__main__":
     if a[0] == "day":
         ex = a[a.index("--exclude") + 1].split(",") if "--exclude" in a else []
         oth = int(a[a.index("--others") + 1]) if "--others" in a else 0
-        day(a[1], [e for e in ex if e], oth)
+        bz = a[a.index("--busy") + 1].split(",") if "--busy" in a else []
+        day(a[1], [e for e in ex if e], oth, [b for b in bz if b])
     elif a[0] == "commit":
         commit(a[1], a[2], a[3], a[4], a[5] if len(a) > 5 else None, a[6] if len(a) > 6 else None)
     elif a[0] == "status":

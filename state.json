@@ -3,16 +3,13 @@
  "slots": {
   "feed_trial": "12:00 (Aufgabe Feed-Reel als Trial Reel, weitere Quellen 14:00 und 16:00)",
   "remix": [
-   "11:00",
-   "17:00",
    "18:00",
    "19:00",
-   "20:00",
-   "21:00"
+   "20:00"
   ],
-  "max_trials": 7,
-  "max_lanes": 12,
-  "quelle": "Metricool Best Time Instagram, Abruf 13.11.2026: stärkste Stunden 11-12 und 14-21 Uhr. Ab 14.11.2026 8 Trials pro Tag (7 Remix + Feed-Trial), 13 und 22 Uhr entfallen. Ab 16.12.2026 (Entscheidung Johannes 15.12.): 7 Trials pro Tag (6 Remix + Feed-Trial), 15 Uhr entfällt; jede Lane höchstens jeden 2. Tag; jede Variante mit eigenem Bild- und Tonabdruck (uniq.py) in 1920x3412.",
+  "max_trials": 4,
+  "max_lanes": 6,
+  "quelle": "Metricool Best Time Instagram, Abruf 13.11.2026: stärkste Stunden 11-12 und 14-21 Uhr. Ab 14.11.2026 8 Trials pro Tag (7 Remix + Feed-Trial), 13 und 22 Uhr entfallen. Ab 16.12.2026 (Entscheidung Johannes 15.12.): 7 Trials pro Tag (6 Remix + Feed-Trial), 15 Uhr entfällt; jede Lane höchstens jeden 2. Tag; jede Variante mit eigenem Bild- und Tonabdruck (uniq.py) in 1920x3412. Ab 16.12.2026: Instagram-API lehnt ab dem 5. Trial in 24 h ab (Fehler 'maximum number of trial reels', belegt 13.12. bis 15.12.). Daher 4 pro Tag inkl. Feed-Trial, feste Zeiten 12 (Feed-Trial), 18, 19, 20, keine Rotation.",
   "gap_days": 2
  },
  "lanes": [
@@ -285,9 +282,7 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16"
+    "2026-12-14"
    ],
    "comments": [
     "Die 180 € pro Quadratmeter sind der verlegte Preis, Material und Arbeit zusammen.",
@@ -320,16 +315,6 @@
      "v": "V9",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/uniq-2026-12-15u1-49617545628/DgX5gW-zTnp_V9_u1.mp4",
      "uniq": true
-    },
-    {
-     "v": "V5",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/uniq-2026-12-15u2-49617550665/DgX5gW-zTnp_V5_u1.mp4",
-     "uniq": true
-    },
-    {
-     "v": "V7",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/uniq-2026-12-15u3-49617555320/DgX5gW-zTnp_V7_u1.mp4",
-     "uniq": true
     }
    ],
    "block": [
@@ -361,8 +346,8 @@
    ],
    "queue": [
     {
-     "v": "V5",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/uniq-2026-12-15u0-49617541819/DUoBqhcgQUA_V5_u1.mp4",
+     "v": "V10",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/uniq-2026-12-15u2-49617550665/DUoBqhcgQUA_V10_d1216.mp4",
      "uniq": true
     }
    ],
@@ -374,8 +359,7 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15",
-    "2026-12-16"
+    "2026-12-15"
    ]
   },
   {
@@ -403,16 +387,6 @@
     {
      "v": "V10",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/uniq-2026-12-15u1-49617545628/Dgkcz9jub8l_V10_u1.mp4",
-     "uniq": true
-    },
-    {
-     "v": "V5",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/uniq-2026-12-15u2-49617550665/Dgkcz9jub8l_V5_u1.mp4",
-     "uniq": true
-    },
-    {
-     "v": "V7",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/uniq-2026-12-15u3-49617555320/Dgkcz9jub8l_V7_u1.mp4",
      "uniq": true
     }
    ],
@@ -448,16 +422,6 @@
     {
      "v": "V9",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/uniq-2026-12-15u1-49617545628/DgfTelPubx1_V9_u1.mp4",
-     "uniq": true
-    },
-    {
-     "v": "V5",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/uniq-2026-12-15u2-49617550665/DgfTelPubx1_V5_u1.mp4",
-     "uniq": true
-    },
-    {
-     "v": "V7",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/uniq-2026-12-15u3-49617555320/DgfTelPubx1_V7_u1.mp4",
      "uniq": true
     }
    ],
@@ -496,16 +460,6 @@
     {
      "v": "V9",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/uniq-2026-12-15u1-49617545628/Dgh4OtKyLF9_V9_u1.mp4",
-     "uniq": true
-    },
-    {
-     "v": "V5",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/uniq-2026-12-15u2-49617550665/Dgh4OtKyLF9_V5_u1.mp4",
-     "uniq": true
-    },
-    {
-     "v": "V7",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/uniq-2026-12-15u3-49617555320/Dgh4OtKyLF9_V7_u1.mp4",
      "uniq": true
     }
    ],
@@ -2337,15 +2291,6 @@
    "media": "https://static.metricool.com/planner/202612/2740762-file-3183570496081387728.mp4"
   },
   {
-   "date": "2026-12-15",
-   "slot": "21:00",
-   "content": "chevron-parkett",
-   "shortcode": "DV_kd-aEczy",
-   "variant": "V12",
-   "metricool_id": "466645085",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-17765249414267766215.mp4"
-  },
-  {
    "date": "2026-12-16",
    "slot": "18:00",
    "content": "ikea-kueche",
@@ -2363,26 +2308,6 @@
    "variant": "V6",
    "metricool_id": "469980057",
    "media": "https://static.metricool.com/planner/202612/2740762-file-7132261707940961403.mp4",
-   "uniq": true
-  },
-  {
-   "date": "2026-12-16",
-   "slot": "11:00",
-   "content": "schacht-selber-abreissen",
-   "shortcode": "DUoBqhcgQUA",
-   "variant": "V10",
-   "metricool_id": "469979297",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-11577671294161800661.mp4",
-   "uniq": true
-  },
-  {
-   "date": "2026-12-16",
-   "slot": "21:00",
-   "content": "chevron-parkett",
-   "shortcode": "DV_kd-aEczy",
-   "variant": "V5",
-   "metricool_id": "469980204",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-10405804164033596170.mp4",
    "uniq": true
   }
  ],
