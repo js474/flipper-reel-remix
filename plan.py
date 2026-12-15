@@ -18,6 +18,8 @@ import datetime as dt, json, re, sys
 
 STATE = "state.json"
 VORHER = ("V6", "V7", "V8")
+# Ab 15.12.2026: nur noch klar unterschiedliche Varianten, max. 6 pro Reel (Instagram meldete "zu ähnlich")
+QUEUE_ORDER = ["V1", "V10", "V6", "V9", "V5", "V7"]
 
 
 def load():
@@ -44,12 +46,32 @@ def clean_caption(text):
     return "\n".join(out)
 
 
-def caption_for(lane, v):
-    body = lane["caption"]
+def _rotate_tags(body, n):
+    """Hashtag-Zeile pro Post anders: Reihenfolge rotieren, einen Tag weglassen."""
+    out = []
+    for line in body.split("\n"):
+        tags = line.split()
+        if len(tags) >= 4 and all(t.startswith("#") for t in tags):
+            k = n % len(tags)
+            tags = tags[k:] + tags[:k]
+            tags.pop(n % len(tags))
+            line = " ".join(tags)
+        out.append(line)
+    return "\n".join(out)
+
+
+def caption_for(lane, v, n=0):
+    """n = Zahl der bisherigen Trials der Lane. Jeder Trial bekommt eine eigene erste Zeile,
+    einen anderen Caption-Text (caption_alts) und eine andere Hashtag-Zeile."""
+    bodies = [lane["caption"]] + [b for b in (lane.get("caption_alts") or []) if b]
+    body = _rotate_tags(bodies[n % len(bodies)], n)
     hooks = lane.get("hooks") or []
-    first = lane.get("hook_line", "")
+    lines = [x for x in [lane.get("hook_line", "")] + hooks if x]
+    first = lines[n % len(lines)] if lines else ""
     if v in VORHER and VORHER.index(v) < len(hooks):
         first = hooks[VORHER.index(v)]
+        if n % 2:  # Text im Bild steht schon oben, erste Zeile dann die Hook-Frage
+            first = lane.get("hook_line", first)
     text = (first + "\n\n" + body) if first else body
     return clean_caption(text)
 
@@ -69,11 +91,15 @@ def day(date, exclude, others=0):
     posted_today = [p for p in s["posted"] if p["date"] == date]
     used = {p["content"] for p in posted_today}
     cap = s["slots"].get("max_trials", 8) - len(posted_today) - max(others, 1)
+    gap = s["slots"].get("gap_days", 2)
+    near = {(d - dt.timedelta(days=k)).isoformat() for k in range(1, gap)} | \
+           {(d + dt.timedelta(days=k)).isoformat() for k in range(1, gap)}
     active = [l for l in s["lanes"] if l["queue"] and l["content"] not in exclude
               and date not in l.get("block", []) and l["content"] not in used
               and l.get("start", "0000") <= date]
-    # Fairness: Lanes, die am längsten nicht liefen, zuerst
-    active.sort(key=lambda l: (max(l.get("trial_days") or [""]), l["lane"]))
+    # Erst Lanes, die gestern nicht liefen (Abstand gap_days), dann die am längsten nicht liefen.
+    # Reichen die nicht für die Tagesmenge, füllen Lanes vom Vortag auf (weiche Regel, Tagesziel geht vor).
+    active.sort(key=lambda l: (bool(near & set(l.get("trial_days") or [])), max(l.get("trial_days") or [""]), l["lane"]))
     active = active[:max(cap, 0)]
     taken = {p["slot"] for p in posted_today}
     off = d.toordinal() % len(slots)
@@ -82,7 +108,8 @@ def day(date, exclude, others=0):
     for lane, slot in zip(active, order):
         item = lane["queue"][0]
         plan.append({"date": date, "slot": slot, "content": lane["content"], "shortcode": lane["shortcode"],
-                     "variant": item["v"], "media": item["url"], "caption": caption_for(lane, item["v"]),
+                     "variant": item["v"], "media": item["url"],
+                     "caption": caption_for(lane, item["v"], len(lane.get("trial_days") or [])),
                      "first_comment": comment_for(lane),
                      "existing": item.get("existing")})
     plan.sort(key=lambda p: p["slot"])
@@ -122,6 +149,9 @@ def add_lane(path):
     active = [l for l in s["lanes"] if l["queue"]]
     if len(active) >= s["slots"].get("max_lanes", len(s["slots"]["remix"])):
         sys.exit("ABBRUCH: keine freie Lane")
+    new["queue"] = sorted([q for q in new["queue"] if q["v"] in QUEUE_ORDER], key=lambda q: QUEUE_ORDER.index(q["v"]))
+    if not new["queue"]:
+        sys.exit("ABBRUCH: keine erlaubte Variante in der Queue")
     used = {l["lane"] for l in active}
     new["lane"] = min(set(range(1, len(s["lanes"]) + 2)) - used)
     s["lanes"] = [l for l in s["lanes"] if not (l["lane"] == new["lane"] and not l["queue"] and l.get("repost"))]

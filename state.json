@@ -4,16 +4,16 @@
   "feed_trial": "12:00 (Aufgabe Feed-Reel als Trial Reel, weitere Quellen 14:00 und 16:00)",
   "remix": [
    "11:00",
-   "15:00",
    "17:00",
    "18:00",
    "19:00",
    "20:00",
    "21:00"
   ],
-  "max_trials": 8,
-  "max_lanes": 7,
-  "quelle": "Metricool Best Time Instagram, Abruf 13.11.2026: stärkste Stunden 11-12 und 14-21 Uhr. Ab 14.11.2026 8 Trials pro Tag (7 Remix + Feed-Trial), 13 und 22 Uhr entfallen."
+  "max_trials": 7,
+  "max_lanes": 12,
+  "quelle": "Metricool Best Time Instagram, Abruf 13.11.2026: stärkste Stunden 11-12 und 14-21 Uhr. Ab 14.11.2026 8 Trials pro Tag (7 Remix + Feed-Trial), 13 und 22 Uhr entfallen. Ab 16.12.2026 (Entscheidung Johannes 15.12.): 7 Trials pro Tag (6 Remix + Feed-Trial), 15 Uhr entfällt; jede Lane höchstens jeden 2. Tag; jede Variante mit eigenem Bild- und Tonabdruck (uniq.py) in 1920x3412.",
+  "gap_days": 2
  },
  "lanes": [
   {
@@ -312,32 +312,20 @@
    ],
    "queue": [
     {
-     "v": "V9",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-10a-48632158034/DgX5gW-zTnp_V9.mp4"
-    },
-    {
-     "v": "V7",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-10a-48632158034/DgX5gW-zTnp_V7.mp4"
-    },
-    {
      "v": "V10",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-10a-48632158034/DgX5gW-zTnp_V10.mp4"
     },
     {
-     "v": "V8",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-10a-48632158034/DgX5gW-zTnp_V8.mp4"
-    },
-    {
-     "v": "V12",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-10a-48632158034/DgX5gW-zTnp_V12.mp4"
+     "v": "V9",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-10a-48632158034/DgX5gW-zTnp_V9.mp4"
     },
     {
      "v": "V5",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-10a-48632158034/DgX5gW-zTnp_V5.mp4"
     },
     {
-     "v": "V13",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-10a-48632158034/DgX5gW-zTnp_V13.mp4"
+     "v": "V7",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-10a-48632158034/DgX5gW-zTnp_V7.mp4"
     }
    ],
    "block": [],
@@ -366,18 +354,6 @@
     "Unser Fazit auf der Baustelle: Passt, wackelt und hat Luft. Den Abbruch einer Verkleidung übernehmen wir lieber selbst, statt Profi-Stunden zu zahlen."
    ],
    "queue": [
-    {
-     "v": "V4",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-10a-48632158034/DUoBqhcgQUA_V4.mp4"
-    },
-    {
-     "v": "V8",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-10a-48632158034/DUoBqhcgQUA_V8.mp4"
-    },
-    {
-     "v": "V12",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-10a-48632158034/DUoBqhcgQUA_V12.mp4"
-    },
     {
      "v": "V5",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-10a-48632158034/DUoBqhcgQUA_V5.mp4"
@@ -418,32 +394,16 @@
    ],
    "queue": [
     {
-     "v": "V3",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgkcz9jub8l_V3.mp4"
-    },
-    {
-     "v": "V7",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgkcz9jub8l_V7.mp4"
-    },
-    {
      "v": "V10",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgkcz9jub8l_V10.mp4"
     },
     {
-     "v": "V4",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgkcz9jub8l_V4.mp4"
-    },
-    {
-     "v": "V8",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgkcz9jub8l_V8.mp4"
-    },
-    {
-     "v": "V12",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgkcz9jub8l_V12.mp4"
-    },
-    {
      "v": "V5",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgkcz9jub8l_V5.mp4"
+    },
+    {
+     "v": "V7",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgkcz9jub8l_V7.mp4"
     }
    ],
    "start": "2026-12-14",
@@ -471,28 +431,20 @@
    "block": [],
    "queue": [
     {
-     "v": "V9",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/DgfTelPubx1_V9.mp4"
-    },
-    {
-     "v": "V7",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/DgfTelPubx1_V7.mp4"
-    },
-    {
      "v": "V10",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/DgfTelPubx1_V10.mp4"
     },
     {
-     "v": "V8",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/DgfTelPubx1_V8.mp4"
-    },
-    {
-     "v": "V12",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/DgfTelPubx1_V12.mp4"
+     "v": "V9",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/DgfTelPubx1_V9.mp4"
     },
     {
      "v": "V5",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/DgfTelPubx1_V5.mp4"
+    },
+    {
+     "v": "V7",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/DgfTelPubx1_V7.mp4"
     }
    ],
    "start": "2026-12-14",
@@ -523,36 +475,20 @@
    ],
    "queue": [
     {
-     "v": "V3",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgh4OtKyLF9_V3.mp4"
+     "v": "V10",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgh4OtKyLF9_V10.mp4"
     },
     {
      "v": "V9",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgh4OtKyLF9_V9.mp4"
     },
     {
-     "v": "V7",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgh4OtKyLF9_V7.mp4"
-    },
-    {
-     "v": "V10",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgh4OtKyLF9_V10.mp4"
-    },
-    {
-     "v": "V4",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgh4OtKyLF9_V4.mp4"
-    },
-    {
-     "v": "V8",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgh4OtKyLF9_V8.mp4"
-    },
-    {
-     "v": "V12",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgh4OtKyLF9_V12.mp4"
-    },
-    {
      "v": "V5",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgh4OtKyLF9_V5.mp4"
+    },
+    {
+     "v": "V7",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-13a-49155291560/Dgh4OtKyLF9_V7.mp4"
     }
    ],
    "start": "2026-12-14",

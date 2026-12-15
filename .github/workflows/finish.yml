@@ -1,0 +1,31 @@
+name: Varianten eigenstaendig machen
+on:
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "Job-JSON (siehe uniq.py)"
+        required: true
+permissions:
+  contents: write
+jobs:
+  finish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: ffmpeg installieren
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Job schreiben
+        env:
+          JOB: ${{ inputs.job }}
+        run: printf '%s' "$JOB" > job.json && python3 -c "import json;j=json.load(open('job.json'));print(j['run'], len(j['items']), 'Dateien')"
+      - name: Bearbeiten
+        run: python3 uniq.py job.json out
+      - name: Als Release hochladen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          RUN=$(python3 -c "import json;print(json.load(open('job.json'))['run'])")
+          TAG="uniq-${RUN}-${GITHUB_RUN_ID}"
+          gh release create "$TAG" out/*.mp4 out/manifest.json --title "$TAG" --notes "Eigenstaendige Varianten $RUN" --latest=false
+          echo "Release: $TAG"

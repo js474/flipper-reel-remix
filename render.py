@@ -29,7 +29,7 @@ Varianten:
   V13 V1 mit eingebrannten Untertiteln (faster-whisper)
 Ausgabe: out/<id>_V<n>.mp4 und out/manifest.json
 """
-import json, os, subprocess, sys, textwrap, urllib.request
+import uniq, json, os, subprocess, sys, textwrap, urllib.request
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -217,8 +217,13 @@ def main(job_path, out_dir):
                     ok = abs(got["duration"] - expect) <= 0.6 and got["width"] == W and got["height"] == H and got["audio"]
                     if not ok:
                         raise RuntimeError(f"Prüfung fehlgeschlagen: {got}, erwartet {expect:.2f}s")
-                    entry["versions"][v] = {"file": os.path.basename(dst), "duration": got["duration"],
-                                            "size": os.path.getsize(dst)}
+                    # Eigener Bild- und Tonabdruck pro Variante plus 1920x3412 (siehe uniq.py)
+                    raw = dst.replace(".mp4", "_raw.mp4")
+                    os.replace(dst, raw)
+                    info_u = uniq.make(raw, out_dir, f"{rid}_{v}", f"{job.get('run')}_{rid}_{v}")
+                    os.remove(raw)
+                    entry["versions"][v] = {"file": os.path.basename(dst), "duration": info_u["hq"]["duration"],
+                                            "size": info_u["hq"]["size"], "uniq": {k: info_u[k] for k in ("seed", "framed", "speed")}}
                 except Exception as ex:  # eine kaputte Variante stoppt die anderen nicht
                     entry["errors"].append(f"{v}: {str(ex)[:600]}")
             if src.endswith("_src.mp4"):
