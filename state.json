@@ -3,13 +3,12 @@
  "slots": {
   "feed_trial": "12:00 (Aufgabe Feed-Reel als Trial Reel, weitere Quellen 14:00 und 16:00)",
   "remix": [
-   "18:00",
    "19:00",
    "20:00"
   ],
   "max_trials": 4,
   "max_lanes": 6,
-  "quelle": "Metricool Best Time Instagram, Abruf 13.11.2026: stärkste Stunden 11-12 und 14-21 Uhr. Ab 14.11.2026 8 Trials pro Tag (7 Remix + Feed-Trial), 13 und 22 Uhr entfallen. Ab 16.12.2026 (Entscheidung Johannes 15.12.): 7 Trials pro Tag (6 Remix + Feed-Trial), 15 Uhr entfällt; jede Lane höchstens jeden 2. Tag; jede Variante mit eigenem Bild- und Tonabdruck (uniq.py) in 1920x3412. Ab 16.12.2026: Instagram-API lehnt ab dem 5. Trial in 24 h ab (Fehler 'maximum number of trial reels', belegt 13.12. bis 15.12.). Daher 4 pro Tag inkl. Feed-Trial, feste Zeiten 12 (Feed-Trial), 18, 19, 20, keine Rotation.",
+  "quelle": "Metricool Best Time Instagram, Abruf 13.11.2026: stärkste Stunden 11-12 und 14-21 Uhr. Ab 14.11.2026 8 Trials pro Tag (7 Remix + Feed-Trial), 13 und 22 Uhr entfallen. Ab 16.12.2026 (Entscheidung Johannes 15.12.): 7 Trials pro Tag (6 Remix + Feed-Trial), 15 Uhr entfällt; jede Lane höchstens jeden 2. Tag; jede Variante mit eigenem Bild- und Tonabdruck (uniq.py) in 1920x3412. Ab 16.12.2026: Instagram-API lehnt ab dem 5. Trial in 24 h ab (Fehler 'maximum number of trial reels', belegt 13.12. bis 15.12.). Daher 4 pro Tag inkl. Feed-Trial, feste Zeiten 12 (Feed-Trial), 18, 19, 20, keine Rotation. Ab 17.12.: Remix nur 19 und 20 Uhr, weil die Feed-Trial-Aufgabe morgens selbst 1 bis 3 Trials (12, 14, 16 Uhr) anlegt; 20-Uhr-Serie 17. bis 19.12. auf Entwurf (doppelte Inhalte, ohne ersten Kommentar). 1920x3412 am 16.12. 18:00 von Instagram angenommen.",
   "gap_days": 2
  },
  "lanes": [
@@ -453,6 +452,11 @@
    ],
    "queue": [
     {
+     "v": "V6",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/uniq-2026-12-15u1-49617545628/Dgh4OtKyLF9_V6_d1216.mp4",
+     "uniq": true
+    },
+    {
      "v": "V10",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/uniq-2026-12-15u0-49617541819/Dgh4OtKyLF9_V10_u1.mp4",
      "uniq": true
@@ -466,8 +470,7 @@
    "start": "2026-12-14",
    "lane": 3,
    "trial_days": [
-    "2026-12-15",
-    "2026-12-16"
+    "2026-12-15"
    ]
   }
  ],
@@ -2298,16 +2301,6 @@
    "variant": "V3",
    "metricool_id": "469979855",
    "media": "https://static.metricool.com/planner/202612/2740762-file-17721673415070093932.mp4",
-   "uniq": true
-  },
-  {
-   "date": "2026-12-16",
-   "slot": "19:00",
-   "content": "aluleiste-fliese-parkett",
-   "shortcode": "Dgh4OtKyLF9",
-   "variant": "V6",
-   "metricool_id": "469980057",
-   "media": "https://static.metricool.com/planner/202612/2740762-file-7132261707940961403.mp4",
    "uniq": true
   }
  ],

@@ -4,7 +4,7 @@ Wird von der geplanten Aufgabe "Trial-Reels Planung" gelesen (alle 3 Tage, am 1.
 
 ## Raster (Metricool Best Time Instagram, Stand 13.11.2026)
 - 12:00 Feed-Trial (Aufgabe "Feed-Reel als Trial Reel", weitere Quellen 14:00 und 16:00)
-- Remix: 18, 19, 20 Uhr, steht in state.json unter slots.remix. Feste Zeiten, keine Rotation.
+- Remix: 19 und 20 Uhr, steht in state.json unter slots.remix. Feste Zeiten, keine Rotation. Die Feed-Trial-Aufgabe legt erst morgens am selben Tag 1 bis 3 Trials an (12, 14, 16 Uhr), die Planung sieht sie vorher nicht; deshalb bleibt Remix bei höchstens 2 pro Tag. Belegt 16.12.: 12, 14, 18 Uhr veröffentlicht, 19 Uhr abgelehnt (4 im 24-h-Fenster mit 15.12. 20 Uhr).
 - HARTE GRENZE: Die Instagram-API veröffentlicht höchstens 4 Trial Reels in 24 Stunden (rollierend), jeder weitere endet mit "You reached maximum number of trial reels that is allowed to be published by Content Publishing API" (belegt 13.12. bis 15.12.2026). Daher slots.max_trials = 4 inklusive Feed-Trial und aller fremden TRIAL_REEL des Tages. Gleiche Uhrzeiten jeden Tag halten jedes 24-h-Fenster bei 4.
 - Fremde TRIAL_REEL (Feed-Trial 12:00, die 20-Uhr-Serie vom 11.12. bis 19.12.) zählen über --others und belegen ihren Slot über --busy.
 - Entscheidung Johannes 15.12.2026: 4 pro Tag, dafür nur die stärksten Varianten.
