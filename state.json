@@ -3,13 +3,14 @@
  "slots": {
   "feed_trial": "12:00 (Aufgabe Feed-Reel als Trial Reel, weitere Quellen 14:00 und 16:00)",
   "remix": [
-   "19:00",
-   "20:00"
+   "18:02",
+   "21:03"
   ],
   "max_trials": 4,
   "max_lanes": 6,
-  "quelle": "Metricool Best Time Instagram, Abruf 13.11.2026: stärkste Stunden 11-12 und 14-21 Uhr. Ab 14.11.2026 8 Trials pro Tag (7 Remix + Feed-Trial), 13 und 22 Uhr entfallen. Ab 16.12.2026 (Entscheidung Johannes 15.12.): 7 Trials pro Tag (6 Remix + Feed-Trial), 15 Uhr entfällt; jede Lane höchstens jeden 2. Tag; jede Variante mit eigenem Bild- und Tonabdruck (uniq.py) in 1920x3412. Ab 16.12.2026: Instagram-API lehnt ab dem 5. Trial in 24 h ab (Fehler 'maximum number of trial reels', belegt 13.12. bis 15.12.). Daher 4 pro Tag inkl. Feed-Trial, feste Zeiten 12 (Feed-Trial), 18, 19, 20, keine Rotation. Ab 17.12.: Remix nur 19 und 20 Uhr, weil die Feed-Trial-Aufgabe morgens selbst 1 bis 3 Trials (12, 14, 16 Uhr) anlegt; 20-Uhr-Serie 17. bis 19.12. auf Entwurf (doppelte Inhalte, ohne ersten Kommentar). 1920x3412 am 16.12. 18:00 von Instagram angenommen.",
-  "gap_days": 2
+  "quelle": "Metricool Best Time Instagram, Abruf 13.11.2026: stärkste Stunden 11-12 und 14-21 Uhr. Ab 14.11.2026 8 Trials pro Tag (7 Remix + Feed-Trial), 13 und 22 Uhr entfallen. Ab 16.12.2026 (Entscheidung Johannes 15.12.): 7 Trials pro Tag (6 Remix + Feed-Trial), 15 Uhr entfällt; jede Lane höchstens jeden 2. Tag; jede Variante mit eigenem Bild- und Tonabdruck (uniq.py) in 1920x3412. Ab 16.12.2026: Instagram-API lehnt ab dem 5. Trial in 24 h ab (Fehler 'maximum number of trial reels', belegt 13.12. bis 15.12.). Daher 4 pro Tag inkl. Feed-Trial, feste Zeiten 12 (Feed-Trial), 18, 19, 20, keine Rotation. Ab 17.12.: Remix nur 19 und 20 Uhr, weil die Feed-Trial-Aufgabe morgens selbst 1 bis 3 Trials (12, 14, 16 Uhr) anlegt; 20-Uhr-Serie 17. bis 19.12. auf Entwurf (doppelte Inhalte, ohne ersten Kommentar). 1920x3412 am 16.12. 18:00 von Instagram angenommen. Ab 20.12.2026 (Regel Johannes 19.12.): Alle Trial Reels mindestens 3 h 1 min auseinander. Raster 12:00 (Feed-Trial), 15:01, 18:02, 21:03; Remix nimmt 18:02 und 21:03, fremde Trials auf 21:03 verschoben.",
+  "gap_days": 2,
+  "min_gap_minutes": 181
  },
  "lanes": [
   {
@@ -2332,11 +2333,11 @@
   },
   {
    "date": "2026-12-19",
-   "slot": "20:00",
+   "slot": "22:01",
    "content": "aluleiste-fliese-parkett",
    "shortcode": "Dgh4OtKyLF9",
    "variant": "V10",
-   "metricool_id": "471740946",
+   "metricool_id": "476130371",
    "media": "https://static.metricool.com/planner/202612/2740762-file-14282191717671701622.mp4"
   }
  ],

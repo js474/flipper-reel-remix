@@ -105,7 +105,18 @@ def day(date, exclude, others=0, busy=()):
     taken = {p["slot"] for p in posted_today}
     # Feste Uhrzeiten in fester Reihenfolge (keine Rotation): Instagram zählt 4 Trials rollierend in 24 h,
     # gleiche Zeiten jeden Tag halten jedes 24-h-Fenster bei höchstens 4.
-    order = [x for x in slots if x not in taken and x not in busy]
+    # Regel Johannes 19.12.2026: Alle Trial Reels liegen mindestens 3 Stunden 1 Minute auseinander (181 Min),
+    # gemessen gegen fremde Trials (--busy) und eigene Trials des Tages.
+    gap_min = s["slots"].get("min_gap_minutes", 181)
+    def _m(t):
+        h, mi = t.split(":")[:2]
+        return int(h) * 60 + int(mi)
+    fixed = list(busy) + list(taken)
+    order = []
+    for x in slots:
+        if x in taken or any(abs(_m(x) - _m(b)) < gap_min for b in fixed + order):
+            continue
+        order.append(x)
     plan = []
     for lane, slot in zip(active, order):
         item = lane["queue"][0]
