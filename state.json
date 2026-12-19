@@ -295,7 +295,9 @@
    "comments": [
     "Die 180 € pro Quadratmeter sind der verlegte Preis, Material und Arbeit zusammen.",
     "Beim Parkett kalkulieren wir Untergrund und Verlegung immer mit, nicht nur das Material."
-   ]
+   ],
+   "repost": "2026-12-23",
+   "winner": "V1"
   },
   {
    "content": "ki-makler",
@@ -3473,10 +3475,50 @@
    "shares": 0,
    "saves": 0,
    "skip": 80.0
+  },
+  {
+   "content": "chevron-parkett",
+   "variant": "V1",
+   "views": 20733,
+   "shares": 120,
+   "saves": 163,
+   "skip": 44.6
+  },
+  {
+   "content": "chevron-parkett",
+   "variant": "V6",
+   "views": 14,
+   "shares": 0,
+   "saves": 0,
+   "skip": 53.8
+  },
+  {
+   "content": "chevron-parkett",
+   "variant": "V3",
+   "views": 0,
+   "shares": 0,
+   "saves": 0,
+   "skip": 0.0
+  },
+  {
+   "content": "chevron-parkett",
+   "variant": "V9",
+   "views": 8,
+   "shares": 0,
+   "saves": 0,
+   "skip": 75.0
+  },
+  {
+   "content": "chevron-parkett",
+   "variant": "V7",
+   "views": 20,
+   "shares": 0,
+   "saves": 0,
+   "skip": 57.9
   }
  ],
  "variant_wins": {
-  "V1": 9,
+  "V1": 10,
   "V10": 7,
   "V3": 1,
   "V8": 1
