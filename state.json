@@ -74,39 +74,6 @@
    "winner": "V10"
   },
   {
-   "content": "ki-due-diligence",
-   "shortcode": "DWy9SaCoK9O",
-   "title": "Kill diese Zeitfresser⌛",
-   "hook_line": "Wie prüfst du 300 Objekte im Monat?",
-   "caption": "Kill diese Zeitfresser⌛\n\nDer liebe Lennart von @immo.off.market beantwortet mir ein paar interessante Fragen🙏\n\n#fixundflip #immobilienhandel #flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
-   "hooks": [
-    "200 bis 300 Objekte im Monat prüfen, wie?",
-    "KI trägt jedes Exposé per Knopfdruck für dich ein.",
-    "Exposés von Hand einpflegen frisst deine Zeit."
-   ],
-   "queue": [],
-   "block": [],
-   "start": "2026-12-02",
-   "lane": 5,
-   "trial_days": [
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04",
-    "2026-12-05",
-    "2026-12-06",
-    "2026-12-07",
-    "2026-12-08",
-    "2026-12-09",
-    "2026-12-10"
-   ],
-   "comments": [
-    "Bei 200 bis 300 Objekten im Monat trägt uns die KI jedes Exposé per Knopfdruck ein, das spart viel Zeit.",
-    "Exposés von Hand einzupflegen frisst Zeit, deshalb lassen wir das bei 200 bis 300 Objekten im Monat die KI erledigen."
-   ],
-   "repost": "2026-12-18",
-   "winner": "V3"
-  },
-  {
    "content": "schimmel-ursache",
    "shortcode": "De18kacCSsl",
    "title": "Schimmel Ursache: Baumangel oder falsch gelüftet?⚠️",
@@ -201,69 +168,6 @@
    ],
    "repost": "2026-12-27",
    "winner": "V9"
-  },
-  {
-   "content": "schacht-selber-abreissen",
-   "shortcode": "DUoBqhcgQUA",
-   "title": "Das mach ich dann lieber selber🔨",
-   "hook_line": "Was machst du, wenn der Sanitärer 65 € pro Stunde will?",
-   "caption": "Das mach ich dann lieber selber🔨\n\njetzt auf YouTube ❤️\n\n#fixundflip #immobilienhandel #flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
-   "hooks": [
-    "65 € Stundenlohn für eine Wand, die du selbst einreißt.",
-    "Wand selbst einreißen statt 65 € Stundenlohn zahlen?",
-    "Lass keinen Installateur für 65 € die Stunde Wände einreißen."
-   ],
-   "comments": [
-    "Der Sanitärinstallateur nimmt 65 € Stundenlohn. Für das Einreißen einer Schachtverkleidung rechnet sich das für uns nicht, deshalb machen wir es selbst.",
-    "Eigentlich waren wir mit dem Sanitär schon fertig, dann musste die Wand doch weg. Mit dem Vorschlaghammer ging es direkt, ohne bis morgen zu warten.",
-    "Unser Fazit auf der Baustelle: Passt, wackelt und hat Luft. Den Abbruch einer Verkleidung übernehmen wir lieber selbst, statt Profi-Stunden zu zahlen."
-   ],
-   "queue": [],
-   "block": [],
-   "start": "2026-12-11",
-   "lane": 5,
-   "trial_days": [
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-18"
-   ],
-   "repost": "2026-12-25",
-   "winner": "V1"
-  },
-  {
-   "content": "besichtigung-tools",
-   "shortcode": "Dgkcz9jub8l",
-   "title": "Besichtigungen das hab ich dabei🛠️",
-   "hook_line": "Welche Tools brauchst du bei einer Besichtigung?",
-   "caption": "Besichtigungen das hab ich dabei🛠️\n\nWas hast du dabei?\n\n#fixundflip #immobilienhandel #flipperimmo #renovierung #baustelle #kaufenrenovierenverkaufen #vorhernachher #ankauf\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
-   "hooks": [
-    "Nur 2 Dinge brauchst du bei jeder Besichtigung.",
-    "Für die Besichtigung brauchst du gar nicht viel.",
-    "Nie ohne Bluetooth-Lasermesser zur Besichtigung gehen."
-   ],
-   "comments": [
-    "Fürs Messen bei der Besichtigung nutzen wir ein Lasermessgerät mit Bluetooth, das überträgt die Maße direkt in die App.",
-    "Mehr als ein Smartphone brauchen wir bei der Besichtigung nicht, dazu kommt das Lasermessgerät mit Bluetooth.",
-    "Zum Smartphone gehören Apps, die einen Raum per 3D-Scan erfassen. Davon gibt es mittlerweile zig."
-   ],
-   "block": [
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18"
-   ],
-   "queue": [],
-   "start": "2026-12-14",
-   "lane": 1,
-   "trial_days": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-19"
-   ],
-   "repost": "2026-12-24",
-   "winner": "V10"
   },
   {
    "content": "ikea-kueche",
@@ -455,6 +359,84 @@
    "lane": 4,
    "trial_days": [
     "2026-12-26"
+   ]
+  },
+  {
+   "content": "altbau-regensburg",
+   "shortcode": "Dgp-qcVxmR5",
+   "title": "Altbau in der Regensburger Altstadt: Was machen wir daraus? 🏛️🔨",
+   "hook_line": "Regensburger Altbau an der Donau: Was machen wir daraus?",
+   "caption": "Altbau in der Regensburger Altstadt: Was machen wir daraus? 🏛️🔨\n\nTop-Lage direkt an der Donau und die ganze Wohnung wird einmal auf links gedreht.\n\n🔧 Neue Leitungen und neue Heizkörper\n💡 Decke abgehängt, indirektes Licht\n🪵 Fischgrät-Vinyl, Berliner Leisten und Stuck für echtes Altbau-Flair\n🛁 Im Bad kommt sogar eine Wand raus\n\n👇 Kommentiere \"Tools\" und ich schicke dir alle meine kostenlosen Tools🫶\n\n#fixundflip #immobilienhandel #flipperimmo #kaufenrenovierenverkaufen #regensburg #altbau #renovierung #baustelle\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
+   "caption_alts": [
+    "Top-Lage direkt an der Donau: Diese Altbauwohnung in der Regensburger Altstadt drehen wir einmal komplett auf links. 🏛️🔨\n\n🔧 Neue Leitungen und neue Heizkörper\n💡 Decke abgehängt, indirektes Licht\n🪵 Fischgrät-Vinyl, Berliner Leisten und Stuck für echtes Altbau-Flair\n🛁 Im Bad kommt sogar eine Wand raus\n\n👇 Kommentiere \"Tools\" und ich schicke dir alle meine kostenlosen Tools🫶\n\n#fixundflip #immobilienhandel #flipperimmo #kaufenrenovierenverkaufen #regensburg #altbau #renovierung #baustelle\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
+    "Im Bad kommt sogar eine Wand raus. 🛁 Das ist nur ein Teil dessen, was wir mit diesem Altbau in der Regensburger Altstadt direkt an der Donau vorhaben. 🏛️🔨\n\n🔧 Neue Leitungen und neue Heizkörper\n💡 Decke abgehängt, indirektes Licht\n🪵 Fischgrät-Vinyl, Berliner Leisten und Stuck für echtes Altbau-Flair\n\n👇 Kommentiere \"Tools\" und ich schicke dir alle meine kostenlosen Tools🫶\n\n#fixundflip #immobilienhandel #flipperimmo #kaufenrenovierenverkaufen #regensburg #altbau #renovierung #baustelle\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo"
+   ],
+   "hooks": [
+    "Altbau an der Donau: Wohnung wird komplett neu.",
+    "Altbau an der Donau: Würdest du hier kaufen?",
+    "Altbau kaufen? Plane Leitungen und Heizkörper neu ein."
+   ],
+   "comments": [
+    "Die Wohnung liegt in der Regensburger Altstadt direkt an der Donau. Wir drehen sie einmal komplett auf links und erneuern Leitungen und Heizkörper.",
+    "Im Altbau setzen wir auf Fischgrät-Vinyl, Berliner Leisten und Stuck. Die Decke hängen wir ab und setzen indirektes Licht.",
+    "Im Bad kommt eine Wand raus. Dazu kommen neue Leitungen und neue Heizkörper in der ganzen Wohnung."
+   ],
+   "queue": [
+    {
+     "v": "V10",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-25a-51838811923/Dgp-qcVxmR5_V10.mp4"
+    },
+    {
+     "v": "V6",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-25a-51838811923/Dgp-qcVxmR5_V6.mp4"
+    }
+   ],
+   "block": [],
+   "start": "2026-12-26",
+   "lane": 1,
+   "trial_days": [
+    "2026-12-28"
+   ]
+  },
+  {
+   "content": "vinylboden-31",
+   "shortcode": "Dg78gNOonbM",
+   "title": "Was kostet ein richtig guter Vinylboden? 💶",
+   "hook_line": "Wie viel darf ein guter Vinylboden kosten?",
+   "caption": "Was kostet ein richtig guter Vinylboden? 💶\n\nWir haben uns für einen schwimmend verlegten Vinyl entschieden. Extrem schwer, extrem stabil, gute Nutzschicht und die Trittschalldämmung ist schon drauf. Liegt bombenfest.\n\nPreis: 31 Euro netto. Mit Fußleisten, weißen Wänden, weißen Steckdosen und Fenstern innen weiß wird das eine runde Sache ✅\n\n👇 Kommentiere \"Tools\" und ich schicke dir alle meine kostenlosen Tools🫶\n\n#fixundflip #immobilienhandel #flipperimmo #kaufenrenovierenverkaufen #vinylboden #boden #sanierung\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
+   "caption_alts": [
+    "Schwimmend verlegt und trotzdem bombenfest: Unser Vinyl kostet 31 Euro netto. 💶\n\nExtrem schwer, extrem stabil, gute Nutzschicht und die Trittschalldämmung ist schon drauf.\n\nMit Fußleisten, weißen Wänden, weißen Steckdosen und Fenstern innen weiß wird das eine runde Sache ✅\n\n👇 Kommentiere \"Tools\" und ich schicke dir alle meine kostenlosen Tools🫶\n\n#fixundflip #immobilienhandel #flipperimmo #kaufenrenovierenverkaufen #vinylboden #boden #sanierung\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo",
+    "31 Euro netto: So viel kostet uns der Vinylboden in dieser Wohnung. 💶\n\nWir haben uns für einen schwimmend verlegten Vinyl entschieden. Er ist extrem schwer und stabil, hat eine gute Nutzschicht und die Trittschalldämmung ist schon drauf. Liegt bombenfest.\n\nMit Fußleisten, weißen Wänden, weißen Steckdosen und Fenstern innen weiß wird das eine runde Sache ✅\n\n👇 Kommentiere \"Tools\" und ich schicke dir alle meine kostenlosen Tools🫶\n\n#fixundflip #immobilienhandel #flipperimmo #kaufenrenovierenverkaufen #vinylboden #boden #sanierung\n\n🏚 🔜 🏠 Kaufen. Renovieren. Verkaufen.\n\n✅ Folge mir für tägliche Einblicke in meine Unternehmen, Fuck-ups, Baustellen und vieles mehr @flipper.immo"
+   ],
+   "hooks": [
+    "Guter Vinylboden kostet uns 31 Euro netto.",
+    "Schwimmend verlegt und trotzdem bombenfest?",
+    "Vinyl kaufen? Achte auf Nutzschicht und Trittschalldämmung."
+   ],
+   "comments": [
+    "Wir haben im Video versucht, den Vinyl zu beschädigen. Passiert ist nichts, die Nutzschicht hält das aus.",
+    "Zum Boden gehören bei uns Fußleisten, weiße Wände, weiße Steckdosen und innen weiße Fenster. So wird die Wohnung eine runde Sache.",
+    "Der Vinyl liegt schwimmend und die Trittschalldämmung ist schon aufgebracht. Der Preis liegt bei 31 Euro netto."
+   ],
+   "queue": [
+    {
+     "v": "V10",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-25a-51838811923/Dg78gNOonbM_V10.mp4"
+    },
+    {
+     "v": "V6",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-25a-51838811923/Dg78gNOonbM_V6.mp4"
+    },
+    {
+     "v": "V9",
+     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-25a-51838811923/Dg78gNOonbM_V9.mp4"
+    }
+   ],
+   "block": [],
+   "start": "2026-12-26",
+   "lane": 5,
+   "trial_days": [
+    "2026-12-28"
    ]
   }
  ],
@@ -2439,6 +2421,24 @@
    "variant": "V10",
    "metricool_id": "485939063",
    "media": "https://static.metricool.com/planner/202612/2740762-file-46418245314616293.mp4"
+  },
+  {
+   "date": "2026-12-28",
+   "slot": "15:01",
+   "content": "altbau-regensburg",
+   "shortcode": "Dgp-qcVxmR5",
+   "variant": "V1",
+   "metricool_id": "485968207",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-14929339426115607027.mp4"
+  },
+  {
+   "date": "2026-12-28",
+   "slot": "18:02",
+   "content": "vinylboden-31",
+   "shortcode": "Dg78gNOonbM",
+   "variant": "V1",
+   "metricool_id": "485968300",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-7447936551525524137.mp4"
   }
  ],
  "results": [
@@ -4011,6 +4011,16 @@
    "shortcode": "DhIgJmoKnAr",
    "title": "Würdest du eine komplett vollgestellte Messie-Wohnung kaufen?",
    "run": "2026-12-22a"
+  },
+  {
+   "shortcode": "Dgp-qcVxmR5",
+   "title": "Altbau in der Regensburger Altstadt: Was machen wir daraus?",
+   "run": "2026-12-25a"
+  },
+  {
+   "shortcode": "Dg78gNOonbM",
+   "title": "Was kostet ein richtig guter Vinylboden?",
+   "run": "2026-12-25a"
   }
  ],
  "skipped": [
@@ -4343,6 +4353,41 @@
    "shortcode": "DgnWqLqJ3_I",
    "grund": "Thema duschglas-streben, 60 Tage",
    "run": "2026-12-19"
+  },
+  {
+   "shortcode": "DgAuuMSJVlR",
+   "grund": "Musik-Reel",
+   "run": "2026-12-25"
+  },
+  {
+   "shortcode": "DhQH7iPTUvS",
+   "grund": "Trial-Post, Thema Handwerker finden läuft",
+   "run": "2026-12-25"
+  },
+  {
+   "shortcode": "DhSzSBFB8di",
+   "grund": "Thema chevron-parkett läuft in Lane",
+   "run": "2026-12-25"
+  },
+  {
+   "shortcode": "DgSbFHssqXC",
+   "grund": "Thema tuer-1500, 60 Tage",
+   "run": "2026-12-25"
+  },
+  {
+   "shortcode": "DgHzmrMtHBM",
+   "grund": "Thema renovierungskosten, Trial",
+   "run": "2026-12-25"
+  },
+  {
+   "shortcode": "DdrfIragsVE",
+   "grund": "kein Feed-Reel, nur Trial",
+   "run": "2026-12-25"
+  },
+  {
+   "shortcode": "DhF7aIJhIdL",
+   "grund": "Thema ki-due-diligence läuft in Lane",
+   "run": "2026-12-25"
   }
  ],
  "cooldown_days": 60,
