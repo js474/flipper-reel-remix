@@ -4,7 +4,7 @@ Wird von der geplanten Aufgabe "Trial-Reels Planung" gelesen (alle 3 Tage, am 1.
 
 ## Raster (Metricool Best Time Instagram, Stand 13.11.2026)
 - 12:00 Feed-Trial (Aufgabe "Feed-Reel als Trial Reel", weitere Quellen 14:00 und 16:00)
-- Remix: 18:02 und 21:03, steht in state.json unter slots.remix.
+- Remix: 15:01, 18:02 und 21:03, steht in state.json unter slots.remix (15:01 ab 25.12.2026 freigegeben).
 - REGEL (Johannes 19.12.2026): Zwischen zwei Trial Reels liegen immer mindestens 3 Stunden und 1 Minute (slots.min_gap_minutes = 181), egal aus welcher Quelle. Raster: 12:00 Feed-Trial, 15:01, 18:02, 21:03. plan.py vergibt keinen Slot, der näher als 181 Minuten an einem fremden Trial (--busy) oder einem eigenen Trial des Tages liegt. Fremde Trials auf anderen Uhrzeiten werden auf den nächsten Rasterplatz verschoben (nur Uhrzeit, Inhalt bleibt).
 - Alt: Feste Zeiten, keine Rotation. Die Feed-Trial-Aufgabe legt erst morgens am selben Tag 1 bis 3 Trials an (12, 14, 16 Uhr), die Planung sieht sie vorher nicht; deshalb bleibt Remix bei höchstens 2 pro Tag. Belegt 16.12.: 12, 14, 18 Uhr veröffentlicht, 19 Uhr abgelehnt (4 im 24-h-Fenster mit 15.12. 20 Uhr).
 - HARTE GRENZE: Die Instagram-API veröffentlicht höchstens 4 Trial Reels in 24 Stunden (rollierend), jeder weitere endet mit "You reached maximum number of trial reels that is allowed to be published by Content Publishing API" (belegt 13.12. bis 15.12.2026). Daher slots.max_trials = 4 inklusive Feed-Trial und aller fremden TRIAL_REEL des Tages. Gleiche Uhrzeiten jeden Tag halten jedes 24-h-Fenster bei 4.

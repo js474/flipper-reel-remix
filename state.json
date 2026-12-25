@@ -3,6 +3,7 @@
  "slots": {
   "feed_trial": "12:00 (Aufgabe Feed-Reel als Trial Reel, weitere Quellen 14:00 und 16:00)",
   "remix": [
+   "15:01",
    "18:02",
    "21:03"
   ],
@@ -408,10 +409,6 @@
    ],
    "queue": [
     {
-     "v": "V1",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-22a-51152720593/DhLEogKh5zt_V1.mp4"
-    },
-    {
      "v": "V10",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-22a-51152720593/DhLEogKh5zt_V10.mp4"
     },
@@ -422,7 +419,10 @@
    ],
    "block": [],
    "start": "2026-12-23",
-   "lane": 3
+   "lane": 3,
+   "trial_days": [
+    "2026-12-25"
+   ]
   },
   {
    "content": "messie-92qm",
@@ -2399,6 +2399,15 @@
    "variant": "V10",
    "metricool_id": "481136634",
    "media": "https://static.metricool.com/planner/202612/2740762-file-17821914201724713457.mp4"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "15:01",
+   "content": "fenster-8000",
+   "shortcode": "DhLEogKh5zt",
+   "variant": "V1",
+   "metricool_id": "485375317",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-10954474384426355910.mp4"
   }
  ],
  "results": [
