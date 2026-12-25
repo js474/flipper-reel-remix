@@ -198,7 +198,9 @@
     "2026-12-13",
     "2026-12-17",
     "2026-12-20"
-   ]
+   ],
+   "repost": "2026-12-27",
+   "winner": "V9"
   },
   {
    "content": "schacht-selber-abreissen",
@@ -288,7 +290,9 @@
     "2026-12-16",
     "2026-12-18",
     "2026-12-21"
-   ]
+   ],
+   "repost": "2026-12-28",
+   "winner": "V3"
   },
   {
    "content": "aluleiste-fliese-parkett",
@@ -316,7 +320,9 @@
     "2026-12-17",
     "2026-12-19",
     "2026-12-22"
-   ]
+   ],
+   "repost": "2026-12-29",
+   "winner": "V10"
   },
   {
    "content": "elektrik-zweiadrig",
@@ -3651,13 +3657,102 @@
    "shares": 0,
    "saves": 0,
    "skip": 43.0
+  },
+  {
+   "content": "ki-makler",
+   "variant": "V1",
+   "views": 1267,
+   "shares": 3,
+   "saves": 1,
+   "skip": 66.4
+  },
+  {
+   "content": "ki-makler",
+   "variant": "V6",
+   "views": 4,
+   "shares": 0,
+   "saves": 0,
+   "skip": 75.0
+  },
+  {
+   "content": "ki-makler",
+   "variant": "V3",
+   "views": 2,
+   "shares": 0,
+   "saves": 0,
+   "skip": 0.0
+  },
+  {
+   "content": "ki-makler",
+   "variant": "V10",
+   "views": 336,
+   "shares": 0,
+   "saves": 0,
+   "skip": 72.5
+  },
+  {
+   "content": "ki-makler",
+   "variant": "V9",
+   "views": 1858,
+   "shares": 5,
+   "saves": 2,
+   "skip": 61.4
+  },
+  {
+   "content": "ikea-kueche",
+   "variant": "V1",
+   "views": 4,
+   "shares": 0,
+   "saves": 0,
+   "skip": 75.0
+  },
+  {
+   "content": "ikea-kueche",
+   "variant": "V3",
+   "views": 1854,
+   "shares": 5,
+   "saves": 6,
+   "skip": 48.5
+  },
+  {
+   "content": "ikea-kueche",
+   "variant": "V10",
+   "views": 1831,
+   "shares": 0,
+   "saves": 3,
+   "skip": 53.2
+  },
+  {
+   "content": "ikea-kueche",
+   "variant": "V9",
+   "views": 167,
+   "shares": 0,
+   "saves": 0,
+   "skip": 80.0
+  },
+  {
+   "content": "aluleiste-fliese-parkett",
+   "variant": "V1",
+   "views": 5,
+   "shares": 0,
+   "saves": 0,
+   "skip": 0.0
+  },
+  {
+   "content": "aluleiste-fliese-parkett",
+   "variant": "V10",
+   "views": 2858,
+   "shares": 0,
+   "saves": 2,
+   "skip": 41.2
   }
  ],
  "variant_wins": {
   "V1": 11,
-  "V10": 8,
-  "V3": 1,
-  "V8": 1
+  "V10": 9,
+  "V3": 2,
+  "V8": 1,
+  "V9": 1
  },
  "processed": [
   {
