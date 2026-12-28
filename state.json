@@ -273,18 +273,14 @@
     "Unsere Faustformel für Wand und Decke: Wohnfläche mal 3,75. Für glatten Untergrund, gespachtelt und zweimal gestrichen, rechnen wir mit ungefähr 35 € pro Quadratmeter.",
     "Fischgrät-Vinyl kostet uns verlegt knapp 60 € pro Quadratmeter, Zarge und Tür neu rund 550 € mit Einbau."
    ],
-   "queue": [
-    {
-     "v": "V6",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-22a-51152720593/DhLEogKh5zt_V6.mp4"
-    }
-   ],
+   "queue": [],
    "block": [],
    "start": "2026-12-23",
    "lane": 3,
    "trial_days": [
     "2026-12-25",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-30"
    ]
   },
   {
@@ -309,10 +305,6 @@
    ],
    "queue": [
     {
-     "v": "V10",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-22a-51152720593/DhIgJmoKnAr_V10.mp4"
-    },
-    {
      "v": "V9",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-22a-51152720593/DhIgJmoKnAr_V9.mp4"
     }
@@ -321,7 +313,8 @@
    "start": "2026-12-23",
    "lane": 4,
    "trial_days": [
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-30"
    ]
   },
   {
@@ -2457,6 +2450,24 @@
    "variant": "V6",
    "metricool_id": "490713454",
    "media": "https://static.metricool.com/planner/202612/2740762-file-5243385136264644067.mp4"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "15:01",
+   "content": "messie-92qm",
+   "shortcode": "DhIgJmoKnAr",
+   "variant": "V10",
+   "metricool_id": "490714835",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-12715997936040438224.mp4"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "18:02",
+   "content": "fenster-8000",
+   "shortcode": "DhLEogKh5zt",
+   "variant": "V6",
+   "metricool_id": "490715112",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-2913063507642715339.mp4"
   }
  ],
  "results": [
