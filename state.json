@@ -339,10 +339,6 @@
    ],
    "queue": [
     {
-     "v": "V10",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-25a-51838811923/Dgp-qcVxmR5_V10.mp4"
-    },
-    {
      "v": "V6",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-25a-51838811923/Dgp-qcVxmR5_V6.mp4"
     }
@@ -351,7 +347,8 @@
    "start": "2026-12-26",
    "lane": 1,
    "trial_days": [
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-31"
    ]
   },
   {
@@ -376,10 +373,6 @@
    ],
    "queue": [
     {
-     "v": "V10",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-25a-51838811923/Dg78gNOonbM_V10.mp4"
-    },
-    {
      "v": "V6",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-25a-51838811923/Dg78gNOonbM_V6.mp4"
     },
@@ -392,7 +385,8 @@
    "start": "2026-12-26",
    "lane": 5,
    "trial_days": [
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-31"
    ]
   },
   {
@@ -2468,6 +2462,24 @@
    "variant": "V6",
    "metricool_id": "490715112",
    "media": "https://static.metricool.com/planner/202612/2740762-file-2913063507642715339.mp4"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "15:01",
+   "content": "altbau-regensburg",
+   "shortcode": "Dgp-qcVxmR5",
+   "variant": "V10",
+   "metricool_id": "490715541",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-3599440482407983482.mp4"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "18:02",
+   "content": "vinylboden-31",
+   "shortcode": "Dg78gNOonbM",
+   "variant": "V10",
+   "metricool_id": "490715599",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-16806196530930643286.mp4"
   }
  ],
  "results": [
