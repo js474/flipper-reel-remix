@@ -306,10 +306,6 @@
    ],
    "queue": [
     {
-     "v": "V6",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-25a-51838811923/Dg78gNOonbM_V6.mp4"
-    },
-    {
      "v": "V9",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-25a-51838811923/Dg78gNOonbM_V9.mp4"
     }
@@ -319,7 +315,8 @@
    "lane": 5,
    "trial_days": [
     "2026-12-28",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-03"
    ]
   },
   {
@@ -377,10 +374,6 @@
    ],
    "queue": [
     {
-     "v": "V10",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-31a-53027924737/DbYgR_Cj1mX_V10.mp4"
-    },
-    {
      "v": "V6",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-31a-53027924737/DbYgR_Cj1mX_V6.mp4"
     },
@@ -393,7 +386,8 @@
    "start": "2027-01-01",
    "lane": 2,
    "trial_days": [
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-03"
    ]
   },
   {
@@ -417,10 +411,6 @@
    ],
    "queue": [
     {
-     "v": "V10",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-31a-53027924737/Dg0OLwghBGR_V10.mp4"
-    },
-    {
      "v": "V6",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-31a-53027924737/Dg0OLwghBGR_V6.mp4"
     },
@@ -433,7 +423,8 @@
    "start": "2027-01-01",
    "lane": 3,
    "trial_days": [
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-03"
    ]
   }
  ],
@@ -2535,6 +2526,33 @@
    "variant": "V6",
    "metricool_id": "496774125",
    "media": "https://static.metricool.com/planner/202612/2740762-file-17567467544476551856.mp4"
+  },
+  {
+   "date": "2027-01-03",
+   "slot": "15:01",
+   "content": "vinylboden-31",
+   "shortcode": "Dg78gNOonbM",
+   "variant": "V6",
+   "metricool_id": "496774618",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-10868791290612956383.mp4"
+  },
+  {
+   "date": "2027-01-03",
+   "slot": "18:02",
+   "content": "vorstellung-realitaet",
+   "shortcode": "DbYgR_Cj1mX",
+   "variant": "V10",
+   "metricool_id": "496774683",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-3786859078609568711.mp4"
+  },
+  {
+   "date": "2027-01-03",
+   "slot": "21:03",
+   "content": "reihenhaus-einfamilienhaus",
+   "shortcode": "Dg0OLwghBGR",
+   "variant": "V10",
+   "metricool_id": "496774744",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-2925869198407727485.mp4"
   }
  ],
  "results": [
