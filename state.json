@@ -244,18 +244,14 @@
     "Zur optischen Trennung von Wohn- und Essbereich haben wir eine Schiebetür eingebaut. Dazu kommen neues Eichenparkett und zwei Balkone.",
     "Vorher war die Küche winzig und komplett zugestellt. Nachher steht dort ein großer Wohn-Essbereich auf 92 m²."
    ],
-   "queue": [
-    {
-     "v": "V9",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-22a-51152720593/DhIgJmoKnAr_V9.mp4"
-    }
-   ],
+   "queue": [],
    "block": [],
    "start": "2026-12-23",
    "lane": 4,
    "trial_days": [
     "2026-12-26",
-    "2026-12-30"
+    "2026-12-30",
+    "2027-01-02"
    ]
   },
   {
@@ -278,18 +274,14 @@
     "Im Altbau setzen wir auf Fischgrät-Vinyl, Berliner Leisten und Stuck. Die Decke hängen wir ab und setzen indirektes Licht.",
     "Im Bad kommt eine Wand raus. Dazu kommen neue Leitungen und neue Heizkörper in der ganzen Wohnung."
    ],
-   "queue": [
-    {
-     "v": "V6",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-25a-51838811923/Dgp-qcVxmR5_V6.mp4"
-    }
-   ],
+   "queue": [],
    "block": [],
    "start": "2026-12-26",
    "lane": 1,
    "trial_days": [
     "2026-12-28",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-02"
    ]
   },
   {
@@ -352,10 +344,6 @@
    ],
    "queue": [
     {
-     "v": "V10",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-28a-52371762085/DhTIg38z0MW_V10.mp4"
-    },
-    {
      "v": "V6",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-28a-52371762085/DhTIg38z0MW_V6.mp4"
     }
@@ -364,7 +352,8 @@
    "start": "2026-12-29",
    "lane": 6,
    "trial_days": [
-    "2026-12-29"
+    "2026-12-29",
+    "2027-01-02"
    ]
   },
   {
@@ -388,10 +377,6 @@
    ],
    "queue": [
     {
-     "v": "V1",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-31a-53027924737/DbYgR_Cj1mX_V1.mp4"
-    },
-    {
      "v": "V10",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-31a-53027924737/DbYgR_Cj1mX_V10.mp4"
     },
@@ -406,7 +391,10 @@
    ],
    "block": [],
    "start": "2027-01-01",
-   "lane": 2
+   "lane": 2,
+   "trial_days": [
+    "2027-01-01"
+   ]
   },
   {
    "content": "reihenhaus-einfamilienhaus",
@@ -429,10 +417,6 @@
    ],
    "queue": [
     {
-     "v": "V1",
-     "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-31a-53027924737/Dg0OLwghBGR_V1.mp4"
-    },
-    {
      "v": "V10",
      "url": "https://github.com/js474/flipper-reel-remix/releases/download/remix-2026-12-31a-53027924737/Dg0OLwghBGR_V10.mp4"
     },
@@ -447,7 +431,10 @@
    ],
    "block": [],
    "start": "2027-01-01",
-   "lane": 3
+   "lane": 3,
+   "trial_days": [
+    "2027-01-01"
+   ]
   }
  ],
  "posted": [
@@ -2503,6 +2490,51 @@
    "variant": "V10",
    "metricool_id": "490715599",
    "media": "https://static.metricool.com/planner/202612/2740762-file-16806196530930643286.mp4"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "15:01",
+   "content": "vorstellung-realitaet",
+   "shortcode": "DbYgR_Cj1mX",
+   "variant": "V1",
+   "metricool_id": "496772961",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-12348087010858578749.mp4"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "18:02",
+   "content": "reihenhaus-einfamilienhaus",
+   "shortcode": "Dg0OLwghBGR",
+   "variant": "V1",
+   "metricool_id": "496773079",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-14155368460201943510.mp4"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "15:01",
+   "content": "handwerker-handelsregister",
+   "shortcode": "DhTIg38z0MW",
+   "variant": "V10",
+   "metricool_id": "496773654",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-17489483715262346917.mp4"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "18:02",
+   "content": "messie-92qm",
+   "shortcode": "DhIgJmoKnAr",
+   "variant": "V9",
+   "metricool_id": "496773977",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-14997535900991807089.mp4"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "21:03",
+   "content": "altbau-regensburg",
+   "shortcode": "Dgp-qcVxmR5",
+   "variant": "V6",
+   "metricool_id": "496774125",
+   "media": "https://static.metricool.com/planner/202612/2740762-file-17567467544476551856.mp4"
   }
  ],
  "results": [
