@@ -4,12 +4,12 @@ Wird von der geplanten Aufgabe "Trial-Reels Planung" gelesen (alle 3 Tage, am 1.
 
 ## Raster (Metricool Best Time Instagram, Stand 13.11.2026)
 - 12:00 Feed-Trial (Aufgabe "Feed-Reel als Trial Reel", weitere Quellen 14:00 und 16:00)
-- Remix: 15:01, 18:02 und 21:03, steht in state.json unter slots.remix (15:01 ab 25.12.2026 freigegeben).
+- Remix: ab 01.01.2027 nur 18:02 (1 pro Tag), steht in state.json unter slots.remix (15:01 ab 25.12.2026 freigegeben).
 - REGEL (Johannes 19.12.2026): Zwischen zwei Trial Reels liegen immer mindestens 3 Stunden und 1 Minute (slots.min_gap_minutes = 181), egal aus welcher Quelle. Raster: 12:00 Feed-Trial, 15:01, 18:02, 21:03. plan.py vergibt keinen Slot, der näher als 181 Minuten an einem fremden Trial (--busy) oder einem eigenen Trial des Tages liegt. Fremde Trials auf anderen Uhrzeiten werden auf den nächsten Rasterplatz verschoben (nur Uhrzeit, Inhalt bleibt).
 - Alt: Feste Zeiten, keine Rotation. Die Feed-Trial-Aufgabe legt erst morgens am selben Tag 1 bis 3 Trials an (12, 14, 16 Uhr), die Planung sieht sie vorher nicht; deshalb bleibt Remix bei höchstens 2 pro Tag. Belegt 16.12.: 12, 14, 18 Uhr veröffentlicht, 19 Uhr abgelehnt (4 im 24-h-Fenster mit 15.12. 20 Uhr).
-- HARTE GRENZE: Die Instagram-API veröffentlicht höchstens 4 Trial Reels in 24 Stunden (rollierend), jeder weitere endet mit "You reached maximum number of trial reels that is allowed to be published by Content Publishing API" (belegt 13.12. bis 15.12.2026). Daher slots.max_trials = 4 inklusive Feed-Trial und aller fremden TRIAL_REEL des Tages. Gleiche Uhrzeiten jeden Tag halten jedes 24-h-Fenster bei 4.
+- HARTE GRENZE: Die Instagram-API veröffentlicht höchstens 4 Trial Reels in 24 Stunden (rollierend), jeder weitere endet mit "You reached maximum number of trial reels that is allowed to be published by Content Publishing API" (belegt 13.12. bis 15.12.2026). Seit 29.12.2026 wurden aber schon der 3. Trial in 24 h abgelehnt. Daher ab 01.01.2027 slots.max_trials = 2 inklusive Feed-Trial und aller fremden TRIAL_REEL des Tages. Gleiche Uhrzeiten jeden Tag halten jedes 24-h-Fenster bei 4.
 - Fremde TRIAL_REEL (Feed-Trial 12:00, die 20-Uhr-Serie vom 11.12. bis 19.12.) zählen über --others und belegen ihren Slot über --busy.
-- Entscheidung Johannes 15.12.2026: 4 pro Tag, dafür nur die stärksten Varianten.
+- Entscheidung Johannes 01.01.2027: 2 sehr gute Trials pro Tag (Feed-Trial 12:00 plus 1 Remix 18:02), nur stärkste Varianten (V1, V10, V6). Trial Reels werden nie als normales REEL gepostet, instagramData.type bleibt TRIAL_REEL. Einzige Ausnahme ist der geplante Sieger-Repost um 15:00, der ein normales Reel ist.
 
 ## Lanes
 - Höchstens 6 Lanes (slots.max_lanes) gleichzeitig. Jede Lane bekommt pro Tag höchstens einen Slot.
